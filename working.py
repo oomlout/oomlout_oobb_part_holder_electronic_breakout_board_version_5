@@ -9,14 +9,16 @@ def main(**kwargs):
     import working_scad
     import working_holder_preview
     import working_readme
+    import working_3mf
 
     config = settings(**kwargs)
     holder_ids = working_oomp_populate.populate_breakouts(**config)
     parts = working_oomp.materialize_breakouts(holder_ids=holder_ids, **config)
     working_scad.build_breakouts(parts=parts, resolution=resolution, **config)
     working_holder_preview.main(parts=parts, **config)
-    working_readme.main(parts=parts, **config)
     prune_outputs(parts=parts, **config)
+    working_3mf.main(project_root=config["project_root"], slice_profiles=kwargs.get("slice_profiles", False))
+    working_readme.main(parts=parts, **config)
     return {
         "boards": len(parts),
         "boards_with_holders": sum(bool(part["styles"]) for part in parts),

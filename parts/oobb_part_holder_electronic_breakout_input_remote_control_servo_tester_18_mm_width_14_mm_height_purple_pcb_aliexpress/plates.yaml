@@ -1,0 +1,166 @@
+project: oobb_part_holder_electronic_breakout_input_remote_control_servo_tester_18_mm_width_14_mm_height_purple_pcb_aliexpress
+source_paths_relative_to: repository root
+max_plates_per_file: 9
+total_plates: 6
+files:
+- file: working.3mf
+  sha256: 30a907f1e2997fd7c2604191afd6061ea201120685706aee68045013465291c7
+  plates:
+  - plate: 1
+    catalogue_plate: 1
+    part_id: oobb_part_holder_electronic_breakout_input_remote_control_servo_tester_18_mm_width_14_mm_height_purple_pcb_aliexpress
+    name: Electronic Breakout Input Remote Control Servo Tester 18 Mm Width 14 Mm
+      Height Purple Pcb Aliexpress · Standard · Full wrap
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_input_remote_control_servo_tester_18_mm_width_14_mm_height_purple_pcb_aliexpress/3dpr.stl
+    source_sha256:
+    - ba1bf41261381ae5dbf25dfe3f77beddf71db12dd984e7a0f426caeb1c982637
+    objects:
+    - name: Electronic Breakout Input Remote Control Servo Tester 18 Mm Width 14 Mm
+        Height Purple Pcb Aliexpress · Standard · Full wrap
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 2
+    catalogue_plate: 2
+    part_id: oobb_part_holder_electronic_breakout_input_remote_control_servo_tester_18_mm_width_14_mm_height_purple_pcb_aliexpress
+    name: Electronic Breakout Input Remote Control Servo Tester 18 Mm Width 14 Mm
+      Height Purple Pcb Aliexpress · Standard · Two short sides
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_input_remote_control_servo_tester_18_mm_width_14_mm_height_purple_pcb_aliexpress/3dpr_short_sides.stl
+    source_sha256:
+    - d64944273336618140ad2db7551f3f660d8da762e9c66462f12b601a959b9388
+    objects:
+    - name: Electronic Breakout Input Remote Control Servo Tester 18 Mm Width 14 Mm
+        Height Purple Pcb Aliexpress · Standard · Two short sides
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 3
+    catalogue_plate: 3
+    part_id: oobb_part_holder_electronic_breakout_input_remote_control_servo_tester_18_mm_width_14_mm_height_purple_pcb_aliexpress
+    name: Electronic Breakout Input Remote Control Servo Tester 18 Mm Width 14 Mm
+      Height Purple Pcb Aliexpress · Standard · One long side
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_input_remote_control_servo_tester_18_mm_width_14_mm_height_purple_pcb_aliexpress/3dpr_long_side.stl
+    source_sha256:
+    - 4409d9ec41ee140a36f7bc49def466623e9b78156ded5a49b510957ab4710a69
+    objects:
+    - name: Electronic Breakout Input Remote Control Servo Tester 18 Mm Width 14 Mm
+        Height Purple Pcb Aliexpress · Standard · One long side
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 4
+    catalogue_plate: 4
+    part_id: oobb_part_holder_electronic_breakout_input_remote_control_servo_tester_18_mm_width_14_mm_height_purple_pcb_aliexpress
+    name: Electronic Breakout Input Remote Control Servo Tester 18 Mm Width 14 Mm
+      Height Purple Pcb Aliexpress · Wire-holder · Full wrap
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_input_remote_control_servo_tester_18_mm_width_14_mm_height_purple_pcb_aliexpress/working_oobb.stl
+    source_sha256:
+    - a35c1c999ef4a2218c09e7c3a4641fe9e13e07a9e2329649ff6a5b24ecd8a967
+    objects:
+    - name: Electronic Breakout Input Remote Control Servo Tester 18 Mm Width 14 Mm
+        Height Purple Pcb Aliexpress · Wire-holder · Full wrap
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 5
+    catalogue_plate: 5
+    part_id: oobb_part_holder_electronic_breakout_input_remote_control_servo_tester_18_mm_width_14_mm_height_purple_pcb_aliexpress
+    name: Electronic Breakout Input Remote Control Servo Tester 18 Mm Width 14 Mm
+      Height Purple Pcb Aliexpress · Wire-holder · Two short sides
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_input_remote_control_servo_tester_18_mm_width_14_mm_height_purple_pcb_aliexpress/working_oobb_short_sides.stl
+    source_sha256:
+    - 29ad197c92928a3612505cd6e980123acbcaf691768d846ef960406055efecd7
+    objects:
+    - name: Electronic Breakout Input Remote Control Servo Tester 18 Mm Width 14 Mm
+        Height Purple Pcb Aliexpress · Wire-holder · Two short sides
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 6
+    catalogue_plate: 6
+    part_id: oobb_part_holder_electronic_breakout_input_remote_control_servo_tester_18_mm_width_14_mm_height_purple_pcb_aliexpress
+    name: Electronic Breakout Input Remote Control Servo Tester 18 Mm Width 14 Mm
+      Height Purple Pcb Aliexpress · Wire-holder · One long side
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_input_remote_control_servo_tester_18_mm_width_14_mm_height_purple_pcb_aliexpress/working_oobb_long_side.stl
+    source_sha256:
+    - 13bcbd91737c886bbc7e26d13d27fdfcd3254d166e3f68bd32cfde34590855d2
+    objects:
+    - name: Electronic Breakout Input Remote Control Servo Tester 18 Mm Width 14 Mm
+        Height Purple Pcb Aliexpress · Wire-holder · One long side
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+print_setup:
+  printer: Bambu Lab P1S
+  nozzle_diameter_mm: 0.4
+  filaments:
+  - slot: 1
+    material: PLA
+    preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+    colour: '#000000'
+  print_settings:
+    process: oobb_base_layer_p1s
+    build_plate: Textured PEI Plate
+    layer_height_mm: 0.2
+    wall_loops: 2
+    infill_density: 30%
+    infill_pattern: tri-hexagon
+    supports_enabled: true
+    support_type: tree(auto)
+format: oobb-print-projects-v1
+scope: part
+template: source_file/print_profiles/default.3mf
+template_sha256: 2dbe41cec9ed16e34dbe2c74a136f2b2d7bc7ec4a4ba0353d2cfd04c581c8d9e
+slice_validation:
+- file: working.3mf
+  sha256: 30a907f1e2997fd7c2604191afd6061ea201120685706aee68045013465291c7
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 663766
+    warnings: ''
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 387949
+    warnings: ''
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 321904
+    warnings: ''
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1163982
+    warnings: ''
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 865659
+    warnings: ''
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 562337
+    warnings: ''

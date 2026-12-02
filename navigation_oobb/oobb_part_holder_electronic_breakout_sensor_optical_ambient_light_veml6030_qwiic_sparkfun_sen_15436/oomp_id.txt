@@ -1,0 +1,1 @@
+oobb_part_holder_electronic_breakout_sensor_optical_ambient_light_veml6030_qwiic_sparkfun_sen_15436

@@ -11,11 +11,29 @@ PCB envelope · 25.4 × 35.56 mm
 
 ## Holder styles
 
-Top views show the PCB envelope in dark green and its screw supports in gold. Each drawing opens the corresponding parametric OpenSCAD model.
+Choose a holder layout for the board.
 
-| Top view | Holder | Layout | Editable CAD |
+| Preview | Holder | Layout | Files |
 | --- | --- | --- | --- |
-| [<img src="3dpr.svg" width="116" alt="Standard, Full wrap">](3dpr.scad) | Standard | Full wrap | [OpenSCAD](3dpr.scad) |
-| [<img src="3dpr_short_sides.svg" width="116" alt="Standard, Two short sides">](3dpr_short_sides.scad) | Standard | Two short sides | [OpenSCAD](3dpr_short_sides.scad) |
-| [<img src="3dpr_long_side.svg" width="116" alt="Standard, One long side">](3dpr_long_side.scad) | Standard | One long side | [OpenSCAD](3dpr_long_side.scad) |
+| [<img src="render_f315136f58.png" width="116" alt="Standard, Full wrap">](./) | Standard | Full wrap | [OpenSCAD](3dpr.scad) · [STL](3dpr.stl) |
+| [<img src="render_8827f39ac6.png" width="116" alt="Standard, Two short sides">](./) | Standard | Two short sides | [OpenSCAD](3dpr_short_sides.scad) · [STL](3dpr_short_sides.stl) |
+| [<img src="render_ee3c5f53e9.png" width="116" alt="Standard, One long side">](./) | Standard | One long side | [OpenSCAD](3dpr_long_side.scad) · [STL](3dpr_long_side.stl) |
 <!-- breakout-holder:end -->
+
+<!-- oobb-print-projects:start -->
+## Parts
+
+### Print plates
+
+Bambu Lab P1S · 0.4 mm nozzle · PLA
+
+**[working.3mf](working.3mf)**
+
+| Plate | Design | Pieces | Print notes |
+| --- | --- | --- | --- |
+| 1 | SparkFun Qwiic Scale, NAU7802 · Standard · Full wrap | 1 | Print one holder in the supplied orientation. |
+| 2 | SparkFun Qwiic Scale, NAU7802 · Standard · Two short sides | 1 | Print one holder in the supplied orientation. |
+| 3 | SparkFun Qwiic Scale, NAU7802 · Standard · One long side | 1 | Print one holder in the supplied orientation. |
+
+[Plate details (YAML)](plates.yaml)
+<!-- oobb-print-projects:end -->

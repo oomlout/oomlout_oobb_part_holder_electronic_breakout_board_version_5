@@ -1,0 +1,99 @@
+project: oobb_part_holder_electronic_breakout_sensor_environmental_temperature_tmp117_qwiic_sparkfun_sen_15805
+source_paths_relative_to: repository root
+max_plates_per_file: 9
+total_plates: 3
+files:
+- file: working.3mf
+  sha256: df03a3bb8403c8e1fae5280fa3094bc9c95a2c2780b6534bc0cbbad1a1be28db
+  plates:
+  - plate: 1
+    catalogue_plate: 1
+    part_id: oobb_part_holder_electronic_breakout_sensor_environmental_temperature_tmp117_qwiic_sparkfun_sen_15805
+    name: SparkFun TMP117 Precision Temperature Sensor, Qwiic · Standard · Full wrap
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_sensor_environmental_temperature_tmp117_qwiic_sparkfun_sen_15805/3dpr.stl
+    source_sha256:
+    - dbe2a78ada1ff97934167a23c7407e0e48c96d8635ca9ec0d34d930ad77499b1
+    objects:
+    - name: SparkFun TMP117 Precision Temperature Sensor, Qwiic · Standard · Full
+        wrap
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 2
+    catalogue_plate: 2
+    part_id: oobb_part_holder_electronic_breakout_sensor_environmental_temperature_tmp117_qwiic_sparkfun_sen_15805
+    name: SparkFun TMP117 Precision Temperature Sensor, Qwiic · Standard · Two short
+      sides
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_sensor_environmental_temperature_tmp117_qwiic_sparkfun_sen_15805/3dpr_short_sides.stl
+    source_sha256:
+    - 7f69bcabaf5caffa8d8ae5d3f395676aa63696dfde0fb6462f324b7099c10153
+    objects:
+    - name: SparkFun TMP117 Precision Temperature Sensor, Qwiic · Standard · Two short
+        sides
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 3
+    catalogue_plate: 3
+    part_id: oobb_part_holder_electronic_breakout_sensor_environmental_temperature_tmp117_qwiic_sparkfun_sen_15805
+    name: SparkFun TMP117 Precision Temperature Sensor, Qwiic · Standard · One long
+      side
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_sensor_environmental_temperature_tmp117_qwiic_sparkfun_sen_15805/3dpr_long_side.stl
+    source_sha256:
+    - 1e2f0baff8c485dd5d96272b3d6f9d86c4d6fe03011c74fce8e129bb1220968b
+    objects:
+    - name: SparkFun TMP117 Precision Temperature Sensor, Qwiic · Standard · One long
+        side
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+print_setup:
+  printer: Bambu Lab P1S
+  nozzle_diameter_mm: 0.4
+  filaments:
+  - slot: 1
+    material: PLA
+    preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+    colour: '#000000'
+  print_settings:
+    process: oobb_base_layer_p1s
+    build_plate: Textured PEI Plate
+    layer_height_mm: 0.2
+    wall_loops: 2
+    infill_density: 30%
+    infill_pattern: tri-hexagon
+    supports_enabled: true
+    support_type: tree(auto)
+format: oobb-print-projects-v1
+scope: part
+template: source_file/print_profiles/default.3mf
+template_sha256: 2dbe41cec9ed16e34dbe2c74a136f2b2d7bc7ec4a4ba0353d2cfd04c581c8d9e
+slice_validation:
+- file: working.3mf
+  sha256: df03a3bb8403c8e1fae5280fa3094bc9c95a2c2780b6534bc0cbbad1a1be28db
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 911680
+    warnings: ''
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 520963
+    warnings: ''
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 483386
+    warnings: ''

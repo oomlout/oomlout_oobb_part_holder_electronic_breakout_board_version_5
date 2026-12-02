@@ -6,6 +6,7 @@ from urllib.parse import quote
 from components.oobb_holder_electronic_breakout.layouts import LABELS
 from components.oobb_holder_electronic_breakout.variants import FAMILIES
 from working_breakout import update_section
+from working_presentation import image_name
 
 
 def md_text(**kwargs):
@@ -29,6 +30,7 @@ def status_text(**kwargs):
 
 def holder_page(**kwargs):
     part = kwargs["part"]
+    folder = Path(kwargs.get("folder", "."))
     title = md_text(value=part["board_name"])
     lines = [f"# {title} holder", "", f"[OOMP board page]({part['oomp_board_url']}) · [Holder catalogue](../../README.md) · [Holder dimensions and parameters](working.yaml)", ""]
     if part.get("preview_file"):
@@ -41,13 +43,17 @@ def holder_page(**kwargs):
     if not part["styles"]:
         lines.append(status_text(part=part))
         return "\n".join(lines)
-    lines += ["## Holder styles", "", "Top views show the PCB envelope in dark green and its screw supports in gold. Each drawing opens the corresponding parametric OpenSCAD model.", "",
-              "| Top view | Holder | Layout | Editable CAD |", "| --- | --- | --- | --- |"]
+    lines += ["## Holder styles", "", "Choose a holder layout for the board.", "",
+              "| Preview | Holder | Layout | Files |", "| --- | --- | --- | --- |"]
     for style in part["styles"]:
         stem = style["stem"]
         family = FAMILIES[style["family"]][0]
         layout = LABELS[style["layout"]]
-        lines.append(f'| [<img src="{stem}.svg" width="116" alt="{family}, {layout}">]({stem}.scad) | {family} | {layout} | [OpenSCAD]({stem}.scad) |')
+        preview = image_name(stem) if (folder / image_name(stem)).is_file() else stem + ".svg"
+        files = f"[OpenSCAD]({stem}.scad)"
+        if (folder / (stem + ".stl")).is_file():
+            files += f" · [STL]({stem}.stl)"
+        lines.append(f'| [<img src="{preview}" width="116" alt="{family}, {layout}">](./) | {family} | {layout} | {files} |')
     return "\n".join(lines)
 
 
@@ -59,6 +65,8 @@ def main(**kwargs):
     total = sum(len(part["styles"]) for part in parts)
     lines = ["# OOBB breakout-board holders", "",
              f"{total} editable holder models for {ready} of {len(parts)} OOMP board records. The catalogue also tracks boards awaiting a usable screw pattern.", "",
+             "This is an entirely AI-generated coding project. The source code is largely unreadable by humans, but usable generated files are included. It is published so others can use their own AI tools to understand, modify and regenerate the design.", "",
+             "AI-generated CAD images and instructions. Errors possible.", "",
              "[Build configuration](config_breakout.yaml) · [Regeneration instructions](BUILD_HOLDERS.md)", ""]
     board_base = kwargs["board_parts_url"].rsplit("/", 1)[0]
     guides = []
@@ -86,9 +94,10 @@ def main(**kwargs):
         lines.append("")
     for part in parts:
         folder = project_root / "parts" / part["id"]
-        update_section(path=folder/"README.md", section="breakout-holder", body=holder_page(part=part))
-        label = "OOBB holder layouts and CAD" if part["styles"] else "OOBB holder status"
-        backlink = f"## OOBB holder\n\n[{label}]({part['holder_url']}) · " + status_text(part=part)
-        update_section(path=board_repository/"parts"/part["board_id"]/"README.md",
-                       section="oobb-breakout-holder", body=backlink)
+        update_section(path=folder/"README.md", section="breakout-holder", body=holder_page(part=part, folder=folder))
+        if kwargs.get("update_backlinks", True):
+            label = "OOBB holder layouts and CAD" if part["styles"] else "OOBB holder status"
+            backlink = f"## OOBB holder\n\n[{label}]({part['holder_url']}) · " + status_text(part=part)
+            update_section(path=board_repository/"parts"/part["board_id"]/"README.md",
+                           section="oobb-breakout-holder", body=backlink)
     update_section(path=project_root/"README.md", section="breakout-catalogue", body="\n".join(lines))

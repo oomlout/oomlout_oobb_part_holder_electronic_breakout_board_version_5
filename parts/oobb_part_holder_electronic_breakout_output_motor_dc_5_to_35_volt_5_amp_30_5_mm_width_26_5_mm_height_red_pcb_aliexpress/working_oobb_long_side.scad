@@ -2,18 +2,18 @@ $fn = 50;
 
 difference() {
 	union() {
-		translate(v = [5.625, 6.625, 0]) {
+		translate(v = [5.625, 21.625, 0]) {
 			hull() {
-				translate(v = [-16.875, 15.875, 0]) {
+				translate(v = [-16.875, 30.875, 0]) {
 					cylinder(h = 3, r = 7);
 				}
-				translate(v = [16.875, 15.875, 0]) {
+				translate(v = [16.875, 30.875, 0]) {
 					cylinder(h = 3, r = 7);
 				}
-				translate(v = [-16.875, -15.875, 0]) {
+				translate(v = [-16.875, -30.875, 0]) {
 					cylinder(h = 3, r = 7);
 				}
-				translate(v = [16.875, -15.875, 0]) {
+				translate(v = [16.875, -30.875, 0]) {
 					cylinder(h = 3, r = 7);
 				}
 			}
@@ -116,34 +116,34 @@ difference() {
 				}
 			}
 		}
-		translate(v = [-7.5, 22.5, -1]) {
+		translate(v = [-7.5, 52.5, -1]) {
 			cylinder(h = 5, r = 3.25);
 		}
-		translate(v = [7.5, 22.5, -1]) {
+		translate(v = [7.5, 52.5, -1]) {
 			cylinder(h = 5, r = 3.25);
 		}
-		translate(v = [22.5, 22.5, -1]) {
+		translate(v = [22.5, 52.5, -1]) {
 			cylinder(h = 5, r = 3.25);
 		}
-		translate(v = [0.0, 22.5, -1]) {
+		translate(v = [0.0, 52.5, -1]) {
 			cylinder(h = 5, r = 1.8);
 		}
-		translate(v = [15.0, 22.5, -1]) {
+		translate(v = [15.0, 52.5, -1]) {
 			cylinder(h = 5, r = 1.8);
 		}
-		translate(v = [7.5, 7.5, -1]) {
+		translate(v = [7.5, 37.5, -1]) {
 			cylinder(h = 4, r = 6);
 		}
-		translate(v = [0.0, -7.5, -1]) {
-			cylinder(h = 8, r = 1.8);
-		}
 		translate(v = [0.0, 22.5, -1]) {
 			cylinder(h = 8, r = 1.8);
 		}
-		translate(v = [15.0, -7.5, -1]) {
+		translate(v = [0.0, 52.5, -1]) {
 			cylinder(h = 8, r = 1.8);
 		}
 		translate(v = [15.0, 22.5, -1]) {
+			cylinder(h = 8, r = 1.8);
+		}
+		translate(v = [15.0, 52.5, -1]) {
 			cylinder(h = 8, r = 1.8);
 		}
 	}

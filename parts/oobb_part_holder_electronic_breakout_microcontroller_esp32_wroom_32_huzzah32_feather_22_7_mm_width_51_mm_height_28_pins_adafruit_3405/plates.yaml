@@ -1,0 +1,154 @@
+project: oobb_part_holder_electronic_breakout_microcontroller_esp32_wroom_32_huzzah32_feather_22_7_mm_width_51_mm_height_28_pins_adafruit_3405
+source_paths_relative_to: repository root
+max_plates_per_file: 9
+total_plates: 6
+files:
+- file: working.3mf
+  sha256: 9922f2dc4192e2660ecba63e27331f8dcafb9fa73cd3edf00c78318abb4c1bd5
+  plates:
+  - plate: 1
+    catalogue_plate: 1
+    part_id: oobb_part_holder_electronic_breakout_microcontroller_esp32_wroom_32_huzzah32_feather_22_7_mm_width_51_mm_height_28_pins_adafruit_3405
+    name: Adafruit HUZZAH32 ESP32 Feather (3405) · Standard · Full wrap
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_microcontroller_esp32_wroom_32_huzzah32_feather_22_7_mm_width_51_mm_height_28_pins_adafruit_3405/3dpr.stl
+    source_sha256:
+    - 44180e1fef40d4c0b5965dd2fa177bfeb1f432f778c980a0861663ceb5e89150
+    objects:
+    - name: Adafruit HUZZAH32 ESP32 Feather (3405) · Standard · Full wrap
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 2
+    catalogue_plate: 2
+    part_id: oobb_part_holder_electronic_breakout_microcontroller_esp32_wroom_32_huzzah32_feather_22_7_mm_width_51_mm_height_28_pins_adafruit_3405
+    name: Adafruit HUZZAH32 ESP32 Feather (3405) · Standard · Two short sides
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_microcontroller_esp32_wroom_32_huzzah32_feather_22_7_mm_width_51_mm_height_28_pins_adafruit_3405/3dpr_short_sides.stl
+    source_sha256:
+    - f5676dbb1f9042714c3f26d312a67ef051c3280295e2680470fd560c15fca282
+    objects:
+    - name: Adafruit HUZZAH32 ESP32 Feather (3405) · Standard · Two short sides
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 3
+    catalogue_plate: 3
+    part_id: oobb_part_holder_electronic_breakout_microcontroller_esp32_wroom_32_huzzah32_feather_22_7_mm_width_51_mm_height_28_pins_adafruit_3405
+    name: Adafruit HUZZAH32 ESP32 Feather (3405) · Standard · One long side
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_microcontroller_esp32_wroom_32_huzzah32_feather_22_7_mm_width_51_mm_height_28_pins_adafruit_3405/3dpr_long_side.stl
+    source_sha256:
+    - 2895c2bc6a5adeb8e2a07979bb30d14b7fbea64d1b85abd2420abe2ae8f3ac27
+    objects:
+    - name: Adafruit HUZZAH32 ESP32 Feather (3405) · Standard · One long side
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 4
+    catalogue_plate: 4
+    part_id: oobb_part_holder_electronic_breakout_microcontroller_esp32_wroom_32_huzzah32_feather_22_7_mm_width_51_mm_height_28_pins_adafruit_3405
+    name: Adafruit HUZZAH32 ESP32 Feather (3405) · Wire-holder · Full wrap
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_microcontroller_esp32_wroom_32_huzzah32_feather_22_7_mm_width_51_mm_height_28_pins_adafruit_3405/working_oobb.stl
+    source_sha256:
+    - 37737009a9d4243ac70df37fb96725bb4f3e3d4d2f03e3a3fcdeac2e2b777567
+    objects:
+    - name: Adafruit HUZZAH32 ESP32 Feather (3405) · Wire-holder · Full wrap
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 5
+    catalogue_plate: 5
+    part_id: oobb_part_holder_electronic_breakout_microcontroller_esp32_wroom_32_huzzah32_feather_22_7_mm_width_51_mm_height_28_pins_adafruit_3405
+    name: Adafruit HUZZAH32 ESP32 Feather (3405) · Wire-holder · Two short sides
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_microcontroller_esp32_wroom_32_huzzah32_feather_22_7_mm_width_51_mm_height_28_pins_adafruit_3405/working_oobb_short_sides.stl
+    source_sha256:
+    - aad19e0af679a4722e43827016dfcb3b72b71345b0c00dae37351a5db863d478
+    objects:
+    - name: Adafruit HUZZAH32 ESP32 Feather (3405) · Wire-holder · Two short sides
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 6
+    catalogue_plate: 6
+    part_id: oobb_part_holder_electronic_breakout_microcontroller_esp32_wroom_32_huzzah32_feather_22_7_mm_width_51_mm_height_28_pins_adafruit_3405
+    name: Adafruit HUZZAH32 ESP32 Feather (3405) · Wire-holder · One long side
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_microcontroller_esp32_wroom_32_huzzah32_feather_22_7_mm_width_51_mm_height_28_pins_adafruit_3405/working_oobb_long_side.stl
+    source_sha256:
+    - 32d3233292fb639baf8a65eb22af83806f96f14dce55571fa8cd1b0bd00ca14f
+    objects:
+    - name: Adafruit HUZZAH32 ESP32 Feather (3405) · Wire-holder · One long side
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+print_setup:
+  printer: Bambu Lab P1S
+  nozzle_diameter_mm: 0.4
+  filaments:
+  - slot: 1
+    material: PLA
+    preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+    colour: '#000000'
+  print_settings:
+    process: oobb_base_layer_p1s
+    build_plate: Textured PEI Plate
+    layer_height_mm: 0.2
+    wall_loops: 2
+    infill_density: 30%
+    infill_pattern: tri-hexagon
+    supports_enabled: true
+    support_type: tree(auto)
+format: oobb-print-projects-v1
+scope: part
+template: source_file/print_profiles/default.3mf
+template_sha256: 2dbe41cec9ed16e34dbe2c74a136f2b2d7bc7ec4a4ba0353d2cfd04c581c8d9e
+slice_validation:
+- file: working.3mf
+  sha256: 9922f2dc4192e2660ecba63e27331f8dcafb9fa73cd3edf00c78318abb4c1bd5
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1062607
+    warnings: ''
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 528500
+    warnings: ''
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 527929
+    warnings: ''
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1643644
+    warnings: ''
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1173411
+    warnings: ''
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 955988
+    warnings: ''

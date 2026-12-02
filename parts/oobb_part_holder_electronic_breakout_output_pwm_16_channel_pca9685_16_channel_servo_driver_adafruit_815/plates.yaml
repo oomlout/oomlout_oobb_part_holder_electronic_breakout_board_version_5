@@ -1,0 +1,94 @@
+project: oobb_part_holder_electronic_breakout_output_pwm_16_channel_pca9685_16_channel_servo_driver_adafruit_815
+source_paths_relative_to: repository root
+max_plates_per_file: 9
+total_plates: 3
+files:
+- file: working.3mf
+  sha256: 9c5aa0b49f96154a5018cf4d9fda0515f4dd4da5ae2de84c314fc9705346aab2
+  plates:
+  - plate: 1
+    catalogue_plate: 1
+    part_id: oobb_part_holder_electronic_breakout_output_pwm_16_channel_pca9685_16_channel_servo_driver_adafruit_815
+    name: Adafruit PCA9685 PWM/Servo Driver · Standard · Full wrap
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_output_pwm_16_channel_pca9685_16_channel_servo_driver_adafruit_815/3dpr.stl
+    source_sha256:
+    - f1ed470cd9ff3461e0f01f8445d56dc5c50b92bc99308514f0a50b020b60b0c2
+    objects:
+    - name: Adafruit PCA9685 PWM/Servo Driver · Standard · Full wrap
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 2
+    catalogue_plate: 2
+    part_id: oobb_part_holder_electronic_breakout_output_pwm_16_channel_pca9685_16_channel_servo_driver_adafruit_815
+    name: Adafruit PCA9685 PWM/Servo Driver · Standard · Two short sides
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_output_pwm_16_channel_pca9685_16_channel_servo_driver_adafruit_815/3dpr_short_sides.stl
+    source_sha256:
+    - 6e7ac40b6ce794a130dc9b68a8a20edad53e3c1b94cc0233070bf888a6d3d8dc
+    objects:
+    - name: Adafruit PCA9685 PWM/Servo Driver · Standard · Two short sides
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 3
+    catalogue_plate: 3
+    part_id: oobb_part_holder_electronic_breakout_output_pwm_16_channel_pca9685_16_channel_servo_driver_adafruit_815
+    name: Adafruit PCA9685 PWM/Servo Driver · Standard · One long side
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_output_pwm_16_channel_pca9685_16_channel_servo_driver_adafruit_815/3dpr_long_side.stl
+    source_sha256:
+    - 5f33e1d48645d92082d542a8bacab2bac47023d2426e75e29e737ddefc43ad41
+    objects:
+    - name: Adafruit PCA9685 PWM/Servo Driver · Standard · One long side
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+print_setup:
+  printer: Bambu Lab P1S
+  nozzle_diameter_mm: 0.4
+  filaments:
+  - slot: 1
+    material: PLA
+    preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+    colour: '#000000'
+  print_settings:
+    process: oobb_base_layer_p1s
+    build_plate: Textured PEI Plate
+    layer_height_mm: 0.2
+    wall_loops: 2
+    infill_density: 30%
+    infill_pattern: tri-hexagon
+    supports_enabled: true
+    support_type: tree(auto)
+format: oobb-print-projects-v1
+scope: part
+template: source_file/print_profiles/default.3mf
+template_sha256: 2dbe41cec9ed16e34dbe2c74a136f2b2d7bc7ec4a4ba0353d2cfd04c581c8d9e
+slice_validation:
+- file: working.3mf
+  sha256: 9c5aa0b49f96154a5018cf4d9fda0515f4dd4da5ae2de84c314fc9705346aab2
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1139595
+    warnings: ''
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 528950
+    warnings: ''
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 590549
+    warnings: ''

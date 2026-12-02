@@ -1,0 +1,94 @@
+project: oobb_part_holder_electronic_breakout_sensor_motion_orientation_fusion_bno086_qwiic_25_4_mm_width_30_48_mm_height_sparkfun_sen_22857
+source_paths_relative_to: repository root
+max_plates_per_file: 9
+total_plates: 3
+files:
+- file: working.3mf
+  sha256: 6dce7836f4b382c185f88996492b20322eb0ac4645849677dc5bbec54c25e7c8
+  plates:
+  - plate: 1
+    catalogue_plate: 1
+    part_id: oobb_part_holder_electronic_breakout_sensor_motion_orientation_fusion_bno086_qwiic_25_4_mm_width_30_48_mm_height_sparkfun_sen_22857
+    name: SparkFun BNO086 VR IMU, Qwiic · Standard · Full wrap
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_sensor_motion_orientation_fusion_bno086_qwiic_25_4_mm_width_30_48_mm_height_sparkfun_sen_22857/3dpr.stl
+    source_sha256:
+    - 79d46629f2af9686e419a6429fab9e61c9f810fb430a02ed9c8f437db6face68
+    objects:
+    - name: SparkFun BNO086 VR IMU, Qwiic · Standard · Full wrap
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 2
+    catalogue_plate: 2
+    part_id: oobb_part_holder_electronic_breakout_sensor_motion_orientation_fusion_bno086_qwiic_25_4_mm_width_30_48_mm_height_sparkfun_sen_22857
+    name: SparkFun BNO086 VR IMU, Qwiic · Standard · Two short sides
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_sensor_motion_orientation_fusion_bno086_qwiic_25_4_mm_width_30_48_mm_height_sparkfun_sen_22857/3dpr_short_sides.stl
+    source_sha256:
+    - 7b342f62c49b549ffa31eb87c1d00271dc9b9339703c2147df43ab9d6a598321
+    objects:
+    - name: SparkFun BNO086 VR IMU, Qwiic · Standard · Two short sides
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 3
+    catalogue_plate: 3
+    part_id: oobb_part_holder_electronic_breakout_sensor_motion_orientation_fusion_bno086_qwiic_25_4_mm_width_30_48_mm_height_sparkfun_sen_22857
+    name: SparkFun BNO086 VR IMU, Qwiic · Standard · One long side
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_sensor_motion_orientation_fusion_bno086_qwiic_25_4_mm_width_30_48_mm_height_sparkfun_sen_22857/3dpr_long_side.stl
+    source_sha256:
+    - fb9d1b43f1b762673363c24ca81235530448623e7a80a6f1a672602c8e19b097
+    objects:
+    - name: SparkFun BNO086 VR IMU, Qwiic · Standard · One long side
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+print_setup:
+  printer: Bambu Lab P1S
+  nozzle_diameter_mm: 0.4
+  filaments:
+  - slot: 1
+    material: PLA
+    preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+    colour: '#000000'
+  print_settings:
+    process: oobb_base_layer_p1s
+    build_plate: Textured PEI Plate
+    layer_height_mm: 0.2
+    wall_loops: 2
+    infill_density: 30%
+    infill_pattern: tri-hexagon
+    supports_enabled: true
+    support_type: tree(auto)
+format: oobb-print-projects-v1
+scope: part
+template: source_file/print_profiles/default.3mf
+template_sha256: 2dbe41cec9ed16e34dbe2c74a136f2b2d7bc7ec4a4ba0353d2cfd04c581c8d9e
+slice_validation:
+- file: working.3mf
+  sha256: 6dce7836f4b382c185f88996492b20322eb0ac4645849677dc5bbec54c25e7c8
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 855269
+    warnings: ''
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 411352
+    warnings: ''
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 385942
+    warnings: ''

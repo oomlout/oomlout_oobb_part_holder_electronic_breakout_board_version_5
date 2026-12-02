@@ -9,7 +9,8 @@ from working_breakout import HOLDER_PREFIX, settings, write_yaml
 
 
 class BreakoutCatalogueTests(unittest.TestCase):
-    def test_build_rebuild_and_retire_a_board(self):
+    @patch("working_3mf.main")
+    def test_build_rebuild_and_retire_a_board(self, mock_print_projects):
         with TemporaryDirectory() as temporary:
             base = Path(temporary)
             project = base / "holders"

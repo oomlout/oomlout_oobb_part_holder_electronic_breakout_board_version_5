@@ -1,0 +1,166 @@
+project: oobb_part_holder_electronic_breakout_power_dc_to_dc_step_down_lm2596_48_mm_width_25_mm_height_blue_pcb_aliexpress
+source_paths_relative_to: repository root
+max_plates_per_file: 9
+total_plates: 6
+files:
+- file: working.3mf
+  sha256: 67393f59a5601e2c5b5d96ea3932e49fb768fd4c0b7023e04923af46a7e6d50f
+  plates:
+  - plate: 1
+    catalogue_plate: 1
+    part_id: oobb_part_holder_electronic_breakout_power_dc_to_dc_step_down_lm2596_48_mm_width_25_mm_height_blue_pcb_aliexpress
+    name: Electronic Breakout Power Dc To Dc Step Down Lm2596 48 Mm Width 25 Mm Height
+      Blue Pcb Aliexpress · Standard · Full wrap
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_power_dc_to_dc_step_down_lm2596_48_mm_width_25_mm_height_blue_pcb_aliexpress/3dpr.stl
+    source_sha256:
+    - 3310c30411b56c5b8cbedf4a964dc9b47787a6c28540fbe1a42d8f838c7fd5be
+    objects:
+    - name: Electronic Breakout Power Dc To Dc Step Down Lm2596 48 Mm Width 25 Mm
+        Height Blue Pcb Aliexpress · Standard · Full wrap
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 2
+    catalogue_plate: 2
+    part_id: oobb_part_holder_electronic_breakout_power_dc_to_dc_step_down_lm2596_48_mm_width_25_mm_height_blue_pcb_aliexpress
+    name: Electronic Breakout Power Dc To Dc Step Down Lm2596 48 Mm Width 25 Mm Height
+      Blue Pcb Aliexpress · Standard · Two short sides
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_power_dc_to_dc_step_down_lm2596_48_mm_width_25_mm_height_blue_pcb_aliexpress/3dpr_short_sides.stl
+    source_sha256:
+    - c6d3d3356069cdb171b0c9e1c7016dd063c38ca5d6171e7011018273c3193848
+    objects:
+    - name: Electronic Breakout Power Dc To Dc Step Down Lm2596 48 Mm Width 25 Mm
+        Height Blue Pcb Aliexpress · Standard · Two short sides
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 3
+    catalogue_plate: 3
+    part_id: oobb_part_holder_electronic_breakout_power_dc_to_dc_step_down_lm2596_48_mm_width_25_mm_height_blue_pcb_aliexpress
+    name: Electronic Breakout Power Dc To Dc Step Down Lm2596 48 Mm Width 25 Mm Height
+      Blue Pcb Aliexpress · Standard · One long side
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_power_dc_to_dc_step_down_lm2596_48_mm_width_25_mm_height_blue_pcb_aliexpress/3dpr_long_side.stl
+    source_sha256:
+    - 301416726fdbca563cec6eebb3e9a31ddecaddf437023088a6a520b14a69a1af
+    objects:
+    - name: Electronic Breakout Power Dc To Dc Step Down Lm2596 48 Mm Width 25 Mm
+        Height Blue Pcb Aliexpress · Standard · One long side
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 4
+    catalogue_plate: 4
+    part_id: oobb_part_holder_electronic_breakout_power_dc_to_dc_step_down_lm2596_48_mm_width_25_mm_height_blue_pcb_aliexpress
+    name: Electronic Breakout Power Dc To Dc Step Down Lm2596 48 Mm Width 25 Mm Height
+      Blue Pcb Aliexpress · Wire-holder · Full wrap
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_power_dc_to_dc_step_down_lm2596_48_mm_width_25_mm_height_blue_pcb_aliexpress/working_oobb.stl
+    source_sha256:
+    - 78aee70102d666139ee865a46c2339325bb6f411b6689d7dbd3c46226a38ac72
+    objects:
+    - name: Electronic Breakout Power Dc To Dc Step Down Lm2596 48 Mm Width 25 Mm
+        Height Blue Pcb Aliexpress · Wire-holder · Full wrap
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 5
+    catalogue_plate: 5
+    part_id: oobb_part_holder_electronic_breakout_power_dc_to_dc_step_down_lm2596_48_mm_width_25_mm_height_blue_pcb_aliexpress
+    name: Electronic Breakout Power Dc To Dc Step Down Lm2596 48 Mm Width 25 Mm Height
+      Blue Pcb Aliexpress · Wire-holder · Two short sides
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_power_dc_to_dc_step_down_lm2596_48_mm_width_25_mm_height_blue_pcb_aliexpress/working_oobb_short_sides.stl
+    source_sha256:
+    - 983f0e3929ea38f1f39b9261f849d76bddc14212b094df1de48a5a191163f723
+    objects:
+    - name: Electronic Breakout Power Dc To Dc Step Down Lm2596 48 Mm Width 25 Mm
+        Height Blue Pcb Aliexpress · Wire-holder · Two short sides
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 6
+    catalogue_plate: 6
+    part_id: oobb_part_holder_electronic_breakout_power_dc_to_dc_step_down_lm2596_48_mm_width_25_mm_height_blue_pcb_aliexpress
+    name: Electronic Breakout Power Dc To Dc Step Down Lm2596 48 Mm Width 25 Mm Height
+      Blue Pcb Aliexpress · Wire-holder · One long side
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_power_dc_to_dc_step_down_lm2596_48_mm_width_25_mm_height_blue_pcb_aliexpress/working_oobb_long_side.stl
+    source_sha256:
+    - 7d9dd15c66c6ffbce6321745ee706e5bd76741a6ad37adf673259abb2faabbb2
+    objects:
+    - name: Electronic Breakout Power Dc To Dc Step Down Lm2596 48 Mm Width 25 Mm
+        Height Blue Pcb Aliexpress · Wire-holder · One long side
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+print_setup:
+  printer: Bambu Lab P1S
+  nozzle_diameter_mm: 0.4
+  filaments:
+  - slot: 1
+    material: PLA
+    preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+    colour: '#000000'
+  print_settings:
+    process: oobb_base_layer_p1s
+    build_plate: Textured PEI Plate
+    layer_height_mm: 0.2
+    wall_loops: 2
+    infill_density: 30%
+    infill_pattern: tri-hexagon
+    supports_enabled: true
+    support_type: tree(auto)
+format: oobb-print-projects-v1
+scope: part
+template: source_file/print_profiles/default.3mf
+template_sha256: 2dbe41cec9ed16e34dbe2c74a136f2b2d7bc7ec4a4ba0353d2cfd04c581c8d9e
+slice_validation:
+- file: working.3mf
+  sha256: 67393f59a5601e2c5b5d96ea3932e49fb768fd4c0b7023e04923af46a7e6d50f
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 934604
+    warnings: ''
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 422448
+    warnings: ''
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 437612
+    warnings: ''
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1569837
+    warnings: ''
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1068220
+    warnings: ''
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 841518
+    warnings: ''

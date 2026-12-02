@@ -1,0 +1,94 @@
+project: oobb_part_holder_electronic_breakout_interface_gpio_expander_16_bit_mcp23017_stemma_qt_adafruit_5346
+source_paths_relative_to: repository root
+max_plates_per_file: 9
+total_plates: 3
+files:
+- file: working.3mf
+  sha256: 627c66ce16b90a202cd50b81cfb7261afcd26ffd9e28e2dc86402c959bc8a3e3
+  plates:
+  - plate: 1
+    catalogue_plate: 1
+    part_id: oobb_part_holder_electronic_breakout_interface_gpio_expander_16_bit_mcp23017_stemma_qt_adafruit_5346
+    name: Adafruit MCP23017 GPIO Expander, STEMMA QT · Standard · Full wrap
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_interface_gpio_expander_16_bit_mcp23017_stemma_qt_adafruit_5346/3dpr.stl
+    source_sha256:
+    - 0886d4b412a707db949b4963db8c61bf48da5eb000b9feb1de6e4e278d9ba418
+    objects:
+    - name: Adafruit MCP23017 GPIO Expander, STEMMA QT · Standard · Full wrap
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 2
+    catalogue_plate: 2
+    part_id: oobb_part_holder_electronic_breakout_interface_gpio_expander_16_bit_mcp23017_stemma_qt_adafruit_5346
+    name: Adafruit MCP23017 GPIO Expander, STEMMA QT · Standard · Two short sides
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_interface_gpio_expander_16_bit_mcp23017_stemma_qt_adafruit_5346/3dpr_short_sides.stl
+    source_sha256:
+    - 577c1c490f7457f1271daae089e92679c3042dfad6c9c5354c785239888e38c8
+    objects:
+    - name: Adafruit MCP23017 GPIO Expander, STEMMA QT · Standard · Two short sides
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 3
+    catalogue_plate: 3
+    part_id: oobb_part_holder_electronic_breakout_interface_gpio_expander_16_bit_mcp23017_stemma_qt_adafruit_5346
+    name: Adafruit MCP23017 GPIO Expander, STEMMA QT · Standard · One long side
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_interface_gpio_expander_16_bit_mcp23017_stemma_qt_adafruit_5346/3dpr_long_side.stl
+    source_sha256:
+    - a75149af48efa3a94710917712accab44ea702b5273e7d5ae3edbe7db13d4564
+    objects:
+    - name: Adafruit MCP23017 GPIO Expander, STEMMA QT · Standard · One long side
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+print_setup:
+  printer: Bambu Lab P1S
+  nozzle_diameter_mm: 0.4
+  filaments:
+  - slot: 1
+    material: PLA
+    preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+    colour: '#000000'
+  print_settings:
+    process: oobb_base_layer_p1s
+    build_plate: Textured PEI Plate
+    layer_height_mm: 0.2
+    wall_loops: 2
+    infill_density: 30%
+    infill_pattern: tri-hexagon
+    supports_enabled: true
+    support_type: tree(auto)
+format: oobb-print-projects-v1
+scope: part
+template: source_file/print_profiles/default.3mf
+template_sha256: 2dbe41cec9ed16e34dbe2c74a136f2b2d7bc7ec4a4ba0353d2cfd04c581c8d9e
+slice_validation:
+- file: working.3mf
+  sha256: 627c66ce16b90a202cd50b81cfb7261afcd26ffd9e28e2dc86402c959bc8a3e3
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 949494
+    warnings: ''
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 505744
+    warnings: ''
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 498058
+    warnings: ''

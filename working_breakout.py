@@ -123,8 +123,10 @@ def prune_outputs(**kwargs):
                 (folder / name).unlink(missing_ok=True)
         keep = {style["stem"] for style in part["styles"]} if part else set()
         for stem in reserved_stems - keep:
-            for extension in (".scad", ".svg"):
+            for extension in (".scad", ".svg", ".stl"):
                 (folder / (stem + extension)).unlink(missing_ok=True)
+            from working_presentation import image_name
+            (folder / image_name(stem)).unlink(missing_ok=True)
         if part is None:
             board_page = board_repository / "parts" / old["board_id"] / "README.md"
             update_section(path=board_page, section="oobb-breakout-holder", remove=True)

@@ -11,14 +11,35 @@ PCB envelope · 21 × 51 mm
 
 ## Holder styles
 
-Top views show the PCB envelope in dark green and its screw supports in gold. Each drawing opens the corresponding parametric OpenSCAD model.
+Choose a holder layout for the board.
 
-| Top view | Holder | Layout | Editable CAD |
+| Preview | Holder | Layout | Files |
 | --- | --- | --- | --- |
-| [<img src="3dpr.svg" width="116" alt="Standard, Full wrap">](3dpr.scad) | Standard | Full wrap | [OpenSCAD](3dpr.scad) |
-| [<img src="3dpr_short_sides.svg" width="116" alt="Standard, Two short sides">](3dpr_short_sides.scad) | Standard | Two short sides | [OpenSCAD](3dpr_short_sides.scad) |
-| [<img src="3dpr_long_side.svg" width="116" alt="Standard, One long side">](3dpr_long_side.scad) | Standard | One long side | [OpenSCAD](3dpr_long_side.scad) |
-| [<img src="working_oobb.svg" width="116" alt="Wire-holder, Full wrap">](working_oobb.scad) | Wire-holder | Full wrap | [OpenSCAD](working_oobb.scad) |
-| [<img src="working_oobb_short_sides.svg" width="116" alt="Wire-holder, Two short sides">](working_oobb_short_sides.scad) | Wire-holder | Two short sides | [OpenSCAD](working_oobb_short_sides.scad) |
-| [<img src="working_oobb_long_side.svg" width="116" alt="Wire-holder, One long side">](working_oobb_long_side.scad) | Wire-holder | One long side | [OpenSCAD](working_oobb_long_side.scad) |
+| [<img src="render_f315136f58.png" width="116" alt="Standard, Full wrap">](./) | Standard | Full wrap | [OpenSCAD](3dpr.scad) · [STL](3dpr.stl) |
+| [<img src="render_8827f39ac6.png" width="116" alt="Standard, Two short sides">](./) | Standard | Two short sides | [OpenSCAD](3dpr_short_sides.scad) · [STL](3dpr_short_sides.stl) |
+| [<img src="render_ee3c5f53e9.png" width="116" alt="Standard, One long side">](./) | Standard | One long side | [OpenSCAD](3dpr_long_side.scad) · [STL](3dpr_long_side.stl) |
+| [<img src="render_2ef5a31022.png" width="116" alt="Wire-holder, Full wrap">](./) | Wire-holder | Full wrap | [OpenSCAD](working_oobb.scad) · [STL](working_oobb.stl) |
+| [<img src="render_f105ce9a3c.png" width="116" alt="Wire-holder, Two short sides">](./) | Wire-holder | Two short sides | [OpenSCAD](working_oobb_short_sides.scad) · [STL](working_oobb_short_sides.stl) |
+| [<img src="render_2d62bfea02.png" width="116" alt="Wire-holder, One long side">](./) | Wire-holder | One long side | [OpenSCAD](working_oobb_long_side.scad) · [STL](working_oobb_long_side.stl) |
 <!-- breakout-holder:end -->
+
+<!-- oobb-print-projects:start -->
+## Parts
+
+### Print plates
+
+Bambu Lab P1S · 0.4 mm nozzle · PLA
+
+**[working.3mf](working.3mf)**
+
+| Plate | Design | Pieces | Print notes |
+| --- | --- | --- | --- |
+| 1 | Raspberry Pi Pico WH · Standard · Full wrap | 1 | Print one holder in the supplied orientation. |
+| 2 | Raspberry Pi Pico WH · Standard · Two short sides | 1 | Print one holder in the supplied orientation. |
+| 3 | Raspberry Pi Pico WH · Standard · One long side | 1 | Print one holder in the supplied orientation. |
+| 4 | Raspberry Pi Pico WH · Wire-holder · Full wrap | 1 | Print one holder in the supplied orientation. |
+| 5 | Raspberry Pi Pico WH · Wire-holder · Two short sides | 1 | Print one holder in the supplied orientation. |
+| 6 | Raspberry Pi Pico WH · Wire-holder · One long side | 1 | Print one holder in the supplied orientation. |
+
+[Plate details (YAML)](plates.yaml)
+<!-- oobb-print-projects:end -->

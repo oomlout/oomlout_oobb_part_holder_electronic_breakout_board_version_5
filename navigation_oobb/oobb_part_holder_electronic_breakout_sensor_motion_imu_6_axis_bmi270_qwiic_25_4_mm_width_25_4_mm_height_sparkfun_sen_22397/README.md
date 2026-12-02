@@ -1,0 +1,4 @@
+<!-- breakout-print-navigation -->
+# SparkFun BMI270 6DoF IMU, Qwiic holder
+
+[Holder designs](../../parts/oobb_part_holder_electronic_breakout_sensor_motion_imu_6_axis_bmi270_qwiic_25_4_mm_width_25_4_mm_height_sparkfun_sen_22397/) · [Print layout](3dpr.stl)

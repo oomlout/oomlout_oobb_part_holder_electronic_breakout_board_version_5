@@ -1,0 +1,94 @@
+project: oobb_part_holder_electronic_breakout_memory_fram_256_kbit_header_breakout_adafruit_1895
+source_paths_relative_to: repository root
+max_plates_per_file: 9
+total_plates: 3
+files:
+- file: working.3mf
+  sha256: 659dc8011c7bb5c4674a3c64897de35aeef9f579cdff3a3076ca103982dc4443
+  plates:
+  - plate: 1
+    catalogue_plate: 1
+    part_id: oobb_part_holder_electronic_breakout_memory_fram_256_kbit_header_breakout_adafruit_1895
+    name: Adafruit I2C FRAM, 256 Kbit / 32 KByte · Standard · Full wrap
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_memory_fram_256_kbit_header_breakout_adafruit_1895/3dpr.stl
+    source_sha256:
+    - 7b19f0b2d2eb9fe462c8e0d930b1bd4002d2aa65a5734145940fea02f8bba985
+    objects:
+    - name: Adafruit I2C FRAM, 256 Kbit / 32 KByte · Standard · Full wrap
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 2
+    catalogue_plate: 2
+    part_id: oobb_part_holder_electronic_breakout_memory_fram_256_kbit_header_breakout_adafruit_1895
+    name: Adafruit I2C FRAM, 256 Kbit / 32 KByte · Standard · Two short sides
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_memory_fram_256_kbit_header_breakout_adafruit_1895/3dpr_short_sides.stl
+    source_sha256:
+    - 60348d5864485cf9c6da35b3aaa21f88039dfdf50ba7cc8006b4956edeef0492
+    objects:
+    - name: Adafruit I2C FRAM, 256 Kbit / 32 KByte · Standard · Two short sides
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 3
+    catalogue_plate: 3
+    part_id: oobb_part_holder_electronic_breakout_memory_fram_256_kbit_header_breakout_adafruit_1895
+    name: Adafruit I2C FRAM, 256 Kbit / 32 KByte · Standard · One long side
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_memory_fram_256_kbit_header_breakout_adafruit_1895/3dpr_long_side.stl
+    source_sha256:
+    - 72b1981eebcde91dbe82d430f131fedd0a3a38958f2caeda14a820f71bdb39d1
+    objects:
+    - name: Adafruit I2C FRAM, 256 Kbit / 32 KByte · Standard · One long side
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+print_setup:
+  printer: Bambu Lab P1S
+  nozzle_diameter_mm: 0.4
+  filaments:
+  - slot: 1
+    material: PLA
+    preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+    colour: '#000000'
+  print_settings:
+    process: oobb_base_layer_p1s
+    build_plate: Textured PEI Plate
+    layer_height_mm: 0.2
+    wall_loops: 2
+    infill_density: 30%
+    infill_pattern: tri-hexagon
+    supports_enabled: true
+    support_type: tree(auto)
+format: oobb-print-projects-v1
+scope: part
+template: source_file/print_profiles/default.3mf
+template_sha256: 2dbe41cec9ed16e34dbe2c74a136f2b2d7bc7ec4a4ba0353d2cfd04c581c8d9e
+slice_validation:
+- file: working.3mf
+  sha256: 659dc8011c7bb5c4674a3c64897de35aeef9f579cdff3a3076ca103982dc4443
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 660787
+    warnings: ''
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 393154
+    warnings: ''
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 322574
+    warnings: ''

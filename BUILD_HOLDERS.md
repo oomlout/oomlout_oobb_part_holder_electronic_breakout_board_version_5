@@ -23,8 +23,15 @@ Use Python 3.11 or newer and the version-five OOBB checkout containing `componen
 ```powershell
 $oobbLibrary = (Resolve-Path ..\oomlout_oobb_version_5).Path
 python -m pip install -r (Join-Path $oobbLibrary 'requirements.txt')
+python -m pip install trimesh Pillow PyYAML
 $env:PYTHONPATH = "$oobbLibrary;$env:PYTHONPATH"
 python .\action_make_all.py
+```
+
+Install OpenSCAD and Blender and make their executables available on `PATH`. The optional Bambu Studio command-line slicer is needed to validate print profiles. To rebuild and slice every plate, run:
+
+```powershell
+python .\action_make_all.py --slice
 ```
 
 ## How the build works
@@ -35,10 +42,13 @@ python .\action_make_all.py
 | `working_oomp.materialize_breakouts` | Populated holder records | Holder metadata and both catalogue URLs in `parts/<holder-id>/working.yaml` |
 | `working_scad.build_breakouts` | Shared OOBB primitive and the per-style geometry parameters | One editable OpenSCAD file per style |
 | `working_holder_preview.main` | The same layout, PCB envelope and screw pattern | One lightweight SVG top view per style and a copy of the catalogue board image when available |
+| `working_print_stl.main` | Each editable style | A validated, connected production STL beside its SCAD |
+| `working_presentation.main` | Production STLs | Studio images for the holder catalogue |
+| `working_3mf.main` | Production STLs and the editable print template | Named, paginated 3MF print projects and compact plate descriptions in each part folder and `output/main/`; a canonical STL in each navigation leaf |
 | `working_readme.main` | Materialized records and style filenames | The holder index, individual holder pages and a backlink on each OOMP board page |
 
 The board documentation build publishes its image selection and captions in `catalogue/board_previews.json`. The holder uses these to show the same board revision on both pages. An older checkout can supply a per-board `board/board.webp` or `working_svg.svg`.
 
 The source of a dimensional correction is the OOMP board record or its upstream populate definition. New records with a usable screw pattern get a standard plate. Boards that declare the wire-adapter family get its layouts as well. Each family supports full wrap, two short sides, and one long side. An empty or unready screw pattern gets a status page so its source and holder record can still be found in either direction.
 
-Rebuild after changing a board record. Generated sections in READMEs have HTML comment markers. Keep handwritten notes outside the markers. The build runs locally without AI or network access. The only generated 3D files are parametric OpenSCAD text. The filename `3dpr.scad` is the existing OOBB name for the standard full-wrap geometry.
+Rebuild after changing a board record. Generated sections in READMEs have HTML comment markers. Keep handwritten notes outside the markers. The build runs locally without AI or network access. The filename `3dpr.scad` is the existing OOBB name for the standard full-wrap geometry. Every printable holder is a single part, so it does not need an assembly manual. Wire-adapter layouts place the wire mounting holes clear of the board standoffs to keep the printed holder connected.

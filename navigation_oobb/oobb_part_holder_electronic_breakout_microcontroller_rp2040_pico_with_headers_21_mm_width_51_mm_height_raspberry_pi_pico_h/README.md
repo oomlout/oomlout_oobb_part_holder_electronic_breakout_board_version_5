@@ -1,0 +1,4 @@
+<!-- breakout-print-navigation -->
+# Raspberry Pi Pico H holder
+
+[Holder designs](../../parts/oobb_part_holder_electronic_breakout_microcontroller_rp2040_pico_with_headers_21_mm_width_51_mm_height_raspberry_pi_pico_h/) · [Print layout](3dpr.stl)

@@ -3,6 +3,10 @@
 
 177 editable holder models for 45 of 116 OOMP board records. The catalogue also tracks boards awaiting a usable screw pattern.
 
+This is an entirely AI-generated coding project. The source code is largely unreadable by humans, but usable generated files are included. It is published so others can use their own AI tools to understand, modify and regenerate the design.
+
+AI-generated CAD images and instructions. Errors possible.
+
 [Build configuration](config_breakout.yaml) · [Regeneration instructions](BUILD_HOLDERS.md)
 
 [All boards](https://github.com/oomlout/oomp_electronic_breakout_version_5/tree/main/navigation/all/) · [Adafruit](https://github.com/oomlout/oomp_electronic_breakout_version_5/tree/main/navigation/adafruit/) · [SparkFun](https://github.com/oomlout/oomp_electronic_breakout_version_5/tree/main/navigation/sparkfun/) · [Board asset coverage](https://github.com/oomlout/oomp_electronic_breakout_version_5/tree/main/navigation/assets/)
@@ -137,3 +141,9 @@
 | [Waveshare RP2350-ZERO](https://github.com/oomlout/oomp_electronic_breakout_version_5/tree/main/parts/electronic_breakout_microcontroller_rp2350a_zero_without_headers_18_mm_width_23_5_mm_height_waveshare_rp2350_zero) | [Mounting status](parts/oobb_part_holder_electronic_breakout_microcontroller_rp2350a_zero_without_headers_18_mm_width_23_5_mm_height_waveshare_rp2350_zero/) |
 | [Adafruit ADXL335](https://github.com/oomlout/oomp_electronic_breakout_version_5/tree/main/parts/electronic_breakout_sensor_motion_accelerometer_adxl335_analog_xyz_header_breakout_adafruit_163) | [Mounting status](parts/oobb_part_holder_electronic_breakout_sensor_motion_accelerometer_adxl335_analog_xyz_header_breakout_adafruit_163/) |
 <!-- breakout-catalogue:end -->
+
+<!-- oobb-print-projects:start -->
+## 3D Print
+
+The combined 3MFs and plate summary are in [`output/main/`](output/main/). Each design has its own printer files in `parts/<id>/`.
+<!-- oobb-print-projects:end -->

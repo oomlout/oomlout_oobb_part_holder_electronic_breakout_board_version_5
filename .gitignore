@@ -173,9 +173,7 @@ cython_debug/
 #.idea/
 
 
-# Keep catalogue CAD parametric. Published board and holder previews are 2D.
-*.stl
-*.3mf
+# Publish production meshes and editable print projects alongside the CAD.
 *.amf
 *.obj
 *.ply

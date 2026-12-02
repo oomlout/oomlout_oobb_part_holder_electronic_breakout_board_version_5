@@ -1,0 +1,3853 @@
+project: OOBB breakout-board holders
+source_paths_relative_to: repository root
+max_plates_per_file: 9
+total_plates: 177
+files:
+- file: working.3mf
+  sha256: ef1cf1de057afee233724b76ead16cbf2c078932cdb6393adca18f41a44bd970
+  plates:
+  - plate: 1
+    catalogue_plate: 1
+    part_id: oobb_part_holder_electronic_breakout_input_encoder_rotary_qwiic_twist_qwiic_25_4_mm_width_30_5_mm_height_sparkfun_dev_15083
+    name: SparkFun Qwiic Twist RGB Rotary Encoder · Standard · Full wrap
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_input_encoder_rotary_qwiic_twist_qwiic_25_4_mm_width_30_5_mm_height_sparkfun_dev_15083/3dpr.stl
+    source_sha256:
+    - bef4b8e6163a8d466bd73c6d6f0506d81962e1db276990dd768024ee3a5ca285
+    objects:
+    - name: SparkFun Qwiic Twist RGB Rotary Encoder · Standard · Full wrap
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 2
+    catalogue_plate: 2
+    part_id: oobb_part_holder_electronic_breakout_input_encoder_rotary_qwiic_twist_qwiic_25_4_mm_width_30_5_mm_height_sparkfun_dev_15083
+    name: SparkFun Qwiic Twist RGB Rotary Encoder · Standard · Two short sides
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_input_encoder_rotary_qwiic_twist_qwiic_25_4_mm_width_30_5_mm_height_sparkfun_dev_15083/3dpr_short_sides.stl
+    source_sha256:
+    - 9fff06a447132d83d41630f3624fd152160afbe7f3fd62ab02dd445b1095c892
+    objects:
+    - name: SparkFun Qwiic Twist RGB Rotary Encoder · Standard · Two short sides
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 3
+    catalogue_plate: 3
+    part_id: oobb_part_holder_electronic_breakout_input_encoder_rotary_qwiic_twist_qwiic_25_4_mm_width_30_5_mm_height_sparkfun_dev_15083
+    name: SparkFun Qwiic Twist RGB Rotary Encoder · Standard · One long side
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_input_encoder_rotary_qwiic_twist_qwiic_25_4_mm_width_30_5_mm_height_sparkfun_dev_15083/3dpr_long_side.stl
+    source_sha256:
+    - 08997699e9227d388ec9c2cad787fac1691d6fbd333e48caf33b59fb9747711e
+    objects:
+    - name: SparkFun Qwiic Twist RGB Rotary Encoder · Standard · One long side
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 4
+    catalogue_plate: 4
+    part_id: oobb_part_holder_electronic_breakout_input_remote_control_servo_tester_18_mm_width_14_mm_height_purple_pcb_aliexpress
+    name: Electronic Breakout Input Remote Control Servo Tester 18 Mm Width 14 Mm
+      Height Purple Pcb Aliexpress · Standard · Full wrap
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_input_remote_control_servo_tester_18_mm_width_14_mm_height_purple_pcb_aliexpress/3dpr.stl
+    source_sha256:
+    - ba1bf41261381ae5dbf25dfe3f77beddf71db12dd984e7a0f426caeb1c982637
+    objects:
+    - name: Electronic Breakout Input Remote Control Servo Tester 18 Mm Width 14 Mm
+        Height Purple Pcb Aliexpress · Standard · Full wrap
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 5
+    catalogue_plate: 5
+    part_id: oobb_part_holder_electronic_breakout_input_remote_control_servo_tester_18_mm_width_14_mm_height_purple_pcb_aliexpress
+    name: Electronic Breakout Input Remote Control Servo Tester 18 Mm Width 14 Mm
+      Height Purple Pcb Aliexpress · Standard · Two short sides
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_input_remote_control_servo_tester_18_mm_width_14_mm_height_purple_pcb_aliexpress/3dpr_short_sides.stl
+    source_sha256:
+    - d64944273336618140ad2db7551f3f660d8da762e9c66462f12b601a959b9388
+    objects:
+    - name: Electronic Breakout Input Remote Control Servo Tester 18 Mm Width 14 Mm
+        Height Purple Pcb Aliexpress · Standard · Two short sides
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 6
+    catalogue_plate: 6
+    part_id: oobb_part_holder_electronic_breakout_input_remote_control_servo_tester_18_mm_width_14_mm_height_purple_pcb_aliexpress
+    name: Electronic Breakout Input Remote Control Servo Tester 18 Mm Width 14 Mm
+      Height Purple Pcb Aliexpress · Standard · One long side
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_input_remote_control_servo_tester_18_mm_width_14_mm_height_purple_pcb_aliexpress/3dpr_long_side.stl
+    source_sha256:
+    - 4409d9ec41ee140a36f7bc49def466623e9b78156ded5a49b510957ab4710a69
+    objects:
+    - name: Electronic Breakout Input Remote Control Servo Tester 18 Mm Width 14 Mm
+        Height Purple Pcb Aliexpress · Standard · One long side
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 7
+    catalogue_plate: 7
+    part_id: oobb_part_holder_electronic_breakout_input_remote_control_servo_tester_18_mm_width_14_mm_height_purple_pcb_aliexpress
+    name: Electronic Breakout Input Remote Control Servo Tester 18 Mm Width 14 Mm
+      Height Purple Pcb Aliexpress · Wire-holder · Full wrap
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_input_remote_control_servo_tester_18_mm_width_14_mm_height_purple_pcb_aliexpress/working_oobb.stl
+    source_sha256:
+    - a35c1c999ef4a2218c09e7c3a4641fe9e13e07a9e2329649ff6a5b24ecd8a967
+    objects:
+    - name: Electronic Breakout Input Remote Control Servo Tester 18 Mm Width 14 Mm
+        Height Purple Pcb Aliexpress · Wire-holder · Full wrap
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 8
+    catalogue_plate: 8
+    part_id: oobb_part_holder_electronic_breakout_input_remote_control_servo_tester_18_mm_width_14_mm_height_purple_pcb_aliexpress
+    name: Electronic Breakout Input Remote Control Servo Tester 18 Mm Width 14 Mm
+      Height Purple Pcb Aliexpress · Wire-holder · Two short sides
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_input_remote_control_servo_tester_18_mm_width_14_mm_height_purple_pcb_aliexpress/working_oobb_short_sides.stl
+    source_sha256:
+    - 29ad197c92928a3612505cd6e980123acbcaf691768d846ef960406055efecd7
+    objects:
+    - name: Electronic Breakout Input Remote Control Servo Tester 18 Mm Width 14 Mm
+        Height Purple Pcb Aliexpress · Wire-holder · Two short sides
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 9
+    catalogue_plate: 9
+    part_id: oobb_part_holder_electronic_breakout_input_remote_control_servo_tester_18_mm_width_14_mm_height_purple_pcb_aliexpress
+    name: Electronic Breakout Input Remote Control Servo Tester 18 Mm Width 14 Mm
+      Height Purple Pcb Aliexpress · Wire-holder · One long side
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_input_remote_control_servo_tester_18_mm_width_14_mm_height_purple_pcb_aliexpress/working_oobb_long_side.stl
+    source_sha256:
+    - 13bcbd91737c886bbc7e26d13d27fdfcd3254d166e3f68bd32cfde34590855d2
+    objects:
+    - name: Electronic Breakout Input Remote Control Servo Tester 18 Mm Width 14 Mm
+        Height Purple Pcb Aliexpress · Wire-holder · One long side
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+- file: working_2.3mf
+  sha256: b99b426b7e63caa2a10cd363eaae9a81fc24c7bc07fdf33f4c8920b24fe3600c
+  plates:
+  - plate: 1
+    catalogue_plate: 10
+    part_id: oobb_part_holder_electronic_breakout_input_touch_capacitive_mpr121_stemma_qt_adafruit_1982
+    name: Adafruit MPR121 Touch Breakout, STEMMA QT · Standard · Full wrap
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_input_touch_capacitive_mpr121_stemma_qt_adafruit_1982/3dpr.stl
+    source_sha256:
+    - 8eb13d507549716afead7e4ee58a5b8e762e2befcb8d4cb768be582cdf808158
+    objects:
+    - name: Adafruit MPR121 Touch Breakout, STEMMA QT · Standard · Full wrap
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 2
+    catalogue_plate: 11
+    part_id: oobb_part_holder_electronic_breakout_input_touch_capacitive_mpr121_stemma_qt_adafruit_1982
+    name: Adafruit MPR121 Touch Breakout, STEMMA QT · Standard · Two short sides
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_input_touch_capacitive_mpr121_stemma_qt_adafruit_1982/3dpr_short_sides.stl
+    source_sha256:
+    - 90f5536dfe85e2ab14d8b3b09a82ef91bdf719a6bb6b77f1b48ab7decc9cb629
+    objects:
+    - name: Adafruit MPR121 Touch Breakout, STEMMA QT · Standard · Two short sides
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 3
+    catalogue_plate: 12
+    part_id: oobb_part_holder_electronic_breakout_input_touch_capacitive_mpr121_stemma_qt_adafruit_1982
+    name: Adafruit MPR121 Touch Breakout, STEMMA QT · Standard · One long side
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_input_touch_capacitive_mpr121_stemma_qt_adafruit_1982/3dpr_long_side.stl
+    source_sha256:
+    - a5b832f6403ae4decf9bc81adb6780c273b31d920859d554dd479a89994bac6f
+    objects:
+    - name: Adafruit MPR121 Touch Breakout, STEMMA QT · Standard · One long side
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 4
+    catalogue_plate: 13
+    part_id: oobb_part_holder_electronic_breakout_interface_adc_general_purpose_ads1115_stemma_qt_adafruit_1085
+    name: Adafruit ADS1115, STEMMA QT · Standard · Full wrap
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_interface_adc_general_purpose_ads1115_stemma_qt_adafruit_1085/3dpr.stl
+    source_sha256:
+    - 8b6f56144f95acc2149764d5f57ff9b2a69dbc6d431a30b1942a015bf4b6c0d1
+    objects:
+    - name: Adafruit ADS1115, STEMMA QT · Standard · Full wrap
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 5
+    catalogue_plate: 14
+    part_id: oobb_part_holder_electronic_breakout_interface_adc_general_purpose_ads1115_stemma_qt_adafruit_1085
+    name: Adafruit ADS1115, STEMMA QT · Standard · Two short sides
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_interface_adc_general_purpose_ads1115_stemma_qt_adafruit_1085/3dpr_short_sides.stl
+    source_sha256:
+    - 42f1fb29696c7427fe3a4ad629834f86286bc3e4dc48c5dfa7a007f68e2f746a
+    objects:
+    - name: Adafruit ADS1115, STEMMA QT · Standard · Two short sides
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 6
+    catalogue_plate: 15
+    part_id: oobb_part_holder_electronic_breakout_interface_adc_general_purpose_ads1115_stemma_qt_adafruit_1085
+    name: Adafruit ADS1115, STEMMA QT · Standard · One long side
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_interface_adc_general_purpose_ads1115_stemma_qt_adafruit_1085/3dpr_long_side.stl
+    source_sha256:
+    - a0af682548a1a067a273371784db9031dbaa6221d84590e47ed2047c41aa00a9
+    objects:
+    - name: Adafruit ADS1115, STEMMA QT · Standard · One long side
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 7
+    catalogue_plate: 16
+    part_id: oobb_part_holder_electronic_breakout_interface_adc_load_cell_nau7802_qwiic_sparkfun_sen_15242
+    name: SparkFun Qwiic Scale, NAU7802 · Standard · Full wrap
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_interface_adc_load_cell_nau7802_qwiic_sparkfun_sen_15242/3dpr.stl
+    source_sha256:
+    - 0813d1cdc832d8eeda0cbb6135dafd31d037cbb03f17db0d9e849dae2f801c56
+    objects:
+    - name: SparkFun Qwiic Scale, NAU7802 · Standard · Full wrap
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 8
+    catalogue_plate: 17
+    part_id: oobb_part_holder_electronic_breakout_interface_adc_load_cell_nau7802_qwiic_sparkfun_sen_15242
+    name: SparkFun Qwiic Scale, NAU7802 · Standard · Two short sides
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_interface_adc_load_cell_nau7802_qwiic_sparkfun_sen_15242/3dpr_short_sides.stl
+    source_sha256:
+    - 98e1a75d848b33890537fabf8cee2364010e142d06b4db3ab672f8c78a92dae1
+    objects:
+    - name: SparkFun Qwiic Scale, NAU7802 · Standard · Two short sides
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 9
+    catalogue_plate: 18
+    part_id: oobb_part_holder_electronic_breakout_interface_adc_load_cell_nau7802_qwiic_sparkfun_sen_15242
+    name: SparkFun Qwiic Scale, NAU7802 · Standard · One long side
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_interface_adc_load_cell_nau7802_qwiic_sparkfun_sen_15242/3dpr_long_side.stl
+    source_sha256:
+    - f362e798234bee6bff530badd382434fe9e963efe61f60878c44adc54e40fe59
+    objects:
+    - name: SparkFun Qwiic Scale, NAU7802 · Standard · One long side
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+- file: working_3.3mf
+  sha256: f97e60b7d303d29c4b0ea569702498f23a3ea27fc6345805e5291cf558ed28ea
+  plates:
+  - plate: 1
+    catalogue_plate: 19
+    part_id: oobb_part_holder_electronic_breakout_interface_dac_voltage_output_mcp4725_stemma_qt_adafruit_935
+    name: Adafruit MCP4725, STEMMA QT · Standard · Full wrap
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_interface_dac_voltage_output_mcp4725_stemma_qt_adafruit_935/3dpr.stl
+    source_sha256:
+    - 8b6f56144f95acc2149764d5f57ff9b2a69dbc6d431a30b1942a015bf4b6c0d1
+    objects:
+    - name: Adafruit MCP4725, STEMMA QT · Standard · Full wrap
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 2
+    catalogue_plate: 20
+    part_id: oobb_part_holder_electronic_breakout_interface_dac_voltage_output_mcp4725_stemma_qt_adafruit_935
+    name: Adafruit MCP4725, STEMMA QT · Standard · Two short sides
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_interface_dac_voltage_output_mcp4725_stemma_qt_adafruit_935/3dpr_short_sides.stl
+    source_sha256:
+    - 42f1fb29696c7427fe3a4ad629834f86286bc3e4dc48c5dfa7a007f68e2f746a
+    objects:
+    - name: Adafruit MCP4725, STEMMA QT · Standard · Two short sides
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 3
+    catalogue_plate: 21
+    part_id: oobb_part_holder_electronic_breakout_interface_dac_voltage_output_mcp4725_stemma_qt_adafruit_935
+    name: Adafruit MCP4725, STEMMA QT · Standard · One long side
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_interface_dac_voltage_output_mcp4725_stemma_qt_adafruit_935/3dpr_long_side.stl
+    source_sha256:
+    - a0af682548a1a067a273371784db9031dbaa6221d84590e47ed2047c41aa00a9
+    objects:
+    - name: Adafruit MCP4725, STEMMA QT · Standard · One long side
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 4
+    catalogue_plate: 22
+    part_id: oobb_part_holder_electronic_breakout_interface_gpio_expander_16_bit_mcp23017_stemma_qt_adafruit_5346
+    name: Adafruit MCP23017 GPIO Expander, STEMMA QT · Standard · Full wrap
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_interface_gpio_expander_16_bit_mcp23017_stemma_qt_adafruit_5346/3dpr.stl
+    source_sha256:
+    - 0886d4b412a707db949b4963db8c61bf48da5eb000b9feb1de6e4e278d9ba418
+    objects:
+    - name: Adafruit MCP23017 GPIO Expander, STEMMA QT · Standard · Full wrap
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 5
+    catalogue_plate: 23
+    part_id: oobb_part_holder_electronic_breakout_interface_gpio_expander_16_bit_mcp23017_stemma_qt_adafruit_5346
+    name: Adafruit MCP23017 GPIO Expander, STEMMA QT · Standard · Two short sides
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_interface_gpio_expander_16_bit_mcp23017_stemma_qt_adafruit_5346/3dpr_short_sides.stl
+    source_sha256:
+    - 577c1c490f7457f1271daae089e92679c3042dfad6c9c5354c785239888e38c8
+    objects:
+    - name: Adafruit MCP23017 GPIO Expander, STEMMA QT · Standard · Two short sides
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 6
+    catalogue_plate: 24
+    part_id: oobb_part_holder_electronic_breakout_interface_gpio_expander_16_bit_mcp23017_stemma_qt_adafruit_5346
+    name: Adafruit MCP23017 GPIO Expander, STEMMA QT · Standard · One long side
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_interface_gpio_expander_16_bit_mcp23017_stemma_qt_adafruit_5346/3dpr_long_side.stl
+    source_sha256:
+    - a75149af48efa3a94710917712accab44ea702b5273e7d5ae3edbe7db13d4564
+    objects:
+    - name: Adafruit MCP23017 GPIO Expander, STEMMA QT · Standard · One long side
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 7
+    catalogue_plate: 25
+    part_id: oobb_part_holder_electronic_breakout_interface_i2c_multiplexer_tca9548a_header_breakout_adafruit_2717
+    name: Adafruit TCA9548A I2C Multiplexer · Standard · Full wrap
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_interface_i2c_multiplexer_tca9548a_header_breakout_adafruit_2717/3dpr.stl
+    source_sha256:
+    - a776cd55812ee3387b3d41ece254278b442c17d5e849cfe6ac4b8c4e4c60924d
+    objects:
+    - name: Adafruit TCA9548A I2C Multiplexer · Standard · Full wrap
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 8
+    catalogue_plate: 26
+    part_id: oobb_part_holder_electronic_breakout_interface_i2c_multiplexer_tca9548a_header_breakout_adafruit_2717
+    name: Adafruit TCA9548A I2C Multiplexer · Standard · Two short sides
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_interface_i2c_multiplexer_tca9548a_header_breakout_adafruit_2717/3dpr_short_sides.stl
+    source_sha256:
+    - 14ef1fc02aa271292e91c199759a0ed5f6f1b4e28ad5ef0c985ca12430b2c06e
+    objects:
+    - name: Adafruit TCA9548A I2C Multiplexer · Standard · Two short sides
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 9
+    catalogue_plate: 27
+    part_id: oobb_part_holder_electronic_breakout_interface_i2c_multiplexer_tca9548a_header_breakout_adafruit_2717
+    name: Adafruit TCA9548A I2C Multiplexer · Standard · One long side
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_interface_i2c_multiplexer_tca9548a_header_breakout_adafruit_2717/3dpr_long_side.stl
+    source_sha256:
+    - b037ad83e706e6c9959fb74252805a0f06dc5f22338795e7b868b2abe8a47430
+    objects:
+    - name: Adafruit TCA9548A I2C Multiplexer · Standard · One long side
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+- file: working_4.3mf
+  sha256: 6e7d97ebb9852d40b36f2b5e2977cebaa33ce69e36da18a973147b004b6bf15d
+  plates:
+  - plate: 1
+    catalogue_plate: 28
+    part_id: oobb_part_holder_electronic_breakout_memory_fram_256_kbit_header_breakout_adafruit_1895
+    name: Adafruit I2C FRAM, 256 Kbit / 32 KByte · Standard · Full wrap
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_memory_fram_256_kbit_header_breakout_adafruit_1895/3dpr.stl
+    source_sha256:
+    - 7b19f0b2d2eb9fe462c8e0d930b1bd4002d2aa65a5734145940fea02f8bba985
+    objects:
+    - name: Adafruit I2C FRAM, 256 Kbit / 32 KByte · Standard · Full wrap
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 2
+    catalogue_plate: 29
+    part_id: oobb_part_holder_electronic_breakout_memory_fram_256_kbit_header_breakout_adafruit_1895
+    name: Adafruit I2C FRAM, 256 Kbit / 32 KByte · Standard · Two short sides
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_memory_fram_256_kbit_header_breakout_adafruit_1895/3dpr_short_sides.stl
+    source_sha256:
+    - 60348d5864485cf9c6da35b3aaa21f88039dfdf50ba7cc8006b4956edeef0492
+    objects:
+    - name: Adafruit I2C FRAM, 256 Kbit / 32 KByte · Standard · Two short sides
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 3
+    catalogue_plate: 30
+    part_id: oobb_part_holder_electronic_breakout_memory_fram_256_kbit_header_breakout_adafruit_1895
+    name: Adafruit I2C FRAM, 256 Kbit / 32 KByte · Standard · One long side
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_memory_fram_256_kbit_header_breakout_adafruit_1895/3dpr_long_side.stl
+    source_sha256:
+    - 72b1981eebcde91dbe82d430f131fedd0a3a38958f2caeda14a820f71bdb39d1
+    objects:
+    - name: Adafruit I2C FRAM, 256 Kbit / 32 KByte · Standard · One long side
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 4
+    catalogue_plate: 31
+    part_id: oobb_part_holder_electronic_breakout_microcontroller_esp32_c3_m5stamp_c3u_20_mm_width_34_mm_height_m5stack_stamp_c3u
+    name: M5Stack Stamp-C3U · Standard · Full wrap
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_microcontroller_esp32_c3_m5stamp_c3u_20_mm_width_34_mm_height_m5stack_stamp_c3u/3dpr.stl
+    source_sha256:
+    - c54f2f768ddd724444d14bae84130b2648edbb98782796ace6d72b93fda08564
+    objects:
+    - name: M5Stack Stamp-C3U · Standard · Full wrap
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 5
+    catalogue_plate: 32
+    part_id: oobb_part_holder_electronic_breakout_microcontroller_esp32_c3_m5stamp_c3u_20_mm_width_34_mm_height_m5stack_stamp_c3u
+    name: M5Stack Stamp-C3U · Standard · Two short sides
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_microcontroller_esp32_c3_m5stamp_c3u_20_mm_width_34_mm_height_m5stack_stamp_c3u/3dpr_short_sides.stl
+    source_sha256:
+    - ffd0fc6eeb6af560eb26dafdbd1f327b4ec240cd9fe6da48750a21e2dcfb30d9
+    objects:
+    - name: M5Stack Stamp-C3U · Standard · Two short sides
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 6
+    catalogue_plate: 33
+    part_id: oobb_part_holder_electronic_breakout_microcontroller_esp32_c3_m5stamp_c3u_20_mm_width_34_mm_height_m5stack_stamp_c3u
+    name: M5Stack Stamp-C3U · Standard · One long side
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_microcontroller_esp32_c3_m5stamp_c3u_20_mm_width_34_mm_height_m5stack_stamp_c3u/3dpr_long_side.stl
+    source_sha256:
+    - c4e463f7ce45d61cd3aa69c2847c2a7d5356aa4949de198c0888ad3552f7b496
+    objects:
+    - name: M5Stack Stamp-C3U · Standard · One long side
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 7
+    catalogue_plate: 34
+    part_id: oobb_part_holder_electronic_breakout_microcontroller_esp32_c3_m5stamp_c3u_20_mm_width_34_mm_height_m5stack_stamp_c3u
+    name: M5Stack Stamp-C3U · Wire-holder · Full wrap
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_microcontroller_esp32_c3_m5stamp_c3u_20_mm_width_34_mm_height_m5stack_stamp_c3u/working_oobb.stl
+    source_sha256:
+    - c0f9d521be5e832c90b7fed84f100833224fad4769d711420f2c2def4bca7068
+    objects:
+    - name: M5Stack Stamp-C3U · Wire-holder · Full wrap
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 8
+    catalogue_plate: 35
+    part_id: oobb_part_holder_electronic_breakout_microcontroller_esp32_c3_m5stamp_c3u_20_mm_width_34_mm_height_m5stack_stamp_c3u
+    name: M5Stack Stamp-C3U · Wire-holder · Two short sides
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_microcontroller_esp32_c3_m5stamp_c3u_20_mm_width_34_mm_height_m5stack_stamp_c3u/working_oobb_short_sides.stl
+    source_sha256:
+    - 795e81072b3417a191599a8e6f8c503c130c4ad1deeb29a6aa973b616a4169c3
+    objects:
+    - name: M5Stack Stamp-C3U · Wire-holder · Two short sides
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 9
+    catalogue_plate: 36
+    part_id: oobb_part_holder_electronic_breakout_microcontroller_esp32_c3_m5stamp_c3u_20_mm_width_34_mm_height_m5stack_stamp_c3u
+    name: M5Stack Stamp-C3U · Wire-holder · One long side
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_microcontroller_esp32_c3_m5stamp_c3u_20_mm_width_34_mm_height_m5stack_stamp_c3u/working_oobb_long_side.stl
+    source_sha256:
+    - ebe5b99864902ed52bdfb6039ebbf91035ebe38c9bd40cecab9983fd5c3b577c
+    objects:
+    - name: M5Stack Stamp-C3U · Wire-holder · One long side
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+- file: working_5.3mf
+  sha256: 91680397b701429eaab70961d1e46d223065ead47f0d60bcfe69a3f6485d18e8
+  plates:
+  - plate: 1
+    catalogue_plate: 37
+    part_id: oobb_part_holder_electronic_breakout_microcontroller_esp32_s3_feather_esp32_s3_22_7_mm_width_52_3_mm_height_28_pins_adafruit_5477
+    name: Adafruit ESP32-S3 Feather 4MB Flash / 2MB PSRAM (5477) · Standard · Full
+      wrap
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_microcontroller_esp32_s3_feather_esp32_s3_22_7_mm_width_52_3_mm_height_28_pins_adafruit_5477/3dpr.stl
+    source_sha256:
+    - 44180e1fef40d4c0b5965dd2fa177bfeb1f432f778c980a0861663ceb5e89150
+    objects:
+    - name: Adafruit ESP32-S3 Feather 4MB Flash / 2MB PSRAM (5477) · Standard · Full
+        wrap
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 2
+    catalogue_plate: 38
+    part_id: oobb_part_holder_electronic_breakout_microcontroller_esp32_s3_feather_esp32_s3_22_7_mm_width_52_3_mm_height_28_pins_adafruit_5477
+    name: Adafruit ESP32-S3 Feather 4MB Flash / 2MB PSRAM (5477) · Standard · Two
+      short sides
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_microcontroller_esp32_s3_feather_esp32_s3_22_7_mm_width_52_3_mm_height_28_pins_adafruit_5477/3dpr_short_sides.stl
+    source_sha256:
+    - f5676dbb1f9042714c3f26d312a67ef051c3280295e2680470fd560c15fca282
+    objects:
+    - name: Adafruit ESP32-S3 Feather 4MB Flash / 2MB PSRAM (5477) · Standard · Two
+        short sides
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 3
+    catalogue_plate: 39
+    part_id: oobb_part_holder_electronic_breakout_microcontroller_esp32_s3_feather_esp32_s3_22_7_mm_width_52_3_mm_height_28_pins_adafruit_5477
+    name: Adafruit ESP32-S3 Feather 4MB Flash / 2MB PSRAM (5477) · Standard · One
+      long side
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_microcontroller_esp32_s3_feather_esp32_s3_22_7_mm_width_52_3_mm_height_28_pins_adafruit_5477/3dpr_long_side.stl
+    source_sha256:
+    - 2895c2bc6a5adeb8e2a07979bb30d14b7fbea64d1b85abd2420abe2ae8f3ac27
+    objects:
+    - name: Adafruit ESP32-S3 Feather 4MB Flash / 2MB PSRAM (5477) · Standard · One
+        long side
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 4
+    catalogue_plate: 40
+    part_id: oobb_part_holder_electronic_breakout_microcontroller_esp32_wroom_32_huzzah32_feather_22_7_mm_width_51_mm_height_28_pins_adafruit_3405
+    name: Adafruit HUZZAH32 ESP32 Feather (3405) · Standard · Full wrap
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_microcontroller_esp32_wroom_32_huzzah32_feather_22_7_mm_width_51_mm_height_28_pins_adafruit_3405/3dpr.stl
+    source_sha256:
+    - 44180e1fef40d4c0b5965dd2fa177bfeb1f432f778c980a0861663ceb5e89150
+    objects:
+    - name: Adafruit HUZZAH32 ESP32 Feather (3405) · Standard · Full wrap
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 5
+    catalogue_plate: 41
+    part_id: oobb_part_holder_electronic_breakout_microcontroller_esp32_wroom_32_huzzah32_feather_22_7_mm_width_51_mm_height_28_pins_adafruit_3405
+    name: Adafruit HUZZAH32 ESP32 Feather (3405) · Standard · Two short sides
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_microcontroller_esp32_wroom_32_huzzah32_feather_22_7_mm_width_51_mm_height_28_pins_adafruit_3405/3dpr_short_sides.stl
+    source_sha256:
+    - f5676dbb1f9042714c3f26d312a67ef051c3280295e2680470fd560c15fca282
+    objects:
+    - name: Adafruit HUZZAH32 ESP32 Feather (3405) · Standard · Two short sides
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 6
+    catalogue_plate: 42
+    part_id: oobb_part_holder_electronic_breakout_microcontroller_esp32_wroom_32_huzzah32_feather_22_7_mm_width_51_mm_height_28_pins_adafruit_3405
+    name: Adafruit HUZZAH32 ESP32 Feather (3405) · Standard · One long side
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_microcontroller_esp32_wroom_32_huzzah32_feather_22_7_mm_width_51_mm_height_28_pins_adafruit_3405/3dpr_long_side.stl
+    source_sha256:
+    - 2895c2bc6a5adeb8e2a07979bb30d14b7fbea64d1b85abd2420abe2ae8f3ac27
+    objects:
+    - name: Adafruit HUZZAH32 ESP32 Feather (3405) · Standard · One long side
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 7
+    catalogue_plate: 43
+    part_id: oobb_part_holder_electronic_breakout_microcontroller_esp32_wroom_32_huzzah32_feather_22_7_mm_width_51_mm_height_28_pins_adafruit_3405
+    name: Adafruit HUZZAH32 ESP32 Feather (3405) · Wire-holder · Full wrap
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_microcontroller_esp32_wroom_32_huzzah32_feather_22_7_mm_width_51_mm_height_28_pins_adafruit_3405/working_oobb.stl
+    source_sha256:
+    - 37737009a9d4243ac70df37fb96725bb4f3e3d4d2f03e3a3fcdeac2e2b777567
+    objects:
+    - name: Adafruit HUZZAH32 ESP32 Feather (3405) · Wire-holder · Full wrap
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 8
+    catalogue_plate: 44
+    part_id: oobb_part_holder_electronic_breakout_microcontroller_esp32_wroom_32_huzzah32_feather_22_7_mm_width_51_mm_height_28_pins_adafruit_3405
+    name: Adafruit HUZZAH32 ESP32 Feather (3405) · Wire-holder · Two short sides
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_microcontroller_esp32_wroom_32_huzzah32_feather_22_7_mm_width_51_mm_height_28_pins_adafruit_3405/working_oobb_short_sides.stl
+    source_sha256:
+    - aad19e0af679a4722e43827016dfcb3b72b71345b0c00dae37351a5db863d478
+    objects:
+    - name: Adafruit HUZZAH32 ESP32 Feather (3405) · Wire-holder · Two short sides
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 9
+    catalogue_plate: 45
+    part_id: oobb_part_holder_electronic_breakout_microcontroller_esp32_wroom_32_huzzah32_feather_22_7_mm_width_51_mm_height_28_pins_adafruit_3405
+    name: Adafruit HUZZAH32 ESP32 Feather (3405) · Wire-holder · One long side
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_microcontroller_esp32_wroom_32_huzzah32_feather_22_7_mm_width_51_mm_height_28_pins_adafruit_3405/working_oobb_long_side.stl
+    source_sha256:
+    - 32d3233292fb639baf8a65eb22af83806f96f14dce55571fa8cd1b0bd00ca14f
+    objects:
+    - name: Adafruit HUZZAH32 ESP32 Feather (3405) · Wire-holder · One long side
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+- file: working_6.3mf
+  sha256: b1595187d0b7d910fae3ba42ec38debd6a622959a1d886989ea06a577ec52bf3
+  plates:
+  - plate: 1
+    catalogue_plate: 46
+    part_id: oobb_part_holder_electronic_breakout_microcontroller_rp2040_feather_without_headers_22_86_mm_width_50_8_mm_height_adafruit_4884
+    name: Adafruit Feather RP2040 · Standard · Full wrap
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_microcontroller_rp2040_feather_without_headers_22_86_mm_width_50_8_mm_height_adafruit_4884/3dpr.stl
+    source_sha256:
+    - cb02ed86bd93cb743a4d94ef8b8cec0cff50009ca1c4db912295257e50ec1eb7
+    objects:
+    - name: Adafruit Feather RP2040 · Standard · Full wrap
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 2
+    catalogue_plate: 47
+    part_id: oobb_part_holder_electronic_breakout_microcontroller_rp2040_feather_without_headers_22_86_mm_width_50_8_mm_height_adafruit_4884
+    name: Adafruit Feather RP2040 · Standard · Two short sides
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_microcontroller_rp2040_feather_without_headers_22_86_mm_width_50_8_mm_height_adafruit_4884/3dpr_short_sides.stl
+    source_sha256:
+    - 98edf3123e59a69502f1df64ad6175a8fa8bb36265d81a70ec925a6ed81ff9f8
+    objects:
+    - name: Adafruit Feather RP2040 · Standard · Two short sides
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 3
+    catalogue_plate: 48
+    part_id: oobb_part_holder_electronic_breakout_microcontroller_rp2040_feather_without_headers_22_86_mm_width_50_8_mm_height_adafruit_4884
+    name: Adafruit Feather RP2040 · Standard · One long side
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_microcontroller_rp2040_feather_without_headers_22_86_mm_width_50_8_mm_height_adafruit_4884/3dpr_long_side.stl
+    source_sha256:
+    - 82eb1fe6c0ea43b6400013608de6f2621ca6e9839ce50f3412091c25c71f1827
+    objects:
+    - name: Adafruit Feather RP2040 · Standard · One long side
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 4
+    catalogue_plate: 49
+    part_id: oobb_part_holder_electronic_breakout_microcontroller_rp2040_pico_wifi_bluetooth_with_headers_21_mm_width_51_mm_height_raspberry_pi_pico_wh
+    name: Raspberry Pi Pico WH · Standard · Full wrap
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_microcontroller_rp2040_pico_wifi_bluetooth_with_headers_21_mm_width_51_mm_height_raspberry_pi_pico_wh/3dpr.stl
+    source_sha256:
+    - 93303845a8754960499a02902b56ef083d075c4b2f0773b34bf3485631b6e16c
+    objects:
+    - name: Raspberry Pi Pico WH · Standard · Full wrap
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 5
+    catalogue_plate: 50
+    part_id: oobb_part_holder_electronic_breakout_microcontroller_rp2040_pico_wifi_bluetooth_with_headers_21_mm_width_51_mm_height_raspberry_pi_pico_wh
+    name: Raspberry Pi Pico WH · Standard · Two short sides
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_microcontroller_rp2040_pico_wifi_bluetooth_with_headers_21_mm_width_51_mm_height_raspberry_pi_pico_wh/3dpr_short_sides.stl
+    source_sha256:
+    - 04e0c71a4836f6f67d23ad6812415419332353a987892347eebf0a5bf48de45b
+    objects:
+    - name: Raspberry Pi Pico WH · Standard · Two short sides
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 6
+    catalogue_plate: 51
+    part_id: oobb_part_holder_electronic_breakout_microcontroller_rp2040_pico_wifi_bluetooth_with_headers_21_mm_width_51_mm_height_raspberry_pi_pico_wh
+    name: Raspberry Pi Pico WH · Standard · One long side
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_microcontroller_rp2040_pico_wifi_bluetooth_with_headers_21_mm_width_51_mm_height_raspberry_pi_pico_wh/3dpr_long_side.stl
+    source_sha256:
+    - 1deaf95362b35a427155ad524203ec6f9aae4ade9822cf7272177e75bbef6686
+    objects:
+    - name: Raspberry Pi Pico WH · Standard · One long side
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 7
+    catalogue_plate: 52
+    part_id: oobb_part_holder_electronic_breakout_microcontroller_rp2040_pico_wifi_bluetooth_with_headers_21_mm_width_51_mm_height_raspberry_pi_pico_wh
+    name: Raspberry Pi Pico WH · Wire-holder · Full wrap
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_microcontroller_rp2040_pico_wifi_bluetooth_with_headers_21_mm_width_51_mm_height_raspberry_pi_pico_wh/working_oobb.stl
+    source_sha256:
+    - c6d7a201106eab5c24d7513a3f204d716ef2db844e1b1c275053918e13e5cc75
+    objects:
+    - name: Raspberry Pi Pico WH · Wire-holder · Full wrap
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 8
+    catalogue_plate: 53
+    part_id: oobb_part_holder_electronic_breakout_microcontroller_rp2040_pico_wifi_bluetooth_with_headers_21_mm_width_51_mm_height_raspberry_pi_pico_wh
+    name: Raspberry Pi Pico WH · Wire-holder · Two short sides
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_microcontroller_rp2040_pico_wifi_bluetooth_with_headers_21_mm_width_51_mm_height_raspberry_pi_pico_wh/working_oobb_short_sides.stl
+    source_sha256:
+    - 86750ab9961da62eca2ccca61a83fcaaa1d55b1e1bbc932c38ba7c04529cfd54
+    objects:
+    - name: Raspberry Pi Pico WH · Wire-holder · Two short sides
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 9
+    catalogue_plate: 54
+    part_id: oobb_part_holder_electronic_breakout_microcontroller_rp2040_pico_wifi_bluetooth_with_headers_21_mm_width_51_mm_height_raspberry_pi_pico_wh
+    name: Raspberry Pi Pico WH · Wire-holder · One long side
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_microcontroller_rp2040_pico_wifi_bluetooth_with_headers_21_mm_width_51_mm_height_raspberry_pi_pico_wh/working_oobb_long_side.stl
+    source_sha256:
+    - 8dbeeb9014b09537c72d868b5c0e66063ed1558c85e7784f1dfda3247eb8cfb8
+    objects:
+    - name: Raspberry Pi Pico WH · Wire-holder · One long side
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+- file: working_7.3mf
+  sha256: 8e3e2989ea18be7d277c33c10ea10ef66ef9789091673a883ef74b3a58dc3df0
+  plates:
+  - plate: 1
+    catalogue_plate: 55
+    part_id: oobb_part_holder_electronic_breakout_microcontroller_rp2040_pico_wifi_bluetooth_without_headers_21_mm_width_51_mm_height_raspberry_pi_pico_w
+    name: Raspberry Pi Pico W · Standard · Full wrap
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_microcontroller_rp2040_pico_wifi_bluetooth_without_headers_21_mm_width_51_mm_height_raspberry_pi_pico_w/3dpr.stl
+    source_sha256:
+    - 93303845a8754960499a02902b56ef083d075c4b2f0773b34bf3485631b6e16c
+    objects:
+    - name: Raspberry Pi Pico W · Standard · Full wrap
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 2
+    catalogue_plate: 56
+    part_id: oobb_part_holder_electronic_breakout_microcontroller_rp2040_pico_wifi_bluetooth_without_headers_21_mm_width_51_mm_height_raspberry_pi_pico_w
+    name: Raspberry Pi Pico W · Standard · Two short sides
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_microcontroller_rp2040_pico_wifi_bluetooth_without_headers_21_mm_width_51_mm_height_raspberry_pi_pico_w/3dpr_short_sides.stl
+    source_sha256:
+    - 04e0c71a4836f6f67d23ad6812415419332353a987892347eebf0a5bf48de45b
+    objects:
+    - name: Raspberry Pi Pico W · Standard · Two short sides
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 3
+    catalogue_plate: 57
+    part_id: oobb_part_holder_electronic_breakout_microcontroller_rp2040_pico_wifi_bluetooth_without_headers_21_mm_width_51_mm_height_raspberry_pi_pico_w
+    name: Raspberry Pi Pico W · Standard · One long side
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_microcontroller_rp2040_pico_wifi_bluetooth_without_headers_21_mm_width_51_mm_height_raspberry_pi_pico_w/3dpr_long_side.stl
+    source_sha256:
+    - 1deaf95362b35a427155ad524203ec6f9aae4ade9822cf7272177e75bbef6686
+    objects:
+    - name: Raspberry Pi Pico W · Standard · One long side
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 4
+    catalogue_plate: 58
+    part_id: oobb_part_holder_electronic_breakout_microcontroller_rp2040_pico_wifi_bluetooth_without_headers_21_mm_width_51_mm_height_raspberry_pi_pico_w
+    name: Raspberry Pi Pico W · Wire-holder · Full wrap
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_microcontroller_rp2040_pico_wifi_bluetooth_without_headers_21_mm_width_51_mm_height_raspberry_pi_pico_w/working_oobb.stl
+    source_sha256:
+    - c6d7a201106eab5c24d7513a3f204d716ef2db844e1b1c275053918e13e5cc75
+    objects:
+    - name: Raspberry Pi Pico W · Wire-holder · Full wrap
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 5
+    catalogue_plate: 59
+    part_id: oobb_part_holder_electronic_breakout_microcontroller_rp2040_pico_wifi_bluetooth_without_headers_21_mm_width_51_mm_height_raspberry_pi_pico_w
+    name: Raspberry Pi Pico W · Wire-holder · Two short sides
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_microcontroller_rp2040_pico_wifi_bluetooth_without_headers_21_mm_width_51_mm_height_raspberry_pi_pico_w/working_oobb_short_sides.stl
+    source_sha256:
+    - 86750ab9961da62eca2ccca61a83fcaaa1d55b1e1bbc932c38ba7c04529cfd54
+    objects:
+    - name: Raspberry Pi Pico W · Wire-holder · Two short sides
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 6
+    catalogue_plate: 60
+    part_id: oobb_part_holder_electronic_breakout_microcontroller_rp2040_pico_wifi_bluetooth_without_headers_21_mm_width_51_mm_height_raspberry_pi_pico_w
+    name: Raspberry Pi Pico W · Wire-holder · One long side
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_microcontroller_rp2040_pico_wifi_bluetooth_without_headers_21_mm_width_51_mm_height_raspberry_pi_pico_w/working_oobb_long_side.stl
+    source_sha256:
+    - 8dbeeb9014b09537c72d868b5c0e66063ed1558c85e7784f1dfda3247eb8cfb8
+    objects:
+    - name: Raspberry Pi Pico W · Wire-holder · One long side
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 7
+    catalogue_plate: 61
+    part_id: oobb_part_holder_electronic_breakout_microcontroller_rp2040_pico_with_headers_21_mm_width_51_mm_height_raspberry_pi_pico_h
+    name: Raspberry Pi Pico H · Standard · Full wrap
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_microcontroller_rp2040_pico_with_headers_21_mm_width_51_mm_height_raspberry_pi_pico_h/3dpr.stl
+    source_sha256:
+    - 93303845a8754960499a02902b56ef083d075c4b2f0773b34bf3485631b6e16c
+    objects:
+    - name: Raspberry Pi Pico H · Standard · Full wrap
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 8
+    catalogue_plate: 62
+    part_id: oobb_part_holder_electronic_breakout_microcontroller_rp2040_pico_with_headers_21_mm_width_51_mm_height_raspberry_pi_pico_h
+    name: Raspberry Pi Pico H · Standard · Two short sides
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_microcontroller_rp2040_pico_with_headers_21_mm_width_51_mm_height_raspberry_pi_pico_h/3dpr_short_sides.stl
+    source_sha256:
+    - 04e0c71a4836f6f67d23ad6812415419332353a987892347eebf0a5bf48de45b
+    objects:
+    - name: Raspberry Pi Pico H · Standard · Two short sides
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 9
+    catalogue_plate: 63
+    part_id: oobb_part_holder_electronic_breakout_microcontroller_rp2040_pico_with_headers_21_mm_width_51_mm_height_raspberry_pi_pico_h
+    name: Raspberry Pi Pico H · Standard · One long side
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_microcontroller_rp2040_pico_with_headers_21_mm_width_51_mm_height_raspberry_pi_pico_h/3dpr_long_side.stl
+    source_sha256:
+    - 1deaf95362b35a427155ad524203ec6f9aae4ade9822cf7272177e75bbef6686
+    objects:
+    - name: Raspberry Pi Pico H · Standard · One long side
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+- file: working_8.3mf
+  sha256: c55fd98d26cf511992f3789ca1b6053af11d02f04d6feeaf35922405b2b41870
+  plates:
+  - plate: 1
+    catalogue_plate: 64
+    part_id: oobb_part_holder_electronic_breakout_microcontroller_rp2040_pico_with_headers_21_mm_width_51_mm_height_raspberry_pi_pico_h
+    name: Raspberry Pi Pico H · Wire-holder · Full wrap
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_microcontroller_rp2040_pico_with_headers_21_mm_width_51_mm_height_raspberry_pi_pico_h/working_oobb.stl
+    source_sha256:
+    - c6d7a201106eab5c24d7513a3f204d716ef2db844e1b1c275053918e13e5cc75
+    objects:
+    - name: Raspberry Pi Pico H · Wire-holder · Full wrap
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 2
+    catalogue_plate: 65
+    part_id: oobb_part_holder_electronic_breakout_microcontroller_rp2040_pico_with_headers_21_mm_width_51_mm_height_raspberry_pi_pico_h
+    name: Raspberry Pi Pico H · Wire-holder · Two short sides
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_microcontroller_rp2040_pico_with_headers_21_mm_width_51_mm_height_raspberry_pi_pico_h/working_oobb_short_sides.stl
+    source_sha256:
+    - 86750ab9961da62eca2ccca61a83fcaaa1d55b1e1bbc932c38ba7c04529cfd54
+    objects:
+    - name: Raspberry Pi Pico H · Wire-holder · Two short sides
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 3
+    catalogue_plate: 66
+    part_id: oobb_part_holder_electronic_breakout_microcontroller_rp2040_pico_with_headers_21_mm_width_51_mm_height_raspberry_pi_pico_h
+    name: Raspberry Pi Pico H · Wire-holder · One long side
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_microcontroller_rp2040_pico_with_headers_21_mm_width_51_mm_height_raspberry_pi_pico_h/working_oobb_long_side.stl
+    source_sha256:
+    - 8dbeeb9014b09537c72d868b5c0e66063ed1558c85e7784f1dfda3247eb8cfb8
+    objects:
+    - name: Raspberry Pi Pico H · Wire-holder · One long side
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 4
+    catalogue_plate: 67
+    part_id: oobb_part_holder_electronic_breakout_microcontroller_rp2040_pico_without_headers_21_mm_width_51_mm_height_raspberry_pi_pico
+    name: Raspberry Pi Pico · Standard · Full wrap
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_microcontroller_rp2040_pico_without_headers_21_mm_width_51_mm_height_raspberry_pi_pico/3dpr.stl
+    source_sha256:
+    - 93303845a8754960499a02902b56ef083d075c4b2f0773b34bf3485631b6e16c
+    objects:
+    - name: Raspberry Pi Pico · Standard · Full wrap
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 5
+    catalogue_plate: 68
+    part_id: oobb_part_holder_electronic_breakout_microcontroller_rp2040_pico_without_headers_21_mm_width_51_mm_height_raspberry_pi_pico
+    name: Raspberry Pi Pico · Standard · Two short sides
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_microcontroller_rp2040_pico_without_headers_21_mm_width_51_mm_height_raspberry_pi_pico/3dpr_short_sides.stl
+    source_sha256:
+    - 04e0c71a4836f6f67d23ad6812415419332353a987892347eebf0a5bf48de45b
+    objects:
+    - name: Raspberry Pi Pico · Standard · Two short sides
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 6
+    catalogue_plate: 69
+    part_id: oobb_part_holder_electronic_breakout_microcontroller_rp2040_pico_without_headers_21_mm_width_51_mm_height_raspberry_pi_pico
+    name: Raspberry Pi Pico · Standard · One long side
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_microcontroller_rp2040_pico_without_headers_21_mm_width_51_mm_height_raspberry_pi_pico/3dpr_long_side.stl
+    source_sha256:
+    - 1deaf95362b35a427155ad524203ec6f9aae4ade9822cf7272177e75bbef6686
+    objects:
+    - name: Raspberry Pi Pico · Standard · One long side
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 7
+    catalogue_plate: 70
+    part_id: oobb_part_holder_electronic_breakout_microcontroller_rp2040_pico_without_headers_21_mm_width_51_mm_height_raspberry_pi_pico
+    name: Raspberry Pi Pico · Wire-holder · Full wrap
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_microcontroller_rp2040_pico_without_headers_21_mm_width_51_mm_height_raspberry_pi_pico/working_oobb.stl
+    source_sha256:
+    - c6d7a201106eab5c24d7513a3f204d716ef2db844e1b1c275053918e13e5cc75
+    objects:
+    - name: Raspberry Pi Pico · Wire-holder · Full wrap
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 8
+    catalogue_plate: 71
+    part_id: oobb_part_holder_electronic_breakout_microcontroller_rp2040_pico_without_headers_21_mm_width_51_mm_height_raspberry_pi_pico
+    name: Raspberry Pi Pico · Wire-holder · Two short sides
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_microcontroller_rp2040_pico_without_headers_21_mm_width_51_mm_height_raspberry_pi_pico/working_oobb_short_sides.stl
+    source_sha256:
+    - 86750ab9961da62eca2ccca61a83fcaaa1d55b1e1bbc932c38ba7c04529cfd54
+    objects:
+    - name: Raspberry Pi Pico · Wire-holder · Two short sides
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 9
+    catalogue_plate: 72
+    part_id: oobb_part_holder_electronic_breakout_microcontroller_rp2040_pico_without_headers_21_mm_width_51_mm_height_raspberry_pi_pico
+    name: Raspberry Pi Pico · Wire-holder · One long side
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_microcontroller_rp2040_pico_without_headers_21_mm_width_51_mm_height_raspberry_pi_pico/working_oobb_long_side.stl
+    source_sha256:
+    - 8dbeeb9014b09537c72d868b5c0e66063ed1558c85e7784f1dfda3247eb8cfb8
+    objects:
+    - name: Raspberry Pi Pico · Wire-holder · One long side
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+- file: working_9.3mf
+  sha256: c1bb48daf3e32cdf284da3cd914f0df9ba71311d4516d89af86a3fce47735940
+  plates:
+  - plate: 1
+    catalogue_plate: 73
+    part_id: oobb_part_holder_electronic_breakout_microcontroller_rp2350a_feather_without_headers_22_86_mm_width_50_8_mm_height_hstx_adafruit_6000
+    name: Adafruit Feather RP2350 HSTX · Standard · Full wrap
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_microcontroller_rp2350a_feather_without_headers_22_86_mm_width_50_8_mm_height_hstx_adafruit_6000/3dpr.stl
+    source_sha256:
+    - cb02ed86bd93cb743a4d94ef8b8cec0cff50009ca1c4db912295257e50ec1eb7
+    objects:
+    - name: Adafruit Feather RP2350 HSTX · Standard · Full wrap
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 2
+    catalogue_plate: 74
+    part_id: oobb_part_holder_electronic_breakout_microcontroller_rp2350a_feather_without_headers_22_86_mm_width_50_8_mm_height_hstx_adafruit_6000
+    name: Adafruit Feather RP2350 HSTX · Standard · Two short sides
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_microcontroller_rp2350a_feather_without_headers_22_86_mm_width_50_8_mm_height_hstx_adafruit_6000/3dpr_short_sides.stl
+    source_sha256:
+    - 98edf3123e59a69502f1df64ad6175a8fa8bb36265d81a70ec925a6ed81ff9f8
+    objects:
+    - name: Adafruit Feather RP2350 HSTX · Standard · Two short sides
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 3
+    catalogue_plate: 75
+    part_id: oobb_part_holder_electronic_breakout_microcontroller_rp2350a_feather_without_headers_22_86_mm_width_50_8_mm_height_hstx_adafruit_6000
+    name: Adafruit Feather RP2350 HSTX · Standard · One long side
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_microcontroller_rp2350a_feather_without_headers_22_86_mm_width_50_8_mm_height_hstx_adafruit_6000/3dpr_long_side.stl
+    source_sha256:
+    - 82eb1fe6c0ea43b6400013608de6f2621ca6e9839ce50f3412091c25c71f1827
+    objects:
+    - name: Adafruit Feather RP2350 HSTX · Standard · One long side
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 4
+    catalogue_plate: 76
+    part_id: oobb_part_holder_electronic_breakout_microcontroller_rp2350a_pico_wifi_bluetooth_with_headers_21_mm_width_51_mm_height_raspberry_pi_pico_2_w_with_headers
+    name: Raspberry Pi Pico 2 W With Headers · Standard · Full wrap
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_microcontroller_rp2350a_pico_wifi_bluetooth_with_headers_21_mm_width_51_mm_height_raspberry_pi_pico_2_w_with_headers/3dpr.stl
+    source_sha256:
+    - 93303845a8754960499a02902b56ef083d075c4b2f0773b34bf3485631b6e16c
+    objects:
+    - name: Raspberry Pi Pico 2 W With Headers · Standard · Full wrap
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 5
+    catalogue_plate: 77
+    part_id: oobb_part_holder_electronic_breakout_microcontroller_rp2350a_pico_wifi_bluetooth_with_headers_21_mm_width_51_mm_height_raspberry_pi_pico_2_w_with_headers
+    name: Raspberry Pi Pico 2 W With Headers · Standard · Two short sides
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_microcontroller_rp2350a_pico_wifi_bluetooth_with_headers_21_mm_width_51_mm_height_raspberry_pi_pico_2_w_with_headers/3dpr_short_sides.stl
+    source_sha256:
+    - 04e0c71a4836f6f67d23ad6812415419332353a987892347eebf0a5bf48de45b
+    objects:
+    - name: Raspberry Pi Pico 2 W With Headers · Standard · Two short sides
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 6
+    catalogue_plate: 78
+    part_id: oobb_part_holder_electronic_breakout_microcontroller_rp2350a_pico_wifi_bluetooth_with_headers_21_mm_width_51_mm_height_raspberry_pi_pico_2_w_with_headers
+    name: Raspberry Pi Pico 2 W With Headers · Standard · One long side
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_microcontroller_rp2350a_pico_wifi_bluetooth_with_headers_21_mm_width_51_mm_height_raspberry_pi_pico_2_w_with_headers/3dpr_long_side.stl
+    source_sha256:
+    - 1deaf95362b35a427155ad524203ec6f9aae4ade9822cf7272177e75bbef6686
+    objects:
+    - name: Raspberry Pi Pico 2 W With Headers · Standard · One long side
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 7
+    catalogue_plate: 79
+    part_id: oobb_part_holder_electronic_breakout_microcontroller_rp2350a_pico_wifi_bluetooth_with_headers_21_mm_width_51_mm_height_raspberry_pi_pico_2_w_with_headers
+    name: Raspberry Pi Pico 2 W With Headers · Wire-holder · Full wrap
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_microcontroller_rp2350a_pico_wifi_bluetooth_with_headers_21_mm_width_51_mm_height_raspberry_pi_pico_2_w_with_headers/working_oobb.stl
+    source_sha256:
+    - c6d7a201106eab5c24d7513a3f204d716ef2db844e1b1c275053918e13e5cc75
+    objects:
+    - name: Raspberry Pi Pico 2 W With Headers · Wire-holder · Full wrap
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 8
+    catalogue_plate: 80
+    part_id: oobb_part_holder_electronic_breakout_microcontroller_rp2350a_pico_wifi_bluetooth_with_headers_21_mm_width_51_mm_height_raspberry_pi_pico_2_w_with_headers
+    name: Raspberry Pi Pico 2 W With Headers · Wire-holder · Two short sides
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_microcontroller_rp2350a_pico_wifi_bluetooth_with_headers_21_mm_width_51_mm_height_raspberry_pi_pico_2_w_with_headers/working_oobb_short_sides.stl
+    source_sha256:
+    - 86750ab9961da62eca2ccca61a83fcaaa1d55b1e1bbc932c38ba7c04529cfd54
+    objects:
+    - name: Raspberry Pi Pico 2 W With Headers · Wire-holder · Two short sides
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 9
+    catalogue_plate: 81
+    part_id: oobb_part_holder_electronic_breakout_microcontroller_rp2350a_pico_wifi_bluetooth_with_headers_21_mm_width_51_mm_height_raspberry_pi_pico_2_w_with_headers
+    name: Raspberry Pi Pico 2 W With Headers · Wire-holder · One long side
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_microcontroller_rp2350a_pico_wifi_bluetooth_with_headers_21_mm_width_51_mm_height_raspberry_pi_pico_2_w_with_headers/working_oobb_long_side.stl
+    source_sha256:
+    - 8dbeeb9014b09537c72d868b5c0e66063ed1558c85e7784f1dfda3247eb8cfb8
+    objects:
+    - name: Raspberry Pi Pico 2 W With Headers · Wire-holder · One long side
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+- file: working_10.3mf
+  sha256: 0685333538a7ed71bf8f01375f36ba0dd2f4ef2546dc6bd980d77069bcf4b900
+  plates:
+  - plate: 1
+    catalogue_plate: 82
+    part_id: oobb_part_holder_electronic_breakout_microcontroller_rp2350a_pico_wifi_bluetooth_without_headers_21_mm_width_51_mm_height_raspberry_pi_pico_2_w
+    name: Raspberry Pi Pico 2 W · Standard · Full wrap
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_microcontroller_rp2350a_pico_wifi_bluetooth_without_headers_21_mm_width_51_mm_height_raspberry_pi_pico_2_w/3dpr.stl
+    source_sha256:
+    - 93303845a8754960499a02902b56ef083d075c4b2f0773b34bf3485631b6e16c
+    objects:
+    - name: Raspberry Pi Pico 2 W · Standard · Full wrap
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 2
+    catalogue_plate: 83
+    part_id: oobb_part_holder_electronic_breakout_microcontroller_rp2350a_pico_wifi_bluetooth_without_headers_21_mm_width_51_mm_height_raspberry_pi_pico_2_w
+    name: Raspberry Pi Pico 2 W · Standard · Two short sides
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_microcontroller_rp2350a_pico_wifi_bluetooth_without_headers_21_mm_width_51_mm_height_raspberry_pi_pico_2_w/3dpr_short_sides.stl
+    source_sha256:
+    - 04e0c71a4836f6f67d23ad6812415419332353a987892347eebf0a5bf48de45b
+    objects:
+    - name: Raspberry Pi Pico 2 W · Standard · Two short sides
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 3
+    catalogue_plate: 84
+    part_id: oobb_part_holder_electronic_breakout_microcontroller_rp2350a_pico_wifi_bluetooth_without_headers_21_mm_width_51_mm_height_raspberry_pi_pico_2_w
+    name: Raspberry Pi Pico 2 W · Standard · One long side
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_microcontroller_rp2350a_pico_wifi_bluetooth_without_headers_21_mm_width_51_mm_height_raspberry_pi_pico_2_w/3dpr_long_side.stl
+    source_sha256:
+    - 1deaf95362b35a427155ad524203ec6f9aae4ade9822cf7272177e75bbef6686
+    objects:
+    - name: Raspberry Pi Pico 2 W · Standard · One long side
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 4
+    catalogue_plate: 85
+    part_id: oobb_part_holder_electronic_breakout_microcontroller_rp2350a_pico_wifi_bluetooth_without_headers_21_mm_width_51_mm_height_raspberry_pi_pico_2_w
+    name: Raspberry Pi Pico 2 W · Wire-holder · Full wrap
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_microcontroller_rp2350a_pico_wifi_bluetooth_without_headers_21_mm_width_51_mm_height_raspberry_pi_pico_2_w/working_oobb.stl
+    source_sha256:
+    - c6d7a201106eab5c24d7513a3f204d716ef2db844e1b1c275053918e13e5cc75
+    objects:
+    - name: Raspberry Pi Pico 2 W · Wire-holder · Full wrap
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 5
+    catalogue_plate: 86
+    part_id: oobb_part_holder_electronic_breakout_microcontroller_rp2350a_pico_wifi_bluetooth_without_headers_21_mm_width_51_mm_height_raspberry_pi_pico_2_w
+    name: Raspberry Pi Pico 2 W · Wire-holder · Two short sides
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_microcontroller_rp2350a_pico_wifi_bluetooth_without_headers_21_mm_width_51_mm_height_raspberry_pi_pico_2_w/working_oobb_short_sides.stl
+    source_sha256:
+    - 86750ab9961da62eca2ccca61a83fcaaa1d55b1e1bbc932c38ba7c04529cfd54
+    objects:
+    - name: Raspberry Pi Pico 2 W · Wire-holder · Two short sides
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 6
+    catalogue_plate: 87
+    part_id: oobb_part_holder_electronic_breakout_microcontroller_rp2350a_pico_wifi_bluetooth_without_headers_21_mm_width_51_mm_height_raspberry_pi_pico_2_w
+    name: Raspberry Pi Pico 2 W · Wire-holder · One long side
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_microcontroller_rp2350a_pico_wifi_bluetooth_without_headers_21_mm_width_51_mm_height_raspberry_pi_pico_2_w/working_oobb_long_side.stl
+    source_sha256:
+    - 8dbeeb9014b09537c72d868b5c0e66063ed1558c85e7784f1dfda3247eb8cfb8
+    objects:
+    - name: Raspberry Pi Pico 2 W · Wire-holder · One long side
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 7
+    catalogue_plate: 88
+    part_id: oobb_part_holder_electronic_breakout_microcontroller_rp2350a_pico_with_headers_21_mm_width_51_mm_height_raspberry_pi_pico_2_with_headers
+    name: Raspberry Pi Pico 2 With Headers · Standard · Full wrap
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_microcontroller_rp2350a_pico_with_headers_21_mm_width_51_mm_height_raspberry_pi_pico_2_with_headers/3dpr.stl
+    source_sha256:
+    - 93303845a8754960499a02902b56ef083d075c4b2f0773b34bf3485631b6e16c
+    objects:
+    - name: Raspberry Pi Pico 2 With Headers · Standard · Full wrap
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 8
+    catalogue_plate: 89
+    part_id: oobb_part_holder_electronic_breakout_microcontroller_rp2350a_pico_with_headers_21_mm_width_51_mm_height_raspberry_pi_pico_2_with_headers
+    name: Raspberry Pi Pico 2 With Headers · Standard · Two short sides
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_microcontroller_rp2350a_pico_with_headers_21_mm_width_51_mm_height_raspberry_pi_pico_2_with_headers/3dpr_short_sides.stl
+    source_sha256:
+    - 04e0c71a4836f6f67d23ad6812415419332353a987892347eebf0a5bf48de45b
+    objects:
+    - name: Raspberry Pi Pico 2 With Headers · Standard · Two short sides
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 9
+    catalogue_plate: 90
+    part_id: oobb_part_holder_electronic_breakout_microcontroller_rp2350a_pico_with_headers_21_mm_width_51_mm_height_raspberry_pi_pico_2_with_headers
+    name: Raspberry Pi Pico 2 With Headers · Standard · One long side
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_microcontroller_rp2350a_pico_with_headers_21_mm_width_51_mm_height_raspberry_pi_pico_2_with_headers/3dpr_long_side.stl
+    source_sha256:
+    - 1deaf95362b35a427155ad524203ec6f9aae4ade9822cf7272177e75bbef6686
+    objects:
+    - name: Raspberry Pi Pico 2 With Headers · Standard · One long side
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+- file: working_11.3mf
+  sha256: a025550e2bac5796775b62368eded10027206474c99e78b950037e5a881317cb
+  plates:
+  - plate: 1
+    catalogue_plate: 91
+    part_id: oobb_part_holder_electronic_breakout_microcontroller_rp2350a_pico_with_headers_21_mm_width_51_mm_height_raspberry_pi_pico_2_with_headers
+    name: Raspberry Pi Pico 2 With Headers · Wire-holder · Full wrap
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_microcontroller_rp2350a_pico_with_headers_21_mm_width_51_mm_height_raspberry_pi_pico_2_with_headers/working_oobb.stl
+    source_sha256:
+    - c6d7a201106eab5c24d7513a3f204d716ef2db844e1b1c275053918e13e5cc75
+    objects:
+    - name: Raspberry Pi Pico 2 With Headers · Wire-holder · Full wrap
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 2
+    catalogue_plate: 92
+    part_id: oobb_part_holder_electronic_breakout_microcontroller_rp2350a_pico_with_headers_21_mm_width_51_mm_height_raspberry_pi_pico_2_with_headers
+    name: Raspberry Pi Pico 2 With Headers · Wire-holder · Two short sides
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_microcontroller_rp2350a_pico_with_headers_21_mm_width_51_mm_height_raspberry_pi_pico_2_with_headers/working_oobb_short_sides.stl
+    source_sha256:
+    - 86750ab9961da62eca2ccca61a83fcaaa1d55b1e1bbc932c38ba7c04529cfd54
+    objects:
+    - name: Raspberry Pi Pico 2 With Headers · Wire-holder · Two short sides
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 3
+    catalogue_plate: 93
+    part_id: oobb_part_holder_electronic_breakout_microcontroller_rp2350a_pico_with_headers_21_mm_width_51_mm_height_raspberry_pi_pico_2_with_headers
+    name: Raspberry Pi Pico 2 With Headers · Wire-holder · One long side
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_microcontroller_rp2350a_pico_with_headers_21_mm_width_51_mm_height_raspberry_pi_pico_2_with_headers/working_oobb_long_side.stl
+    source_sha256:
+    - 8dbeeb9014b09537c72d868b5c0e66063ed1558c85e7784f1dfda3247eb8cfb8
+    objects:
+    - name: Raspberry Pi Pico 2 With Headers · Wire-holder · One long side
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 4
+    catalogue_plate: 94
+    part_id: oobb_part_holder_electronic_breakout_microcontroller_rp2350a_pico_without_headers_21_mm_width_51_mm_height_raspberry_pi_pico_2
+    name: Raspberry Pi Pico 2 · Standard · Full wrap
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_microcontroller_rp2350a_pico_without_headers_21_mm_width_51_mm_height_raspberry_pi_pico_2/3dpr.stl
+    source_sha256:
+    - 93303845a8754960499a02902b56ef083d075c4b2f0773b34bf3485631b6e16c
+    objects:
+    - name: Raspberry Pi Pico 2 · Standard · Full wrap
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 5
+    catalogue_plate: 95
+    part_id: oobb_part_holder_electronic_breakout_microcontroller_rp2350a_pico_without_headers_21_mm_width_51_mm_height_raspberry_pi_pico_2
+    name: Raspberry Pi Pico 2 · Standard · Two short sides
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_microcontroller_rp2350a_pico_without_headers_21_mm_width_51_mm_height_raspberry_pi_pico_2/3dpr_short_sides.stl
+    source_sha256:
+    - 04e0c71a4836f6f67d23ad6812415419332353a987892347eebf0a5bf48de45b
+    objects:
+    - name: Raspberry Pi Pico 2 · Standard · Two short sides
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 6
+    catalogue_plate: 96
+    part_id: oobb_part_holder_electronic_breakout_microcontroller_rp2350a_pico_without_headers_21_mm_width_51_mm_height_raspberry_pi_pico_2
+    name: Raspberry Pi Pico 2 · Standard · One long side
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_microcontroller_rp2350a_pico_without_headers_21_mm_width_51_mm_height_raspberry_pi_pico_2/3dpr_long_side.stl
+    source_sha256:
+    - 1deaf95362b35a427155ad524203ec6f9aae4ade9822cf7272177e75bbef6686
+    objects:
+    - name: Raspberry Pi Pico 2 · Standard · One long side
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 7
+    catalogue_plate: 97
+    part_id: oobb_part_holder_electronic_breakout_microcontroller_rp2350a_pico_without_headers_21_mm_width_51_mm_height_raspberry_pi_pico_2
+    name: Raspberry Pi Pico 2 · Wire-holder · Full wrap
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_microcontroller_rp2350a_pico_without_headers_21_mm_width_51_mm_height_raspberry_pi_pico_2/working_oobb.stl
+    source_sha256:
+    - c6d7a201106eab5c24d7513a3f204d716ef2db844e1b1c275053918e13e5cc75
+    objects:
+    - name: Raspberry Pi Pico 2 · Wire-holder · Full wrap
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 8
+    catalogue_plate: 98
+    part_id: oobb_part_holder_electronic_breakout_microcontroller_rp2350a_pico_without_headers_21_mm_width_51_mm_height_raspberry_pi_pico_2
+    name: Raspberry Pi Pico 2 · Wire-holder · Two short sides
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_microcontroller_rp2350a_pico_without_headers_21_mm_width_51_mm_height_raspberry_pi_pico_2/working_oobb_short_sides.stl
+    source_sha256:
+    - 86750ab9961da62eca2ccca61a83fcaaa1d55b1e1bbc932c38ba7c04529cfd54
+    objects:
+    - name: Raspberry Pi Pico 2 · Wire-holder · Two short sides
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 9
+    catalogue_plate: 99
+    part_id: oobb_part_holder_electronic_breakout_microcontroller_rp2350a_pico_without_headers_21_mm_width_51_mm_height_raspberry_pi_pico_2
+    name: Raspberry Pi Pico 2 · Wire-holder · One long side
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_microcontroller_rp2350a_pico_without_headers_21_mm_width_51_mm_height_raspberry_pi_pico_2/working_oobb_long_side.stl
+    source_sha256:
+    - 8dbeeb9014b09537c72d868b5c0e66063ed1558c85e7784f1dfda3247eb8cfb8
+    objects:
+    - name: Raspberry Pi Pico 2 · Wire-holder · One long side
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+- file: working_12.3mf
+  sha256: cbbc1851e6ab36360930e341277d5615674f6b6d3ba0162509e77da26c9e7194
+  plates:
+  - plate: 1
+    catalogue_plate: 100
+    part_id: oobb_part_holder_electronic_breakout_output_display_oled_ssd1306_128x64_1_3_inch_stemma_qt_35_6_mm_width_33_mm_height_adafruit_938
+    name: Adafruit 1.3-inch 128x64 SSD1306 OLED, STEMMA QT · Standard · Full wrap
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_output_display_oled_ssd1306_128x64_1_3_inch_stemma_qt_35_6_mm_width_33_mm_height_adafruit_938/3dpr.stl
+    source_sha256:
+    - f808da21ad1de23743e915982a23517f12392d99e4a87771cd2f369f24cd8447
+    objects:
+    - name: Adafruit 1.3-inch 128x64 SSD1306 OLED, STEMMA QT · Standard · Full wrap
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 2
+    catalogue_plate: 101
+    part_id: oobb_part_holder_electronic_breakout_output_display_oled_ssd1306_128x64_1_3_inch_stemma_qt_35_6_mm_width_33_mm_height_adafruit_938
+    name: Adafruit 1.3-inch 128x64 SSD1306 OLED, STEMMA QT · Standard · Two short
+      sides
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_output_display_oled_ssd1306_128x64_1_3_inch_stemma_qt_35_6_mm_width_33_mm_height_adafruit_938/3dpr_short_sides.stl
+    source_sha256:
+    - 16f0e805461f8cb937587f09186dcca818a09d3c645379ac8a6891043b818f20
+    objects:
+    - name: Adafruit 1.3-inch 128x64 SSD1306 OLED, STEMMA QT · Standard · Two short
+        sides
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 3
+    catalogue_plate: 102
+    part_id: oobb_part_holder_electronic_breakout_output_display_oled_ssd1306_128x64_1_3_inch_stemma_qt_35_6_mm_width_33_mm_height_adafruit_938
+    name: Adafruit 1.3-inch 128x64 SSD1306 OLED, STEMMA QT · Standard · One long side
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_output_display_oled_ssd1306_128x64_1_3_inch_stemma_qt_35_6_mm_width_33_mm_height_adafruit_938/3dpr_long_side.stl
+    source_sha256:
+    - c32648825893b8aaade8c99258adcac3239d23c709a1151fc20cd2434c0635a3
+    objects:
+    - name: Adafruit 1.3-inch 128x64 SSD1306 OLED, STEMMA QT · Standard · One long
+        side
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 4
+    catalogue_plate: 103
+    part_id: oobb_part_holder_electronic_breakout_output_motor_dc_5_to_35_volt_5_amp_30_5_mm_width_26_5_mm_height_red_pcb_aliexpress
+    name: Electronic Breakout Output Motor Dc 5 To 35 Volt 5 Amp 30 5 Mm Width 26
+      5 Mm Height Red Pcb Aliexpress · Standard · Full wrap
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_output_motor_dc_5_to_35_volt_5_amp_30_5_mm_width_26_5_mm_height_red_pcb_aliexpress/3dpr.stl
+    source_sha256:
+    - 560df867c2e541e86632e74fa6df20e4d3bbb0f71a6b4e8fc157a011f404a820
+    objects:
+    - name: Electronic Breakout Output Motor Dc 5 To 35 Volt 5 Amp 30 5 Mm Width 26
+        5 Mm Height Red Pcb Aliexpress · Standard · Full wrap
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 5
+    catalogue_plate: 104
+    part_id: oobb_part_holder_electronic_breakout_output_motor_dc_5_to_35_volt_5_amp_30_5_mm_width_26_5_mm_height_red_pcb_aliexpress
+    name: Electronic Breakout Output Motor Dc 5 To 35 Volt 5 Amp 30 5 Mm Width 26
+      5 Mm Height Red Pcb Aliexpress · Standard · Two short sides
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_output_motor_dc_5_to_35_volt_5_amp_30_5_mm_width_26_5_mm_height_red_pcb_aliexpress/3dpr_short_sides.stl
+    source_sha256:
+    - bd6fba8bf7a3cb57abbaaa479e32fa16464ff7844da2a9c0cb1e6cb51f0303c1
+    objects:
+    - name: Electronic Breakout Output Motor Dc 5 To 35 Volt 5 Amp 30 5 Mm Width 26
+        5 Mm Height Red Pcb Aliexpress · Standard · Two short sides
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 6
+    catalogue_plate: 105
+    part_id: oobb_part_holder_electronic_breakout_output_motor_dc_5_to_35_volt_5_amp_30_5_mm_width_26_5_mm_height_red_pcb_aliexpress
+    name: Electronic Breakout Output Motor Dc 5 To 35 Volt 5 Amp 30 5 Mm Width 26
+      5 Mm Height Red Pcb Aliexpress · Standard · One long side
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_output_motor_dc_5_to_35_volt_5_amp_30_5_mm_width_26_5_mm_height_red_pcb_aliexpress/3dpr_long_side.stl
+    source_sha256:
+    - f11542ac1972fbddf4ca3308b35855be920d6f92b0561c00064b1230f7ded4c0
+    objects:
+    - name: Electronic Breakout Output Motor Dc 5 To 35 Volt 5 Amp 30 5 Mm Width 26
+        5 Mm Height Red Pcb Aliexpress · Standard · One long side
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 7
+    catalogue_plate: 106
+    part_id: oobb_part_holder_electronic_breakout_output_motor_dc_5_to_35_volt_5_amp_30_5_mm_width_26_5_mm_height_red_pcb_aliexpress
+    name: Electronic Breakout Output Motor Dc 5 To 35 Volt 5 Amp 30 5 Mm Width 26
+      5 Mm Height Red Pcb Aliexpress · Wire-holder · Full wrap
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_output_motor_dc_5_to_35_volt_5_amp_30_5_mm_width_26_5_mm_height_red_pcb_aliexpress/working_oobb.stl
+    source_sha256:
+    - 11c210cf4deaeeee4a0ca8e787d0f4ef1639eb3e4876a0cd0efecfe6265e094b
+    objects:
+    - name: Electronic Breakout Output Motor Dc 5 To 35 Volt 5 Amp 30 5 Mm Width 26
+        5 Mm Height Red Pcb Aliexpress · Wire-holder · Full wrap
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 8
+    catalogue_plate: 107
+    part_id: oobb_part_holder_electronic_breakout_output_motor_dc_5_to_35_volt_5_amp_30_5_mm_width_26_5_mm_height_red_pcb_aliexpress
+    name: Electronic Breakout Output Motor Dc 5 To 35 Volt 5 Amp 30 5 Mm Width 26
+      5 Mm Height Red Pcb Aliexpress · Wire-holder · Two short sides
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_output_motor_dc_5_to_35_volt_5_amp_30_5_mm_width_26_5_mm_height_red_pcb_aliexpress/working_oobb_short_sides.stl
+    source_sha256:
+    - 63be845fbbf31c45238d2d06b1c7b5113a65c84547af927d73ac29d8ad4d8a66
+    objects:
+    - name: Electronic Breakout Output Motor Dc 5 To 35 Volt 5 Amp 30 5 Mm Width 26
+        5 Mm Height Red Pcb Aliexpress · Wire-holder · Two short sides
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 9
+    catalogue_plate: 108
+    part_id: oobb_part_holder_electronic_breakout_output_motor_dc_5_to_35_volt_5_amp_30_5_mm_width_26_5_mm_height_red_pcb_aliexpress
+    name: Electronic Breakout Output Motor Dc 5 To 35 Volt 5 Amp 30 5 Mm Width 26
+      5 Mm Height Red Pcb Aliexpress · Wire-holder · One long side
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_output_motor_dc_5_to_35_volt_5_amp_30_5_mm_width_26_5_mm_height_red_pcb_aliexpress/working_oobb_long_side.stl
+    source_sha256:
+    - 0302b5435160071521e101a1240b57cd02eff543045bbddc124dac59a0238997
+    objects:
+    - name: Electronic Breakout Output Motor Dc 5 To 35 Volt 5 Amp 30 5 Mm Width 26
+        5 Mm Height Red Pcb Aliexpress · Wire-holder · One long side
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+- file: working_13.3mf
+  sha256: f6889f5a41e209c4eac5ddfe5cde5a0b705545ea8f73ef0bf1ee6ae9b95ce642
+  plates:
+  - plate: 1
+    catalogue_plate: 109
+    part_id: oobb_part_holder_electronic_breakout_output_pwm_16_channel_pca9685_16_channel_servo_driver_adafruit_815
+    name: Adafruit PCA9685 PWM/Servo Driver · Standard · Full wrap
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_output_pwm_16_channel_pca9685_16_channel_servo_driver_adafruit_815/3dpr.stl
+    source_sha256:
+    - f1ed470cd9ff3461e0f01f8445d56dc5c50b92bc99308514f0a50b020b60b0c2
+    objects:
+    - name: Adafruit PCA9685 PWM/Servo Driver · Standard · Full wrap
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 2
+    catalogue_plate: 110
+    part_id: oobb_part_holder_electronic_breakout_output_pwm_16_channel_pca9685_16_channel_servo_driver_adafruit_815
+    name: Adafruit PCA9685 PWM/Servo Driver · Standard · Two short sides
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_output_pwm_16_channel_pca9685_16_channel_servo_driver_adafruit_815/3dpr_short_sides.stl
+    source_sha256:
+    - 6e7ac40b6ce794a130dc9b68a8a20edad53e3c1b94cc0233070bf888a6d3d8dc
+    objects:
+    - name: Adafruit PCA9685 PWM/Servo Driver · Standard · Two short sides
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 3
+    catalogue_plate: 111
+    part_id: oobb_part_holder_electronic_breakout_output_pwm_16_channel_pca9685_16_channel_servo_driver_adafruit_815
+    name: Adafruit PCA9685 PWM/Servo Driver · Standard · One long side
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_output_pwm_16_channel_pca9685_16_channel_servo_driver_adafruit_815/3dpr_long_side.stl
+    source_sha256:
+    - 5f33e1d48645d92082d542a8bacab2bac47023d2426e75e29e737ddefc43ad41
+    objects:
+    - name: Adafruit PCA9685 PWM/Servo Driver · Standard · One long side
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 4
+    catalogue_plate: 112
+    part_id: oobb_part_holder_electronic_breakout_output_relay_49_mm_width_38_mm_height_black_pcb_aliexpress
+    name: Electronic Breakout Output Relay 49 Mm Width 38 Mm Height Black Pcb Aliexpress
+      · Standard · Full wrap
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_output_relay_49_mm_width_38_mm_height_black_pcb_aliexpress/3dpr.stl
+    source_sha256:
+    - 7cf8b654b89364a4136664227b20397e6fc23acfd896f2bab46cd2133050b845
+    objects:
+    - name: Electronic Breakout Output Relay 49 Mm Width 38 Mm Height Black Pcb Aliexpress
+        · Standard · Full wrap
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 5
+    catalogue_plate: 113
+    part_id: oobb_part_holder_electronic_breakout_output_relay_49_mm_width_38_mm_height_black_pcb_aliexpress
+    name: Electronic Breakout Output Relay 49 Mm Width 38 Mm Height Black Pcb Aliexpress
+      · Standard · Two short sides
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_output_relay_49_mm_width_38_mm_height_black_pcb_aliexpress/3dpr_short_sides.stl
+    source_sha256:
+    - 6b44aa457cf537db9d6a05a2e12e641469fbe748f06652dd036326f61c77fc98
+    objects:
+    - name: Electronic Breakout Output Relay 49 Mm Width 38 Mm Height Black Pcb Aliexpress
+        · Standard · Two short sides
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 6
+    catalogue_plate: 114
+    part_id: oobb_part_holder_electronic_breakout_output_relay_49_mm_width_38_mm_height_black_pcb_aliexpress
+    name: Electronic Breakout Output Relay 49 Mm Width 38 Mm Height Black Pcb Aliexpress
+      · Standard · One long side
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_output_relay_49_mm_width_38_mm_height_black_pcb_aliexpress/3dpr_long_side.stl
+    source_sha256:
+    - 2cb2ece155f8ef394119ab674211e2af764d18dec9169cd92a96c8c9c5af18e2
+    objects:
+    - name: Electronic Breakout Output Relay 49 Mm Width 38 Mm Height Black Pcb Aliexpress
+        · Standard · One long side
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 7
+    catalogue_plate: 115
+    part_id: oobb_part_holder_electronic_breakout_output_relay_49_mm_width_38_mm_height_black_pcb_aliexpress
+    name: Electronic Breakout Output Relay 49 Mm Width 38 Mm Height Black Pcb Aliexpress
+      · Wire-holder · Full wrap
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_output_relay_49_mm_width_38_mm_height_black_pcb_aliexpress/working_oobb.stl
+    source_sha256:
+    - 6b93377d3a1c18517e8465a8da18bf8508c2091647b81cd927b924affde2aaff
+    objects:
+    - name: Electronic Breakout Output Relay 49 Mm Width 38 Mm Height Black Pcb Aliexpress
+        · Wire-holder · Full wrap
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 8
+    catalogue_plate: 116
+    part_id: oobb_part_holder_electronic_breakout_output_relay_49_mm_width_38_mm_height_black_pcb_aliexpress
+    name: Electronic Breakout Output Relay 49 Mm Width 38 Mm Height Black Pcb Aliexpress
+      · Wire-holder · Two short sides
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_output_relay_49_mm_width_38_mm_height_black_pcb_aliexpress/working_oobb_short_sides.stl
+    source_sha256:
+    - 35d78004da2120ce8c41a3ff2666f77cc9d05ec0a86896df721b16059e244a31
+    objects:
+    - name: Electronic Breakout Output Relay 49 Mm Width 38 Mm Height Black Pcb Aliexpress
+        · Wire-holder · Two short sides
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 9
+    catalogue_plate: 117
+    part_id: oobb_part_holder_electronic_breakout_output_relay_49_mm_width_38_mm_height_black_pcb_aliexpress
+    name: Electronic Breakout Output Relay 49 Mm Width 38 Mm Height Black Pcb Aliexpress
+      · Wire-holder · One long side
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_output_relay_49_mm_width_38_mm_height_black_pcb_aliexpress/working_oobb_long_side.stl
+    source_sha256:
+    - ef63f5ef682598560e3f35835e066192543e3026cc26b8de4dc501c77e772554
+    objects:
+    - name: Electronic Breakout Output Relay 49 Mm Width 38 Mm Height Black Pcb Aliexpress
+        · Wire-holder · One long side
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+- file: working_14.3mf
+  sha256: 855a41b5c2776081be40313ada3c48e2c88c3b2ca61937095e0223e9848bc454
+  plates:
+  - plate: 1
+    catalogue_plate: 118
+    part_id: oobb_part_holder_electronic_breakout_power_dc_to_dc_step_down_lm2596_48_mm_width_25_mm_height_blue_pcb_aliexpress
+    name: Electronic Breakout Power Dc To Dc Step Down Lm2596 48 Mm Width 25 Mm Height
+      Blue Pcb Aliexpress · Standard · Full wrap
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_power_dc_to_dc_step_down_lm2596_48_mm_width_25_mm_height_blue_pcb_aliexpress/3dpr.stl
+    source_sha256:
+    - 3310c30411b56c5b8cbedf4a964dc9b47787a6c28540fbe1a42d8f838c7fd5be
+    objects:
+    - name: Electronic Breakout Power Dc To Dc Step Down Lm2596 48 Mm Width 25 Mm
+        Height Blue Pcb Aliexpress · Standard · Full wrap
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 2
+    catalogue_plate: 119
+    part_id: oobb_part_holder_electronic_breakout_power_dc_to_dc_step_down_lm2596_48_mm_width_25_mm_height_blue_pcb_aliexpress
+    name: Electronic Breakout Power Dc To Dc Step Down Lm2596 48 Mm Width 25 Mm Height
+      Blue Pcb Aliexpress · Standard · Two short sides
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_power_dc_to_dc_step_down_lm2596_48_mm_width_25_mm_height_blue_pcb_aliexpress/3dpr_short_sides.stl
+    source_sha256:
+    - c6d3d3356069cdb171b0c9e1c7016dd063c38ca5d6171e7011018273c3193848
+    objects:
+    - name: Electronic Breakout Power Dc To Dc Step Down Lm2596 48 Mm Width 25 Mm
+        Height Blue Pcb Aliexpress · Standard · Two short sides
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 3
+    catalogue_plate: 120
+    part_id: oobb_part_holder_electronic_breakout_power_dc_to_dc_step_down_lm2596_48_mm_width_25_mm_height_blue_pcb_aliexpress
+    name: Electronic Breakout Power Dc To Dc Step Down Lm2596 48 Mm Width 25 Mm Height
+      Blue Pcb Aliexpress · Standard · One long side
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_power_dc_to_dc_step_down_lm2596_48_mm_width_25_mm_height_blue_pcb_aliexpress/3dpr_long_side.stl
+    source_sha256:
+    - 301416726fdbca563cec6eebb3e9a31ddecaddf437023088a6a520b14a69a1af
+    objects:
+    - name: Electronic Breakout Power Dc To Dc Step Down Lm2596 48 Mm Width 25 Mm
+        Height Blue Pcb Aliexpress · Standard · One long side
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 4
+    catalogue_plate: 121
+    part_id: oobb_part_holder_electronic_breakout_power_dc_to_dc_step_down_lm2596_48_mm_width_25_mm_height_blue_pcb_aliexpress
+    name: Electronic Breakout Power Dc To Dc Step Down Lm2596 48 Mm Width 25 Mm Height
+      Blue Pcb Aliexpress · Wire-holder · Full wrap
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_power_dc_to_dc_step_down_lm2596_48_mm_width_25_mm_height_blue_pcb_aliexpress/working_oobb.stl
+    source_sha256:
+    - 78aee70102d666139ee865a46c2339325bb6f411b6689d7dbd3c46226a38ac72
+    objects:
+    - name: Electronic Breakout Power Dc To Dc Step Down Lm2596 48 Mm Width 25 Mm
+        Height Blue Pcb Aliexpress · Wire-holder · Full wrap
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 5
+    catalogue_plate: 122
+    part_id: oobb_part_holder_electronic_breakout_power_dc_to_dc_step_down_lm2596_48_mm_width_25_mm_height_blue_pcb_aliexpress
+    name: Electronic Breakout Power Dc To Dc Step Down Lm2596 48 Mm Width 25 Mm Height
+      Blue Pcb Aliexpress · Wire-holder · Two short sides
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_power_dc_to_dc_step_down_lm2596_48_mm_width_25_mm_height_blue_pcb_aliexpress/working_oobb_short_sides.stl
+    source_sha256:
+    - 983f0e3929ea38f1f39b9261f849d76bddc14212b094df1de48a5a191163f723
+    objects:
+    - name: Electronic Breakout Power Dc To Dc Step Down Lm2596 48 Mm Width 25 Mm
+        Height Blue Pcb Aliexpress · Wire-holder · Two short sides
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 6
+    catalogue_plate: 123
+    part_id: oobb_part_holder_electronic_breakout_power_dc_to_dc_step_down_lm2596_48_mm_width_25_mm_height_blue_pcb_aliexpress
+    name: Electronic Breakout Power Dc To Dc Step Down Lm2596 48 Mm Width 25 Mm Height
+      Blue Pcb Aliexpress · Wire-holder · One long side
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_power_dc_to_dc_step_down_lm2596_48_mm_width_25_mm_height_blue_pcb_aliexpress/working_oobb_long_side.stl
+    source_sha256:
+    - 7d9dd15c66c6ffbce6321745ee706e5bd76741a6ad37adf673259abb2faabbb2
+    objects:
+    - name: Electronic Breakout Power Dc To Dc Step Down Lm2596 48 Mm Width 25 Mm
+        Height Blue Pcb Aliexpress · Wire-holder · One long side
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 7
+    catalogue_plate: 124
+    part_id: oobb_part_holder_electronic_breakout_sensor_distance_time_of_flight_vl53l0x_stemma_qt_adafruit_3317
+    name: Adafruit VL53L0X Distance Sensor · Standard · Full wrap
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_sensor_distance_time_of_flight_vl53l0x_stemma_qt_adafruit_3317/3dpr.stl
+    source_sha256:
+    - 8b6f56144f95acc2149764d5f57ff9b2a69dbc6d431a30b1942a015bf4b6c0d1
+    objects:
+    - name: Adafruit VL53L0X Distance Sensor · Standard · Full wrap
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 8
+    catalogue_plate: 125
+    part_id: oobb_part_holder_electronic_breakout_sensor_distance_time_of_flight_vl53l0x_stemma_qt_adafruit_3317
+    name: Adafruit VL53L0X Distance Sensor · Standard · Two short sides
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_sensor_distance_time_of_flight_vl53l0x_stemma_qt_adafruit_3317/3dpr_short_sides.stl
+    source_sha256:
+    - 42f1fb29696c7427fe3a4ad629834f86286bc3e4dc48c5dfa7a007f68e2f746a
+    objects:
+    - name: Adafruit VL53L0X Distance Sensor · Standard · Two short sides
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 9
+    catalogue_plate: 126
+    part_id: oobb_part_holder_electronic_breakout_sensor_distance_time_of_flight_vl53l0x_stemma_qt_adafruit_3317
+    name: Adafruit VL53L0X Distance Sensor · Standard · One long side
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_sensor_distance_time_of_flight_vl53l0x_stemma_qt_adafruit_3317/3dpr_long_side.stl
+    source_sha256:
+    - a0af682548a1a067a273371784db9031dbaa6221d84590e47ed2047c41aa00a9
+    objects:
+    - name: Adafruit VL53L0X Distance Sensor · Standard · One long side
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+- file: working_15.3mf
+  sha256: b0c3025d382559cc89331d4cbcf5b04c5d293345bc0f3b70410aa6df805e4cfc
+  plates:
+  - plate: 1
+    catalogue_plate: 127
+    part_id: oobb_part_holder_electronic_breakout_sensor_distance_time_of_flight_vl53l1x_stemma_qt_adafruit_3967
+    name: Adafruit VL53L1X, STEMMA QT · Standard · Full wrap
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_sensor_distance_time_of_flight_vl53l1x_stemma_qt_adafruit_3967/3dpr.stl
+    source_sha256:
+    - 8b6f56144f95acc2149764d5f57ff9b2a69dbc6d431a30b1942a015bf4b6c0d1
+    objects:
+    - name: Adafruit VL53L1X, STEMMA QT · Standard · Full wrap
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 2
+    catalogue_plate: 128
+    part_id: oobb_part_holder_electronic_breakout_sensor_distance_time_of_flight_vl53l1x_stemma_qt_adafruit_3967
+    name: Adafruit VL53L1X, STEMMA QT · Standard · Two short sides
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_sensor_distance_time_of_flight_vl53l1x_stemma_qt_adafruit_3967/3dpr_short_sides.stl
+    source_sha256:
+    - 42f1fb29696c7427fe3a4ad629834f86286bc3e4dc48c5dfa7a007f68e2f746a
+    objects:
+    - name: Adafruit VL53L1X, STEMMA QT · Standard · Two short sides
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 3
+    catalogue_plate: 129
+    part_id: oobb_part_holder_electronic_breakout_sensor_distance_time_of_flight_vl53l1x_stemma_qt_adafruit_3967
+    name: Adafruit VL53L1X, STEMMA QT · Standard · One long side
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_sensor_distance_time_of_flight_vl53l1x_stemma_qt_adafruit_3967/3dpr_long_side.stl
+    source_sha256:
+    - a0af682548a1a067a273371784db9031dbaa6221d84590e47ed2047c41aa00a9
+    objects:
+    - name: Adafruit VL53L1X, STEMMA QT · Standard · One long side
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 4
+    catalogue_plate: 130
+    part_id: oobb_part_holder_electronic_breakout_sensor_electrical_current_voltage_ina219_stemma_qt_adafruit_904
+    name: Adafruit INA219, STEMMA QT · Standard · Full wrap
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_sensor_electrical_current_voltage_ina219_stemma_qt_adafruit_904/3dpr.stl
+    source_sha256:
+    - 9b89338dfb9067768b4e17b98eb95750ee6897e41cf8beeac570f3780008971b
+    objects:
+    - name: Adafruit INA219, STEMMA QT · Standard · Full wrap
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 5
+    catalogue_plate: 131
+    part_id: oobb_part_holder_electronic_breakout_sensor_electrical_current_voltage_ina219_stemma_qt_adafruit_904
+    name: Adafruit INA219, STEMMA QT · Standard · Two short sides
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_sensor_electrical_current_voltage_ina219_stemma_qt_adafruit_904/3dpr_short_sides.stl
+    source_sha256:
+    - b7afcc12d530f1931d9f70c7265962d8af55af3d1918e329fab22b264ea353bb
+    objects:
+    - name: Adafruit INA219, STEMMA QT · Standard · Two short sides
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 6
+    catalogue_plate: 132
+    part_id: oobb_part_holder_electronic_breakout_sensor_electrical_current_voltage_ina219_stemma_qt_adafruit_904
+    name: Adafruit INA219, STEMMA QT · Standard · One long side
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_sensor_electrical_current_voltage_ina219_stemma_qt_adafruit_904/3dpr_long_side.stl
+    source_sha256:
+    - 2c06124993ea423347c88dc4ff98d0b81a84a015d51b8d945be89490e0a63761
+    objects:
+    - name: Adafruit INA219, STEMMA QT · Standard · One long side
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 7
+    catalogue_plate: 133
+    part_id: oobb_part_holder_electronic_breakout_sensor_environmental_carbon_dioxide_scd40_stemma_qt_adafruit_5187
+    name: Adafruit SCD-40 CO2 Sensor, STEMMA QT · Standard · Full wrap
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_sensor_environmental_carbon_dioxide_scd40_stemma_qt_adafruit_5187/3dpr.stl
+    source_sha256:
+    - d1ced0a354d9e67cd7091de98ba2b5c75a82f52e357fadb70c37382f4fe41a37
+    objects:
+    - name: Adafruit SCD-40 CO2 Sensor, STEMMA QT · Standard · Full wrap
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 8
+    catalogue_plate: 134
+    part_id: oobb_part_holder_electronic_breakout_sensor_environmental_carbon_dioxide_scd40_stemma_qt_adafruit_5187
+    name: Adafruit SCD-40 CO2 Sensor, STEMMA QT · Standard · Two short sides
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_sensor_environmental_carbon_dioxide_scd40_stemma_qt_adafruit_5187/3dpr_short_sides.stl
+    source_sha256:
+    - b18871a3647063e178168c853af912058352d7de5414b16455bb756675e838ab
+    objects:
+    - name: Adafruit SCD-40 CO2 Sensor, STEMMA QT · Standard · Two short sides
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 9
+    catalogue_plate: 135
+    part_id: oobb_part_holder_electronic_breakout_sensor_environmental_carbon_dioxide_scd40_stemma_qt_adafruit_5187
+    name: Adafruit SCD-40 CO2 Sensor, STEMMA QT · Standard · One long side
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_sensor_environmental_carbon_dioxide_scd40_stemma_qt_adafruit_5187/3dpr_long_side.stl
+    source_sha256:
+    - 4c67ae907597c03b0bec6eb12818ae8814745beca20786713011cc31e35e5d3a
+    objects:
+    - name: Adafruit SCD-40 CO2 Sensor, STEMMA QT · Standard · One long side
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+- file: working_16.3mf
+  sha256: 526b78fdeeb55f8ccbaf02a6087f4b317b689ee5cfb32484d81f4701b6cbe491
+  plates:
+  - plate: 1
+    catalogue_plate: 136
+    part_id: oobb_part_holder_electronic_breakout_sensor_environmental_gas_temperature_humidity_pressure_bme688_qwiic_25_4_mm_width_25_4_mm_height_sparkfun_sen_19096
+    name: SparkFun BME688 Environmental Sensor, Qwiic · Standard · Full wrap
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_sensor_environmental_gas_temperature_humidity_pressure_bme688_qwiic_25_4_mm_width_25_4_mm_height_sparkfun_sen_19096/3dpr.stl
+    source_sha256:
+    - e19e68297169c8db7bfafde623f3a19a2638730abd3943b8040d658d4b2ea78e
+    objects:
+    - name: SparkFun BME688 Environmental Sensor, Qwiic · Standard · Full wrap
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 2
+    catalogue_plate: 137
+    part_id: oobb_part_holder_electronic_breakout_sensor_environmental_gas_temperature_humidity_pressure_bme688_qwiic_25_4_mm_width_25_4_mm_height_sparkfun_sen_19096
+    name: SparkFun BME688 Environmental Sensor, Qwiic · Standard · Two short sides
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_sensor_environmental_gas_temperature_humidity_pressure_bme688_qwiic_25_4_mm_width_25_4_mm_height_sparkfun_sen_19096/3dpr_short_sides.stl
+    source_sha256:
+    - b7a2c87913e2183922ede481393538bddd25fe3a0983022d9e1923be882ba758
+    objects:
+    - name: SparkFun BME688 Environmental Sensor, Qwiic · Standard · Two short sides
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 3
+    catalogue_plate: 138
+    part_id: oobb_part_holder_electronic_breakout_sensor_environmental_gas_temperature_humidity_pressure_bme688_qwiic_25_4_mm_width_25_4_mm_height_sparkfun_sen_19096
+    name: SparkFun BME688 Environmental Sensor, Qwiic · Standard · One long side
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_sensor_environmental_gas_temperature_humidity_pressure_bme688_qwiic_25_4_mm_width_25_4_mm_height_sparkfun_sen_19096/3dpr_long_side.stl
+    source_sha256:
+    - f015249d1e4c291fddf0dc881c9fbc84422c7432043877e15c0045ccb288c418
+    objects:
+    - name: SparkFun BME688 Environmental Sensor, Qwiic · Standard · One long side
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 4
+    catalogue_plate: 139
+    part_id: oobb_part_holder_electronic_breakout_sensor_environmental_temperature_humidity_pressure_bme280_qwiic_sparkfun_sen_15440
+    name: SparkFun BME280 Atmospheric Sensor, Qwiic · Standard · Full wrap
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_sensor_environmental_temperature_humidity_pressure_bme280_qwiic_sparkfun_sen_15440/3dpr.stl
+    source_sha256:
+    - acd7a80ccb28b36dbdabeed251e7f8b3177deb88af2c3ad1290d2c294749fbd1
+    objects:
+    - name: SparkFun BME280 Atmospheric Sensor, Qwiic · Standard · Full wrap
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 5
+    catalogue_plate: 140
+    part_id: oobb_part_holder_electronic_breakout_sensor_environmental_temperature_humidity_pressure_bme280_qwiic_sparkfun_sen_15440
+    name: SparkFun BME280 Atmospheric Sensor, Qwiic · Standard · Two short sides
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_sensor_environmental_temperature_humidity_pressure_bme280_qwiic_sparkfun_sen_15440/3dpr_short_sides.stl
+    source_sha256:
+    - 9cb01f64dab0acd6fc4372d3145e8a11ba251a4137b330e7e6abfe44c29dba2b
+    objects:
+    - name: SparkFun BME280 Atmospheric Sensor, Qwiic · Standard · Two short sides
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 6
+    catalogue_plate: 141
+    part_id: oobb_part_holder_electronic_breakout_sensor_environmental_temperature_humidity_pressure_bme280_qwiic_sparkfun_sen_15440
+    name: SparkFun BME280 Atmospheric Sensor, Qwiic · Standard · One long side
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_sensor_environmental_temperature_humidity_pressure_bme280_qwiic_sparkfun_sen_15440/3dpr_long_side.stl
+    source_sha256:
+    - f8532e2cec1edc214723bd5086939ac41af87a4d1621033c3842758ce19ba6b5
+    objects:
+    - name: SparkFun BME280 Atmospheric Sensor, Qwiic · Standard · One long side
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 7
+    catalogue_plate: 142
+    part_id: oobb_part_holder_electronic_breakout_sensor_environmental_temperature_humidity_sht45_stemma_qt_adafruit_5665
+    name: Adafruit SHT45, STEMMA QT · Standard · Full wrap
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_sensor_environmental_temperature_humidity_sht45_stemma_qt_adafruit_5665/3dpr.stl
+    source_sha256:
+    - 8b6f56144f95acc2149764d5f57ff9b2a69dbc6d431a30b1942a015bf4b6c0d1
+    objects:
+    - name: Adafruit SHT45, STEMMA QT · Standard · Full wrap
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 8
+    catalogue_plate: 143
+    part_id: oobb_part_holder_electronic_breakout_sensor_environmental_temperature_humidity_sht45_stemma_qt_adafruit_5665
+    name: Adafruit SHT45, STEMMA QT · Standard · Two short sides
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_sensor_environmental_temperature_humidity_sht45_stemma_qt_adafruit_5665/3dpr_short_sides.stl
+    source_sha256:
+    - 42f1fb29696c7427fe3a4ad629834f86286bc3e4dc48c5dfa7a007f68e2f746a
+    objects:
+    - name: Adafruit SHT45, STEMMA QT · Standard · Two short sides
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 9
+    catalogue_plate: 144
+    part_id: oobb_part_holder_electronic_breakout_sensor_environmental_temperature_humidity_sht45_stemma_qt_adafruit_5665
+    name: Adafruit SHT45, STEMMA QT · Standard · One long side
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_sensor_environmental_temperature_humidity_sht45_stemma_qt_adafruit_5665/3dpr_long_side.stl
+    source_sha256:
+    - a0af682548a1a067a273371784db9031dbaa6221d84590e47ed2047c41aa00a9
+    objects:
+    - name: Adafruit SHT45, STEMMA QT · Standard · One long side
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+- file: working_17.3mf
+  sha256: 294c8cce3b530a129c1e647366b06b2391675d95a356e3dfbebcd8aa54021f9d
+  plates:
+  - plate: 1
+    catalogue_plate: 145
+    part_id: oobb_part_holder_electronic_breakout_sensor_environmental_temperature_tmp117_qwiic_sparkfun_sen_15805
+    name: SparkFun TMP117 Precision Temperature Sensor, Qwiic · Standard · Full wrap
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_sensor_environmental_temperature_tmp117_qwiic_sparkfun_sen_15805/3dpr.stl
+    source_sha256:
+    - dbe2a78ada1ff97934167a23c7407e0e48c96d8635ca9ec0d34d930ad77499b1
+    objects:
+    - name: SparkFun TMP117 Precision Temperature Sensor, Qwiic · Standard · Full
+        wrap
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 2
+    catalogue_plate: 146
+    part_id: oobb_part_holder_electronic_breakout_sensor_environmental_temperature_tmp117_qwiic_sparkfun_sen_15805
+    name: SparkFun TMP117 Precision Temperature Sensor, Qwiic · Standard · Two short
+      sides
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_sensor_environmental_temperature_tmp117_qwiic_sparkfun_sen_15805/3dpr_short_sides.stl
+    source_sha256:
+    - 7f69bcabaf5caffa8d8ae5d3f395676aa63696dfde0fb6462f324b7099c10153
+    objects:
+    - name: SparkFun TMP117 Precision Temperature Sensor, Qwiic · Standard · Two short
+        sides
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 3
+    catalogue_plate: 147
+    part_id: oobb_part_holder_electronic_breakout_sensor_environmental_temperature_tmp117_qwiic_sparkfun_sen_15805
+    name: SparkFun TMP117 Precision Temperature Sensor, Qwiic · Standard · One long
+      side
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_sensor_environmental_temperature_tmp117_qwiic_sparkfun_sen_15805/3dpr_long_side.stl
+    source_sha256:
+    - 1e2f0baff8c485dd5d96272b3d6f9d86c4d6fe03011c74fce8e129bb1220968b
+    objects:
+    - name: SparkFun TMP117 Precision Temperature Sensor, Qwiic · Standard · One long
+        side
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 4
+    catalogue_plate: 148
+    part_id: oobb_part_holder_electronic_breakout_sensor_motion_accelerometer_adxl343_stemma_qt_adafruit_4097
+    name: Adafruit ADXL343, STEMMA QT · Standard · Full wrap
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_sensor_motion_accelerometer_adxl343_stemma_qt_adafruit_4097/3dpr.stl
+    source_sha256:
+    - 8b6f56144f95acc2149764d5f57ff9b2a69dbc6d431a30b1942a015bf4b6c0d1
+    objects:
+    - name: Adafruit ADXL343, STEMMA QT · Standard · Full wrap
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 5
+    catalogue_plate: 149
+    part_id: oobb_part_holder_electronic_breakout_sensor_motion_accelerometer_adxl343_stemma_qt_adafruit_4097
+    name: Adafruit ADXL343, STEMMA QT · Standard · Two short sides
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_sensor_motion_accelerometer_adxl343_stemma_qt_adafruit_4097/3dpr_short_sides.stl
+    source_sha256:
+    - 42f1fb29696c7427fe3a4ad629834f86286bc3e4dc48c5dfa7a007f68e2f746a
+    objects:
+    - name: Adafruit ADXL343, STEMMA QT · Standard · Two short sides
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 6
+    catalogue_plate: 150
+    part_id: oobb_part_holder_electronic_breakout_sensor_motion_accelerometer_adxl343_stemma_qt_adafruit_4097
+    name: Adafruit ADXL343, STEMMA QT · Standard · One long side
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_sensor_motion_accelerometer_adxl343_stemma_qt_adafruit_4097/3dpr_long_side.stl
+    source_sha256:
+    - a0af682548a1a067a273371784db9031dbaa6221d84590e47ed2047c41aa00a9
+    objects:
+    - name: Adafruit ADXL343, STEMMA QT · Standard · One long side
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 7
+    catalogue_plate: 151
+    part_id: oobb_part_holder_electronic_breakout_sensor_motion_accelerometer_adxl345_header_breakout_sparkfun_sen_09836
+    name: SparkFun ADXL345, traditional carrier · Standard · Full wrap
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_sensor_motion_accelerometer_adxl345_header_breakout_sparkfun_sen_09836/3dpr.stl
+    source_sha256:
+    - 77c72c2ecd7ba921adeb1fd91f75bedde200ad076b75aca35bd137d524a854e8
+    objects:
+    - name: SparkFun ADXL345, traditional carrier · Standard · Full wrap
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 8
+    catalogue_plate: 152
+    part_id: oobb_part_holder_electronic_breakout_sensor_motion_accelerometer_adxl345_header_breakout_sparkfun_sen_09836
+    name: SparkFun ADXL345, traditional carrier · Standard · Two short sides
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_sensor_motion_accelerometer_adxl345_header_breakout_sparkfun_sen_09836/3dpr_short_sides.stl
+    source_sha256:
+    - b9469d747675e3c27dd79a65622ac1190ec4e5bff9ffa4fec936675291099196
+    objects:
+    - name: SparkFun ADXL345, traditional carrier · Standard · Two short sides
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 9
+    catalogue_plate: 153
+    part_id: oobb_part_holder_electronic_breakout_sensor_motion_accelerometer_adxl345_header_breakout_sparkfun_sen_09836
+    name: SparkFun ADXL345, traditional carrier · Standard · One long side
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_sensor_motion_accelerometer_adxl345_header_breakout_sparkfun_sen_09836/3dpr_long_side.stl
+    source_sha256:
+    - 706eb10f0417e95164b47f741699ab315a4d64591de126df45cf5265e6f4e25f
+    objects:
+    - name: SparkFun ADXL345, traditional carrier · Standard · One long side
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+- file: working_18.3mf
+  sha256: adb96e1f006324eea97a650877bf5dac08de81418a5d617c1c19090b098c2802
+  plates:
+  - plate: 1
+    catalogue_plate: 154
+    part_id: oobb_part_holder_electronic_breakout_sensor_motion_accelerometer_adxl345_stemma_qt_adafruit_1231
+    name: Adafruit ADXL345, STEMMA QT · Standard · Full wrap
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_sensor_motion_accelerometer_adxl345_stemma_qt_adafruit_1231/3dpr.stl
+    source_sha256:
+    - 8b6f56144f95acc2149764d5f57ff9b2a69dbc6d431a30b1942a015bf4b6c0d1
+    objects:
+    - name: Adafruit ADXL345, STEMMA QT · Standard · Full wrap
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 2
+    catalogue_plate: 155
+    part_id: oobb_part_holder_electronic_breakout_sensor_motion_accelerometer_adxl345_stemma_qt_adafruit_1231
+    name: Adafruit ADXL345, STEMMA QT · Standard · Two short sides
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_sensor_motion_accelerometer_adxl345_stemma_qt_adafruit_1231/3dpr_short_sides.stl
+    source_sha256:
+    - 42f1fb29696c7427fe3a4ad629834f86286bc3e4dc48c5dfa7a007f68e2f746a
+    objects:
+    - name: Adafruit ADXL345, STEMMA QT · Standard · Two short sides
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 3
+    catalogue_plate: 156
+    part_id: oobb_part_holder_electronic_breakout_sensor_motion_accelerometer_adxl345_stemma_qt_adafruit_1231
+    name: Adafruit ADXL345, STEMMA QT · Standard · One long side
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_sensor_motion_accelerometer_adxl345_stemma_qt_adafruit_1231/3dpr_long_side.stl
+    source_sha256:
+    - a0af682548a1a067a273371784db9031dbaa6221d84590e47ed2047c41aa00a9
+    objects:
+    - name: Adafruit ADXL345, STEMMA QT · Standard · One long side
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 4
+    catalogue_plate: 157
+    part_id: oobb_part_holder_electronic_breakout_sensor_motion_accelerometer_lis3dh_header_breakout_sparkfun_sen_13963
+    name: SparkFun LIS3DH, traditional carrier · Standard · Full wrap
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_sensor_motion_accelerometer_lis3dh_header_breakout_sparkfun_sen_13963/3dpr.stl
+    source_sha256:
+    - 006b03f6df7d01b2d4adff9b1110b9594f92ba446bcde69a6d9ef0128ab4ea4c
+    objects:
+    - name: SparkFun LIS3DH, traditional carrier · Standard · Full wrap
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 5
+    catalogue_plate: 158
+    part_id: oobb_part_holder_electronic_breakout_sensor_motion_accelerometer_lis3dh_header_breakout_sparkfun_sen_13963
+    name: SparkFun LIS3DH, traditional carrier · Standard · Two short sides
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_sensor_motion_accelerometer_lis3dh_header_breakout_sparkfun_sen_13963/3dpr_short_sides.stl
+    source_sha256:
+    - 97a843a17a7125586cf92cc613e651e1a755edf01e074d43fe07c01eddc1d14b
+    objects:
+    - name: SparkFun LIS3DH, traditional carrier · Standard · Two short sides
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 6
+    catalogue_plate: 159
+    part_id: oobb_part_holder_electronic_breakout_sensor_motion_accelerometer_lis3dh_header_breakout_sparkfun_sen_13963
+    name: SparkFun LIS3DH, traditional carrier · Standard · One long side
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_sensor_motion_accelerometer_lis3dh_header_breakout_sparkfun_sen_13963/3dpr_long_side.stl
+    source_sha256:
+    - 3988f168d0b016fa00413be0de67bf9711c40273db4f35fed923783f0c851619
+    objects:
+    - name: SparkFun LIS3DH, traditional carrier · Standard · One long side
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 7
+    catalogue_plate: 160
+    part_id: oobb_part_holder_electronic_breakout_sensor_motion_accelerometer_lis3dh_stemma_qt_adafruit_2809
+    name: Adafruit LIS3DH, current QT carrier · Standard · Full wrap
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_sensor_motion_accelerometer_lis3dh_stemma_qt_adafruit_2809/3dpr.stl
+    source_sha256:
+    - 5c0809e3ad68bc8f83101e65bdfc44170134147573d8869de13f53fc39ac5a20
+    objects:
+    - name: Adafruit LIS3DH, current QT carrier · Standard · Full wrap
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 8
+    catalogue_plate: 161
+    part_id: oobb_part_holder_electronic_breakout_sensor_motion_accelerometer_lis3dh_stemma_qt_adafruit_2809
+    name: Adafruit LIS3DH, current QT carrier · Standard · Two short sides
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_sensor_motion_accelerometer_lis3dh_stemma_qt_adafruit_2809/3dpr_short_sides.stl
+    source_sha256:
+    - ad75e5ac7db4761a8bb629a04488971a979b9f3d04ea5ebe37535363af353d6c
+    objects:
+    - name: Adafruit LIS3DH, current QT carrier · Standard · Two short sides
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 9
+    catalogue_plate: 162
+    part_id: oobb_part_holder_electronic_breakout_sensor_motion_accelerometer_lis3dh_stemma_qt_adafruit_2809
+    name: Adafruit LIS3DH, current QT carrier · Standard · One long side
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_sensor_motion_accelerometer_lis3dh_stemma_qt_adafruit_2809/3dpr_long_side.stl
+    source_sha256:
+    - 2082b2dbeab5907d01ba2ddc564543a9fefb61be7cace7e6ce0245fbd3bec3f5
+    objects:
+    - name: Adafruit LIS3DH, current QT carrier · Standard · One long side
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+- file: working_19.3mf
+  sha256: 56c61bf412f2ad24128f58aec1ed3bba95fc6dc07c7e53594001737c09df0683
+  plates:
+  - plate: 1
+    catalogue_plate: 163
+    part_id: oobb_part_holder_electronic_breakout_sensor_motion_accelerometer_mma8451_header_breakout_adafruit_2019
+    name: Adafruit MMA8451 · Standard · Full wrap
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_sensor_motion_accelerometer_mma8451_header_breakout_adafruit_2019/3dpr.stl
+    source_sha256:
+    - a706ee7308ce410e50a8c3756ed46f7dd6dd18cb661b4d9f9090a7ba2e185837
+    objects:
+    - name: Adafruit MMA8451 · Standard · Full wrap
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 2
+    catalogue_plate: 164
+    part_id: oobb_part_holder_electronic_breakout_sensor_motion_accelerometer_mma8451_header_breakout_adafruit_2019
+    name: Adafruit MMA8451 · Standard · Two short sides
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_sensor_motion_accelerometer_mma8451_header_breakout_adafruit_2019/3dpr_short_sides.stl
+    source_sha256:
+    - d9f28f2d5aa7e4a87a7fd14e46982459cf587e66114e71ef5c53017ba5d5489f
+    objects:
+    - name: Adafruit MMA8451 · Standard · Two short sides
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 3
+    catalogue_plate: 165
+    part_id: oobb_part_holder_electronic_breakout_sensor_motion_accelerometer_mma8451_header_breakout_adafruit_2019
+    name: Adafruit MMA8451 · Standard · One long side
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_sensor_motion_accelerometer_mma8451_header_breakout_adafruit_2019/3dpr_long_side.stl
+    source_sha256:
+    - 2b1d58f549a6aa4bef21b4908901dafcde466c04b939a9a75f1146940412659c
+    objects:
+    - name: Adafruit MMA8451 · Standard · One long side
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 4
+    catalogue_plate: 166
+    part_id: oobb_part_holder_electronic_breakout_sensor_motion_imu_6_axis_bmi270_qwiic_25_4_mm_width_25_4_mm_height_sparkfun_sen_22397
+    name: SparkFun BMI270 6DoF IMU, Qwiic · Standard · Full wrap
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_sensor_motion_imu_6_axis_bmi270_qwiic_25_4_mm_width_25_4_mm_height_sparkfun_sen_22397/3dpr.stl
+    source_sha256:
+    - e19e68297169c8db7bfafde623f3a19a2638730abd3943b8040d658d4b2ea78e
+    objects:
+    - name: SparkFun BMI270 6DoF IMU, Qwiic · Standard · Full wrap
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 5
+    catalogue_plate: 167
+    part_id: oobb_part_holder_electronic_breakout_sensor_motion_imu_6_axis_bmi270_qwiic_25_4_mm_width_25_4_mm_height_sparkfun_sen_22397
+    name: SparkFun BMI270 6DoF IMU, Qwiic · Standard · Two short sides
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_sensor_motion_imu_6_axis_bmi270_qwiic_25_4_mm_width_25_4_mm_height_sparkfun_sen_22397/3dpr_short_sides.stl
+    source_sha256:
+    - b7a2c87913e2183922ede481393538bddd25fe3a0983022d9e1923be882ba758
+    objects:
+    - name: SparkFun BMI270 6DoF IMU, Qwiic · Standard · Two short sides
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 6
+    catalogue_plate: 168
+    part_id: oobb_part_holder_electronic_breakout_sensor_motion_imu_6_axis_bmi270_qwiic_25_4_mm_width_25_4_mm_height_sparkfun_sen_22397
+    name: SparkFun BMI270 6DoF IMU, Qwiic · Standard · One long side
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_sensor_motion_imu_6_axis_bmi270_qwiic_25_4_mm_width_25_4_mm_height_sparkfun_sen_22397/3dpr_long_side.stl
+    source_sha256:
+    - f015249d1e4c291fddf0dc881c9fbc84422c7432043877e15c0045ccb288c418
+    objects:
+    - name: SparkFun BMI270 6DoF IMU, Qwiic · Standard · One long side
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 7
+    catalogue_plate: 169
+    part_id: oobb_part_holder_electronic_breakout_sensor_motion_orientation_fusion_bno086_qwiic_25_4_mm_width_30_48_mm_height_sparkfun_sen_22857
+    name: SparkFun BNO086 VR IMU, Qwiic · Standard · Full wrap
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_sensor_motion_orientation_fusion_bno086_qwiic_25_4_mm_width_30_48_mm_height_sparkfun_sen_22857/3dpr.stl
+    source_sha256:
+    - 79d46629f2af9686e419a6429fab9e61c9f810fb430a02ed9c8f437db6face68
+    objects:
+    - name: SparkFun BNO086 VR IMU, Qwiic · Standard · Full wrap
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 8
+    catalogue_plate: 170
+    part_id: oobb_part_holder_electronic_breakout_sensor_motion_orientation_fusion_bno086_qwiic_25_4_mm_width_30_48_mm_height_sparkfun_sen_22857
+    name: SparkFun BNO086 VR IMU, Qwiic · Standard · Two short sides
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_sensor_motion_orientation_fusion_bno086_qwiic_25_4_mm_width_30_48_mm_height_sparkfun_sen_22857/3dpr_short_sides.stl
+    source_sha256:
+    - 7b342f62c49b549ffa31eb87c1d00271dc9b9339703c2147df43ab9d6a598321
+    objects:
+    - name: SparkFun BNO086 VR IMU, Qwiic · Standard · Two short sides
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 9
+    catalogue_plate: 171
+    part_id: oobb_part_holder_electronic_breakout_sensor_motion_orientation_fusion_bno086_qwiic_25_4_mm_width_30_48_mm_height_sparkfun_sen_22857
+    name: SparkFun BNO086 VR IMU, Qwiic · Standard · One long side
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_sensor_motion_orientation_fusion_bno086_qwiic_25_4_mm_width_30_48_mm_height_sparkfun_sen_22857/3dpr_long_side.stl
+    source_sha256:
+    - fb9d1b43f1b762673363c24ca81235530448623e7a80a6f1a672602c8e19b097
+    objects:
+    - name: SparkFun BNO086 VR IMU, Qwiic · Standard · One long side
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+- file: working_20.3mf
+  sha256: 78e81055cb311042e041f3ae5eea2206a67c16a829562bb468a32b72cc26b297
+  plates:
+  - plate: 1
+    catalogue_plate: 172
+    part_id: oobb_part_holder_electronic_breakout_sensor_optical_ambient_light_veml6030_qwiic_sparkfun_sen_15436
+    name: SparkFun VEML6030 Ambient Light Sensor, Qwiic · Standard · Full wrap
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_sensor_optical_ambient_light_veml6030_qwiic_sparkfun_sen_15436/3dpr.stl
+    source_sha256:
+    - 9fdb76718b7c53dd67b6daa38e7ec0dcf1ba670e5cd437f4916ccc5280c3af8f
+    objects:
+    - name: SparkFun VEML6030 Ambient Light Sensor, Qwiic · Standard · Full wrap
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 2
+    catalogue_plate: 173
+    part_id: oobb_part_holder_electronic_breakout_sensor_optical_ambient_light_veml6030_qwiic_sparkfun_sen_15436
+    name: SparkFun VEML6030 Ambient Light Sensor, Qwiic · Standard · Two short sides
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_sensor_optical_ambient_light_veml6030_qwiic_sparkfun_sen_15436/3dpr_short_sides.stl
+    source_sha256:
+    - 450d274a84359cc7619b0cc6a9fe27b9fb6c15edcfb5b6fbbd4fe21a39d6c8be
+    objects:
+    - name: SparkFun VEML6030 Ambient Light Sensor, Qwiic · Standard · Two short sides
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 3
+    catalogue_plate: 174
+    part_id: oobb_part_holder_electronic_breakout_sensor_optical_ambient_light_veml6030_qwiic_sparkfun_sen_15436
+    name: SparkFun VEML6030 Ambient Light Sensor, Qwiic · Standard · One long side
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_sensor_optical_ambient_light_veml6030_qwiic_sparkfun_sen_15436/3dpr_long_side.stl
+    source_sha256:
+    - ad7f5dfd2148f5d863ad8c4b62eeccbb71b41891ecda60d83e4c8b38337668d7
+    objects:
+    - name: SparkFun VEML6030 Ambient Light Sensor, Qwiic · Standard · One long side
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 4
+    catalogue_plate: 175
+    part_id: oobb_part_holder_electronic_breakout_timing_rtc_temperature_compensated_ds3231_stemma_qt_adafruit_5188
+    name: Adafruit DS3231 RTC, STEMMA QT · Standard · Full wrap
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_timing_rtc_temperature_compensated_ds3231_stemma_qt_adafruit_5188/3dpr.stl
+    source_sha256:
+    - c3696d9263a24555c838bdd2cd4fae2b58c3197cdbf4d557b59949cca39c8444
+    objects:
+    - name: Adafruit DS3231 RTC, STEMMA QT · Standard · Full wrap
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 5
+    catalogue_plate: 176
+    part_id: oobb_part_holder_electronic_breakout_timing_rtc_temperature_compensated_ds3231_stemma_qt_adafruit_5188
+    name: Adafruit DS3231 RTC, STEMMA QT · Standard · Two short sides
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_timing_rtc_temperature_compensated_ds3231_stemma_qt_adafruit_5188/3dpr_short_sides.stl
+    source_sha256:
+    - 200970d3dff84cf2d0bf8a8b515fd8b6676333f276850ce6d2beac554b55e2ef
+    objects:
+    - name: Adafruit DS3231 RTC, STEMMA QT · Standard · Two short sides
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 6
+    catalogue_plate: 177
+    part_id: oobb_part_holder_electronic_breakout_timing_rtc_temperature_compensated_ds3231_stemma_qt_adafruit_5188
+    name: Adafruit DS3231 RTC, STEMMA QT · Standard · One long side
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_timing_rtc_temperature_compensated_ds3231_stemma_qt_adafruit_5188/3dpr_long_side.stl
+    source_sha256:
+    - 947903c956fa719bf448f5eea4e99df992b50d3f2af9629760bfb3dab1544587
+    objects:
+    - name: Adafruit DS3231 RTC, STEMMA QT · Standard · One long side
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+makerworld:
+  design_type: Original
+  model_name: OOBB breakout-board holders
+  printer: Bambu Lab P1S
+  nozzle_diameter_mm: 0.4
+  filaments:
+  - slot: 1
+    material: PLA
+    preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+    colour: '#000000'
+  print_settings:
+    process: oobb_base_layer_p1s
+    build_plate: Textured PEI Plate
+    layer_height_mm: 0.2
+    wall_loops: 2
+    infill_density: 30%
+    infill_pattern: tri-hexagon
+    supports_enabled: true
+    support_type: tree(auto)
+  material: PLA
+  print_profiles:
+  - file: working.3mf
+    name: OOBB breakout-board holders · 1–9
+    description: Catalogue plates 1–9. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_2.3mf
+    name: OOBB breakout-board holders · 10–18
+    description: Catalogue plates 10–18. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_3.3mf
+    name: OOBB breakout-board holders · 19–27
+    description: Catalogue plates 19–27. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_4.3mf
+    name: OOBB breakout-board holders · 28–36
+    description: Catalogue plates 28–36. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_5.3mf
+    name: OOBB breakout-board holders · 37–45
+    description: Catalogue plates 37–45. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_6.3mf
+    name: OOBB breakout-board holders · 46–54
+    description: Catalogue plates 46–54. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_7.3mf
+    name: OOBB breakout-board holders · 55–63
+    description: Catalogue plates 55–63. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_8.3mf
+    name: OOBB breakout-board holders · 64–72
+    description: Catalogue plates 64–72. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_9.3mf
+    name: OOBB breakout-board holders · 73–81
+    description: Catalogue plates 73–81. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_10.3mf
+    name: OOBB breakout-board holders · 82–90
+    description: Catalogue plates 82–90. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_11.3mf
+    name: OOBB breakout-board holders · 91–99
+    description: Catalogue plates 91–99. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_12.3mf
+    name: OOBB breakout-board holders · 100–108
+    description: Catalogue plates 100–108. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_13.3mf
+    name: OOBB breakout-board holders · 109–117
+    description: Catalogue plates 109–117. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_14.3mf
+    name: OOBB breakout-board holders · 118–126
+    description: Catalogue plates 118–126. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_15.3mf
+    name: OOBB breakout-board holders · 127–135
+    description: Catalogue plates 127–135. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_16.3mf
+    name: OOBB breakout-board holders · 136–144
+    description: Catalogue plates 136–144. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_17.3mf
+    name: OOBB breakout-board holders · 145–153
+    description: Catalogue plates 145–153. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_18.3mf
+    name: OOBB breakout-board holders · 154–162
+    description: Catalogue plates 154–162. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_19.3mf
+    name: OOBB breakout-board holders · 163–171
+    description: Catalogue plates 163–171. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_20.3mf
+    name: OOBB breakout-board holders · 172–177
+    description: Catalogue plates 172–177. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+format: oobb-print-projects-v1
+scope: catalogue
+template: source_file/print_profiles/default.3mf
+template_sha256: 2dbe41cec9ed16e34dbe2c74a136f2b2d7bc7ec4a4ba0353d2cfd04c581c8d9e
+slice_validation:
+- file: working.3mf
+  sha256: ef1cf1de057afee233724b76ead16cbf2c078932cdb6393adca18f41a44bd970
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 976141
+    warnings: ''
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 538791
+    warnings: ''
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 514586
+    warnings: ''
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 663809
+    warnings: ''
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 387950
+    warnings: ''
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 321905
+    warnings: ''
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1163985
+    warnings: ''
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 865655
+    warnings: ''
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 562328
+    warnings: ''
+- file: working_2.3mf
+  sha256: b99b426b7e63caa2a10cd363eaae9a81fc24c7bc07fdf33f4c8920b24fe3600c
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 830377
+    warnings: ''
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 394703
+    warnings: ''
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 371085
+    warnings: ''
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 878604
+    warnings: ''
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 480273
+    warnings: ''
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 438784
+    warnings: ''
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 985180
+    warnings: ''
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 542198
+    warnings: ''
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 517593
+    warnings: ''
+- file: working_3.3mf
+  sha256: f97e60b7d303d29c4b0ea569702498f23a3ea27fc6345805e5291cf558ed28ea
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 878597
+    warnings: ''
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 480271
+    warnings: ''
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 438785
+    warnings: ''
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 949494
+    warnings: ''
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 505747
+    warnings: ''
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 498059
+    warnings: ''
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 773288
+    warnings: ''
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 385482
+    warnings: ''
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 327747
+    warnings: ''
+- file: working_4.3mf
+  sha256: 6e7d97ebb9852d40b36f2b5e2977cebaa33ce69e36da18a973147b004b6bf15d
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 660812
+    warnings: ''
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 393154
+    warnings: ''
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 322574
+    warnings: ''
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 783410
+    warnings: ''
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 341079
+    warnings: ''
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 310995
+    warnings: ''
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1165874
+    warnings: ''
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 772554
+    warnings: ''
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 507750
+    warnings: ''
+- file: working_5.3mf
+  sha256: 91680397b701429eaab70961d1e46d223065ead47f0d60bcfe69a3f6485d18e8
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1062609
+    warnings: ''
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 528500
+    warnings: ''
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 527929
+    warnings: ''
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1062617
+    warnings: ''
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 528496
+    warnings: ''
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 527931
+    warnings: ''
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1643644
+    warnings: ''
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1173410
+    warnings: ''
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 955983
+    warnings: ''
+- file: working_6.3mf
+  sha256: b1595187d0b7d910fae3ba42ec38debd6a622959a1d886989ea06a577ec52bf3
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1060443
+    warnings: ''
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 519983
+    warnings: ''
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 522330
+    warnings: ''
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1053200
+    warnings: ''
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 516969
+    warnings: ''
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 527977
+    warnings: ''
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1622405
+    warnings: ''
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1174304
+    warnings: ''
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 989903
+    warnings: ''
+- file: working_7.3mf
+  sha256: 8e3e2989ea18be7d277c33c10ea10ef66ef9789091673a883ef74b3a58dc3df0
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1053079
+    warnings: ''
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 516969
+    warnings: ''
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 527979
+    warnings: ''
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1622409
+    warnings: ''
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1174306
+    warnings: ''
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 989922
+    warnings: ''
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1053198
+    warnings: ''
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 516955
+    warnings: ''
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 527961
+    warnings: ''
+- file: working_8.3mf
+  sha256: c55fd98d26cf511992f3789ca1b6053af11d02f04d6feeaf35922405b2b41870
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1622394
+    warnings: ''
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1174299
+    warnings: ''
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 989925
+    warnings: ''
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1053138
+    warnings: ''
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 516953
+    warnings: ''
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 527979
+    warnings: ''
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1622405
+    warnings: ''
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1174276
+    warnings: ''
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 989903
+    warnings: ''
+- file: working_9.3mf
+  sha256: c1bb48daf3e32cdf284da3cd914f0df9ba71311d4516d89af86a3fce47735940
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1060443
+    warnings: ''
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 519983
+    warnings: ''
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 522330
+    warnings: ''
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1053038
+    warnings: ''
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 516984
+    warnings: ''
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 527979
+    warnings: ''
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1622408
+    warnings: ''
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1174276
+    warnings: ''
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 989903
+    warnings: ''
+- file: working_10.3mf
+  sha256: 0685333538a7ed71bf8f01375f36ba0dd2f4ef2546dc6bd980d77069bcf4b900
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1053093
+    warnings: ''
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 516984
+    warnings: ''
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 527979
+    warnings: ''
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1622412
+    warnings: ''
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1174306
+    warnings: ''
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 989919
+    warnings: ''
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1053116
+    warnings: ''
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 516986
+    warnings: ''
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 527975
+    warnings: ''
+- file: working_11.3mf
+  sha256: a025550e2bac5796775b62368eded10027206474c99e78b950037e5a881317cb
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1622397
+    warnings: ''
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1174299
+    warnings: ''
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 989916
+    warnings: ''
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1053177
+    warnings: ''
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 516984
+    warnings: ''
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 527977
+    warnings: ''
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1622408
+    warnings: ''
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1174304
+    warnings: ''
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 989912
+    warnings: ''
+- file: working_12.3mf
+  sha256: cbbc1851e6ab36360930e341277d5615674f6b6d3ba0162509e77da26c9e7194
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1036987
+    warnings: ''
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 605393
+    warnings: ''
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 498224
+    warnings: ''
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 882484
+    warnings: ''
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 484081
+    warnings: ''
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 434522
+    warnings: ''
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1451054
+    warnings: ''
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1042056
+    warnings: ''
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 754878
+    warnings: ''
+- file: working_13.3mf
+  sha256: f6889f5a41e209c4eac5ddfe5cde5a0b705545ea8f73ef0bf1ee6ae9b95ce642
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1139595
+    warnings: ''
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 528953
+    warnings: ''
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 590541
+    warnings: ''
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1184644
+    warnings: ''
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 640527
+    warnings: ''
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 578878
+    warnings: ''
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1888341
+    warnings: ''
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1329098
+    warnings: ''
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1075302
+    warnings: ''
+- file: working_14.3mf
+  sha256: 855a41b5c2776081be40313ada3c48e2c88c3b2ca61937095e0223e9848bc454
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 934786
+    warnings: ''
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 422448
+    warnings: ''
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 437612
+    warnings: ''
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1569837
+    warnings: ''
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1068220
+    warnings: ''
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 841518
+    warnings: ''
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 878647
+    warnings: ''
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 480276
+    warnings: ''
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 438785
+    warnings: ''
+- file: working_15.3mf
+  sha256: b0c3025d382559cc89331d4cbcf5b04c5d293345bc0f3b70410aa6df805e4cfc
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 878420
+    warnings: ''
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 480271
+    warnings: ''
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 438785
+    warnings: ''
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 884942
+    warnings: ''
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 484790
+    warnings: ''
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 434217
+    warnings: ''
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 902190
+    warnings: ''
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 505645
+    warnings: ''
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 461634
+    warnings: ''
+- file: working_16.3mf
+  sha256: 526b78fdeeb55f8ccbaf02a6087f4b317b689ee5cfb32484d81f4701b6cbe491
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 912594
+    warnings: ''
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 520535
+    warnings: ''
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 484406
+    warnings: ''
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 848136
+    warnings: ''
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 458808
+    warnings: ''
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 416228
+    warnings: ''
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 878583
+    warnings: ''
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 480274
+    warnings: ''
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 438785
+    warnings: ''
+- file: working_17.3mf
+  sha256: 294c8cce3b530a129c1e647366b06b2391675d95a356e3dfbebcd8aa54021f9d
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 911733
+    warnings: ''
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 520963
+    warnings: ''
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 483391
+    warnings: ''
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 878548
+    warnings: ''
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 480273
+    warnings: ''
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 438784
+    warnings: ''
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 793295
+    warnings: ''
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 389539
+    warnings: ''
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 340291
+    warnings: ''
+- file: working_18.3mf
+  sha256: adb96e1f006324eea97a650877bf5dac08de81418a5d617c1c19090b098c2802
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 878664
+    warnings: ''
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 480271
+    warnings: ''
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 438785
+    warnings: ''
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 679991
+    warnings: ''
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 405447
+    warnings: ''
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 337966
+    warnings: ''
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 878003
+    warnings: ''
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 499327
+    warnings: ''
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 429549
+    warnings: ''
+- file: working_19.3mf
+  sha256: 56c61bf412f2ad24128f58aec1ed3bba95fc6dc07c7e53594001737c09df0683
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 774690
+    warnings: ''
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 377606
+    warnings: ''
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 325345
+    warnings: ''
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 912590
+    warnings: ''
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 520531
+    warnings: ''
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 484401
+    warnings: ''
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 855361
+    warnings: ''
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 411354
+    warnings: ''
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 385940
+    warnings: ''
+- file: working_20.3mf
+  sha256: 78e81055cb311042e041f3ae5eea2206a67c16a829562bb468a32b72cc26b297
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 906371
+    warnings: ''
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 505562
+    warnings: ''
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 471436
+    warnings: ''
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 780449
+    warnings: ''
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 389369
+    warnings: ''
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 336164
+    warnings: ''

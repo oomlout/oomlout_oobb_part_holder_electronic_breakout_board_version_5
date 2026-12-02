@@ -1,0 +1,166 @@
+project: oobb_part_holder_electronic_breakout_output_motor_dc_5_to_35_volt_5_amp_30_5_mm_width_26_5_mm_height_red_pcb_aliexpress
+source_paths_relative_to: repository root
+max_plates_per_file: 9
+total_plates: 6
+files:
+- file: working.3mf
+  sha256: 3451559ef77b4e9f154f3cb11af446bd77f5749c3555259d4659e03c46c12752
+  plates:
+  - plate: 1
+    catalogue_plate: 1
+    part_id: oobb_part_holder_electronic_breakout_output_motor_dc_5_to_35_volt_5_amp_30_5_mm_width_26_5_mm_height_red_pcb_aliexpress
+    name: Electronic Breakout Output Motor Dc 5 To 35 Volt 5 Amp 30 5 Mm Width 26
+      5 Mm Height Red Pcb Aliexpress · Standard · Full wrap
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_output_motor_dc_5_to_35_volt_5_amp_30_5_mm_width_26_5_mm_height_red_pcb_aliexpress/3dpr.stl
+    source_sha256:
+    - 560df867c2e541e86632e74fa6df20e4d3bbb0f71a6b4e8fc157a011f404a820
+    objects:
+    - name: Electronic Breakout Output Motor Dc 5 To 35 Volt 5 Amp 30 5 Mm Width 26
+        5 Mm Height Red Pcb Aliexpress · Standard · Full wrap
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 2
+    catalogue_plate: 2
+    part_id: oobb_part_holder_electronic_breakout_output_motor_dc_5_to_35_volt_5_amp_30_5_mm_width_26_5_mm_height_red_pcb_aliexpress
+    name: Electronic Breakout Output Motor Dc 5 To 35 Volt 5 Amp 30 5 Mm Width 26
+      5 Mm Height Red Pcb Aliexpress · Standard · Two short sides
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_output_motor_dc_5_to_35_volt_5_amp_30_5_mm_width_26_5_mm_height_red_pcb_aliexpress/3dpr_short_sides.stl
+    source_sha256:
+    - bd6fba8bf7a3cb57abbaaa479e32fa16464ff7844da2a9c0cb1e6cb51f0303c1
+    objects:
+    - name: Electronic Breakout Output Motor Dc 5 To 35 Volt 5 Amp 30 5 Mm Width 26
+        5 Mm Height Red Pcb Aliexpress · Standard · Two short sides
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 3
+    catalogue_plate: 3
+    part_id: oobb_part_holder_electronic_breakout_output_motor_dc_5_to_35_volt_5_amp_30_5_mm_width_26_5_mm_height_red_pcb_aliexpress
+    name: Electronic Breakout Output Motor Dc 5 To 35 Volt 5 Amp 30 5 Mm Width 26
+      5 Mm Height Red Pcb Aliexpress · Standard · One long side
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_output_motor_dc_5_to_35_volt_5_amp_30_5_mm_width_26_5_mm_height_red_pcb_aliexpress/3dpr_long_side.stl
+    source_sha256:
+    - f11542ac1972fbddf4ca3308b35855be920d6f92b0561c00064b1230f7ded4c0
+    objects:
+    - name: Electronic Breakout Output Motor Dc 5 To 35 Volt 5 Amp 30 5 Mm Width 26
+        5 Mm Height Red Pcb Aliexpress · Standard · One long side
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 4
+    catalogue_plate: 4
+    part_id: oobb_part_holder_electronic_breakout_output_motor_dc_5_to_35_volt_5_amp_30_5_mm_width_26_5_mm_height_red_pcb_aliexpress
+    name: Electronic Breakout Output Motor Dc 5 To 35 Volt 5 Amp 30 5 Mm Width 26
+      5 Mm Height Red Pcb Aliexpress · Wire-holder · Full wrap
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_output_motor_dc_5_to_35_volt_5_amp_30_5_mm_width_26_5_mm_height_red_pcb_aliexpress/working_oobb.stl
+    source_sha256:
+    - 11c210cf4deaeeee4a0ca8e787d0f4ef1639eb3e4876a0cd0efecfe6265e094b
+    objects:
+    - name: Electronic Breakout Output Motor Dc 5 To 35 Volt 5 Amp 30 5 Mm Width 26
+        5 Mm Height Red Pcb Aliexpress · Wire-holder · Full wrap
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 5
+    catalogue_plate: 5
+    part_id: oobb_part_holder_electronic_breakout_output_motor_dc_5_to_35_volt_5_amp_30_5_mm_width_26_5_mm_height_red_pcb_aliexpress
+    name: Electronic Breakout Output Motor Dc 5 To 35 Volt 5 Amp 30 5 Mm Width 26
+      5 Mm Height Red Pcb Aliexpress · Wire-holder · Two short sides
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_output_motor_dc_5_to_35_volt_5_amp_30_5_mm_width_26_5_mm_height_red_pcb_aliexpress/working_oobb_short_sides.stl
+    source_sha256:
+    - 63be845fbbf31c45238d2d06b1c7b5113a65c84547af927d73ac29d8ad4d8a66
+    objects:
+    - name: Electronic Breakout Output Motor Dc 5 To 35 Volt 5 Amp 30 5 Mm Width 26
+        5 Mm Height Red Pcb Aliexpress · Wire-holder · Two short sides
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 6
+    catalogue_plate: 6
+    part_id: oobb_part_holder_electronic_breakout_output_motor_dc_5_to_35_volt_5_amp_30_5_mm_width_26_5_mm_height_red_pcb_aliexpress
+    name: Electronic Breakout Output Motor Dc 5 To 35 Volt 5 Amp 30 5 Mm Width 26
+      5 Mm Height Red Pcb Aliexpress · Wire-holder · One long side
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_output_motor_dc_5_to_35_volt_5_amp_30_5_mm_width_26_5_mm_height_red_pcb_aliexpress/working_oobb_long_side.stl
+    source_sha256:
+    - 0302b5435160071521e101a1240b57cd02eff543045bbddc124dac59a0238997
+    objects:
+    - name: Electronic Breakout Output Motor Dc 5 To 35 Volt 5 Amp 30 5 Mm Width 26
+        5 Mm Height Red Pcb Aliexpress · Wire-holder · One long side
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+print_setup:
+  printer: Bambu Lab P1S
+  nozzle_diameter_mm: 0.4
+  filaments:
+  - slot: 1
+    material: PLA
+    preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+    colour: '#000000'
+  print_settings:
+    process: oobb_base_layer_p1s
+    build_plate: Textured PEI Plate
+    layer_height_mm: 0.2
+    wall_loops: 2
+    infill_density: 30%
+    infill_pattern: tri-hexagon
+    supports_enabled: true
+    support_type: tree(auto)
+format: oobb-print-projects-v1
+scope: part
+template: source_file/print_profiles/default.3mf
+template_sha256: 2dbe41cec9ed16e34dbe2c74a136f2b2d7bc7ec4a4ba0353d2cfd04c581c8d9e
+slice_validation:
+- file: working.3mf
+  sha256: 3451559ef77b4e9f154f3cb11af446bd77f5749c3555259d4659e03c46c12752
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 882558
+    warnings: ''
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 484080
+    warnings: ''
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 434529
+    warnings: ''
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1451040
+    warnings: ''
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1042053
+    warnings: ''
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 754844
+    warnings: ''

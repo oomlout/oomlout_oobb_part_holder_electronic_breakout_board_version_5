@@ -1,19 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="-17.5 -47.5 50 95" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-25 -47.5 80 95" role="img">
 <title>Raspberry Pi Pico 2 With Headers / One long side</title>
 <g transform="scale(1,-1)">
-<rect x="-14.5" y="-44.5" width="44" height="89" rx="7" fill="#168486"/>
+<rect x="-22" y="-44.5" width="74" height="89" rx="7" fill="#168486"/>
 <rect x="-10.5" y="-25.5" width="21" height="51" fill="#105952" stroke="#a7ded3" stroke-width=".45" stroke-dasharray="1.4 .8"/>
-<circle cx="22.5" cy="-37.5" r="3.25" fill="#fff"/>
-<circle cx="22.5" cy="-22.5" r="3.25" fill="#fff"/>
-<circle cx="22.5" cy="-7.5" r="3.25" fill="#fff"/>
-<circle cx="22.5" cy="7.5" r="3.25" fill="#fff"/>
-<circle cx="22.5" cy="22.5" r="3.25" fill="#fff"/>
-<circle cx="22.5" cy="37.5" r="3.25" fill="#fff"/>
-<circle cx="22.5" cy="-30" r="1.6" fill="#fff"/>
-<circle cx="22.5" cy="-15" r="1.6" fill="#fff"/>
-<circle cx="22.5" cy="0" r="1.6" fill="#fff"/>
-<circle cx="22.5" cy="15" r="1.6" fill="#fff"/>
-<circle cx="22.5" cy="30" r="1.6" fill="#fff"/>
+<circle cx="45" cy="-37.5" r="3.25" fill="#fff"/>
+<circle cx="45" cy="-22.5" r="3.25" fill="#fff"/>
+<circle cx="45" cy="-7.5" r="3.25" fill="#fff"/>
+<circle cx="45" cy="7.5" r="3.25" fill="#fff"/>
+<circle cx="45" cy="22.5" r="3.25" fill="#fff"/>
+<circle cx="45" cy="37.5" r="3.25" fill="#fff"/>
+<circle cx="45" cy="-30" r="1.6" fill="#fff"/>
+<circle cx="45" cy="-15" r="1.6" fill="#fff"/>
+<circle cx="45" cy="0" r="1.6" fill="#fff"/>
+<circle cx="45" cy="15" r="1.6" fill="#fff"/>
+<circle cx="45" cy="30" r="1.6" fill="#fff"/>
 <circle cx="-5.7" cy="-23.5" r="2.75" fill="#efc566"/>
 <circle cx="-5.7" cy="-23.5" r="1" fill="#315453"/>
 <circle cx="-5.7" cy="23.5" r="2.75" fill="#efc566"/>
@@ -22,14 +22,14 @@
 <circle cx="5.7" cy="-23.5" r="1" fill="#315453"/>
 <circle cx="5.7" cy="23.5" r="2.75" fill="#efc566"/>
 <circle cx="5.7" cy="23.5" r="1" fill="#315453"/>
-<circle cx="7.5" cy="-22.5" r="6" fill="#fff"/>
-<circle cx="22.5" cy="-30" r="1.6" fill="#fff"/>
-<circle cx="-7.5" cy="-30" r="1.6" fill="#fff"/>
-<circle cx="22.5" cy="-15" r="1.6" fill="#fff"/>
-<circle cx="-7.5" cy="-15" r="1.6" fill="#fff"/>
-<circle cx="7.5" cy="22.5" r="6" fill="#fff"/>
-<circle cx="22.5" cy="15" r="1.6" fill="#fff"/>
-<circle cx="-7.5" cy="15" r="1.6" fill="#fff"/>
-<circle cx="22.5" cy="30" r="1.6" fill="#fff"/>
-<circle cx="-7.5" cy="30" r="1.6" fill="#fff"/>
+<circle cx="30" cy="-22.5" r="6" fill="#fff"/>
+<circle cx="45" cy="-30" r="1.6" fill="#fff"/>
+<circle cx="15" cy="-30" r="1.6" fill="#fff"/>
+<circle cx="45" cy="-15" r="1.6" fill="#fff"/>
+<circle cx="15" cy="-15" r="1.6" fill="#fff"/>
+<circle cx="30" cy="22.5" r="6" fill="#fff"/>
+<circle cx="45" cy="15" r="1.6" fill="#fff"/>
+<circle cx="15" cy="15" r="1.6" fill="#fff"/>
+<circle cx="45" cy="30" r="1.6" fill="#fff"/>
+<circle cx="15" cy="30" r="1.6" fill="#fff"/>
 </g></svg>

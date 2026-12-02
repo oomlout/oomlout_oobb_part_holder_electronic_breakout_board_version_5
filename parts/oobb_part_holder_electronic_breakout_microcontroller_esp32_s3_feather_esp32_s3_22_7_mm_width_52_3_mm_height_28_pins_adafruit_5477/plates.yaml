@@ -1,0 +1,100 @@
+project: oobb_part_holder_electronic_breakout_microcontroller_esp32_s3_feather_esp32_s3_22_7_mm_width_52_3_mm_height_28_pins_adafruit_5477
+source_paths_relative_to: repository root
+max_plates_per_file: 9
+total_plates: 3
+files:
+- file: working.3mf
+  sha256: ac26d1636ce63fee4909a2a559249a5d640651de7b51eced3437041883fb3530
+  plates:
+  - plate: 1
+    catalogue_plate: 1
+    part_id: oobb_part_holder_electronic_breakout_microcontroller_esp32_s3_feather_esp32_s3_22_7_mm_width_52_3_mm_height_28_pins_adafruit_5477
+    name: Adafruit ESP32-S3 Feather 4MB Flash / 2MB PSRAM (5477) · Standard · Full
+      wrap
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_microcontroller_esp32_s3_feather_esp32_s3_22_7_mm_width_52_3_mm_height_28_pins_adafruit_5477/3dpr.stl
+    source_sha256:
+    - 44180e1fef40d4c0b5965dd2fa177bfeb1f432f778c980a0861663ceb5e89150
+    objects:
+    - name: Adafruit ESP32-S3 Feather 4MB Flash / 2MB PSRAM (5477) · Standard · Full
+        wrap
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 2
+    catalogue_plate: 2
+    part_id: oobb_part_holder_electronic_breakout_microcontroller_esp32_s3_feather_esp32_s3_22_7_mm_width_52_3_mm_height_28_pins_adafruit_5477
+    name: Adafruit ESP32-S3 Feather 4MB Flash / 2MB PSRAM (5477) · Standard · Two
+      short sides
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_microcontroller_esp32_s3_feather_esp32_s3_22_7_mm_width_52_3_mm_height_28_pins_adafruit_5477/3dpr_short_sides.stl
+    source_sha256:
+    - f5676dbb1f9042714c3f26d312a67ef051c3280295e2680470fd560c15fca282
+    objects:
+    - name: Adafruit ESP32-S3 Feather 4MB Flash / 2MB PSRAM (5477) · Standard · Two
+        short sides
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+  - plate: 3
+    catalogue_plate: 3
+    part_id: oobb_part_holder_electronic_breakout_microcontroller_esp32_s3_feather_esp32_s3_22_7_mm_width_52_3_mm_height_28_pins_adafruit_5477
+    name: Adafruit ESP32-S3 Feather 4MB Flash / 2MB PSRAM (5477) · Standard · One
+      long side
+    source_stls:
+    - parts/oobb_part_holder_electronic_breakout_microcontroller_esp32_s3_feather_esp32_s3_22_7_mm_width_52_3_mm_height_28_pins_adafruit_5477/3dpr_long_side.stl
+    source_sha256:
+    - 2895c2bc6a5adeb8e2a07979bb30d14b7fbea64d1b85abd2420abe2ae8f3ac27
+    objects:
+    - name: Adafruit ESP32-S3 Feather 4MB Flash / 2MB PSRAM (5477) · Standard · One
+        long side
+      filament: 1
+    printed_pieces: 1
+    notes: Print one holder in the supplied orientation.
+print_setup:
+  printer: Bambu Lab P1S
+  nozzle_diameter_mm: 0.4
+  filaments:
+  - slot: 1
+    material: PLA
+    preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+    colour: '#000000'
+  print_settings:
+    process: oobb_base_layer_p1s
+    build_plate: Textured PEI Plate
+    layer_height_mm: 0.2
+    wall_loops: 2
+    infill_density: 30%
+    infill_pattern: tri-hexagon
+    supports_enabled: true
+    support_type: tree(auto)
+format: oobb-print-projects-v1
+scope: part
+template: source_file/print_profiles/default.3mf
+template_sha256: 2dbe41cec9ed16e34dbe2c74a136f2b2d7bc7ec4a4ba0353d2cfd04c581c8d9e
+slice_validation:
+- file: working.3mf
+  sha256: ac26d1636ce63fee4909a2a559249a5d640651de7b51eced3437041883fb3530
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1062607
+    warnings: ''
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 528500
+    warnings: ''
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 527931
+    warnings: ''

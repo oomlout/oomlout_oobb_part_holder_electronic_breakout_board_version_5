@@ -1,0 +1,1 @@
+oobb_part_holder_electronic_breakout_sensor_motion_accelerometer_adxl343_stemma_qt_adafruit_4097
