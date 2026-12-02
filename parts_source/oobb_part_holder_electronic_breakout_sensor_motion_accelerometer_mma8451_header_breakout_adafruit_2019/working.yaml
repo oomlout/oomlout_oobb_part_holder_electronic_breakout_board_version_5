@@ -1,0 +1,68 @@
+generator: oobb_holder_electronic_breakout
+id: oobb_part_holder_electronic_breakout_sensor_motion_accelerometer_mma8451_header_breakout_adafruit_2019
+board_id: electronic_breakout_sensor_motion_accelerometer_mma8451_header_breakout_adafruit_2019
+board_name: Adafruit MMA8451
+board_size_mm:
+- 20.32
+- 17.78
+mounting_hole_status: verified
+mounting_geometry_ready: true
+board_preview:
+  file: parts/electronic_breakout_sensor_motion_accelerometer_mma8451_header_breakout_adafruit_2019/board/board.webp
+  caption: Bare PCB · Blender render of the archived board outline, drills, front copper and silkscreen. Colours
+    are illustrative.
+styles:
+- family: mounting_plate_default
+  layout: full_wrap
+  stem: 3dpr
+  parameters:
+    breakout_pcb_height: 17.78
+    breakout_pcb_width: 20.32
+    mounting_hole_radius_name: m2
+    mounting_hole_radius_names:
+    - m2
+    - m2
+    mounting_holes:
+    - - -7.62
+      - 6.35
+    - - 7.62
+      - 6.35
+    mounting_layout: full_wrap
+    mounting_lift: 3
+    wire_adapter: false
+- family: mounting_plate_default
+  layout: short_sides
+  stem: 3dpr_short_sides
+  parameters:
+    breakout_pcb_height: 17.78
+    breakout_pcb_width: 20.32
+    mounting_hole_radius_name: m2
+    mounting_hole_radius_names:
+    - m2
+    - m2
+    mounting_holes:
+    - - -7.62
+      - 6.35
+    - - 7.62
+      - 6.35
+    mounting_layout: short_sides
+    mounting_lift: 3
+    wire_adapter: false
+- family: mounting_plate_default
+  layout: long_side
+  stem: 3dpr_long_side
+  parameters:
+    breakout_pcb_height: 17.78
+    breakout_pcb_width: 20.32
+    mounting_hole_radius_name: m2
+    mounting_hole_radius_names:
+    - m2
+    - m2
+    mounting_holes:
+    - - -7.62
+      - 6.35
+    - - 7.62
+      - 6.35
+    mounting_layout: long_side
+    mounting_lift: 3
+    wire_adapter: false

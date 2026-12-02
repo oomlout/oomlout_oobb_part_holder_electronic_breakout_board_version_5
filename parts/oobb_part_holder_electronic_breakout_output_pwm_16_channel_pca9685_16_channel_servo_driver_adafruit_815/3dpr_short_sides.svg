@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-55 -18.7 110 37.4" role="img">
+<title>Adafruit PCA9685 PWM/Servo Driver / Two short sides</title>
+<g transform="scale(1,-1)">
+<rect x="-52" y="-15.7" width="104" height="31.4" rx="7" fill="#168486"/>
+<rect x="-31.115" y="-12.7" width="62.23" height="25.4" fill="#105952" stroke="#a7ded3" stroke-width=".45" stroke-dasharray="1.4 .8"/>
+<circle cx="-45" cy="-7.5" r="3.25" fill="#fff"/>
+<circle cx="-45" cy="7.5" r="3.25" fill="#fff"/>
+<circle cx="45" cy="-7.5" r="3.25" fill="#fff"/>
+<circle cx="45" cy="7.5" r="3.25" fill="#fff"/>
+<circle cx="-45" cy="0" r="1.6" fill="#fff"/>
+<circle cx="45" cy="0" r="1.6" fill="#fff"/>
+<circle cx="-27.94" cy="9.525" r="2.75" fill="#efc566"/>
+<circle cx="-27.94" cy="9.525" r="1" fill="#315453"/>
+<circle cx="-27.94" cy="-9.525" r="2.75" fill="#efc566"/>
+<circle cx="-27.94" cy="-9.525" r="1" fill="#315453"/>
+<circle cx="27.94" cy="9.525" r="2.75" fill="#efc566"/>
+<circle cx="27.94" cy="9.525" r="1" fill="#315453"/>
+<circle cx="27.94" cy="-9.525" r="2.75" fill="#efc566"/>
+<circle cx="27.94" cy="-9.525" r="1" fill="#315453"/>
+</g></svg>

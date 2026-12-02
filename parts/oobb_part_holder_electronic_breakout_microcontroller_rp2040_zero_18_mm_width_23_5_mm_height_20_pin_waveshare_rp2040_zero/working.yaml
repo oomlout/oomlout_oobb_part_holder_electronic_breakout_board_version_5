@@ -1,0 +1,23 @@
+generator: oobb_holder_electronic_breakout
+id: oobb_part_holder_electronic_breakout_microcontroller_rp2040_zero_18_mm_width_23_5_mm_height_20_pin_waveshare_rp2040_zero
+board_id: electronic_breakout_microcontroller_rp2040_zero_18_mm_width_23_5_mm_height_20_pin_waveshare_rp2040_zero
+board_name: Electronic Breakout Microcontroller Rp2040 Zero 18 Mm Width 23 5 Mm Height 20 Pin Waveshare Rp2040 Zero
+board_size_mm:
+- 18
+- 23.5
+mounting_hole_status: not_recorded
+mounting_geometry_ready: null
+board_preview:
+  file: parts/electronic_breakout_microcontroller_rp2040_zero_without_headers_18_mm_width_23_5_mm_height_waveshare_rp2040_zero/board/assembly_rp2040_zero.webp
+  caption: Waveshare RP2040-Zero · Blender view of the manufacturer's STEP model, with the header population supplied
+    in that model.
+styles: []
+name_proper: Electronic Breakout Microcontroller Rp2040 Zero 18 Mm Width 23 5 Mm Height 20 Pin Waveshare Rp2040
+  Zero holder
+taxonomy_1: oobb
+taxonomy_2: part
+taxonomy_3: holder
+taxonomy_4: electronic_breakout_microcontroller_rp2040_zero_18_mm_width_23_5_mm_height_20_pin_waveshare_rp2040_zero
+oomp_board_url: https://github.com/oomlout/oomp_electronic_breakout_version_5/tree/main/parts/electronic_breakout_microcontroller_rp2040_zero_18_mm_width_23_5_mm_height_20_pin_waveshare_rp2040_zero
+holder_url: https://github.com/oomlout/oomlout_oobb_part_holder_electronic_breakout_board_version_5/tree/main/parts/oobb_part_holder_electronic_breakout_microcontroller_rp2040_zero_18_mm_width_23_5_mm_height_20_pin_waveshare_rp2040_zero
+preview_file: board-view.webp

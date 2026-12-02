@@ -1,0 +1,15 @@
+generator: oobb_holder_electronic_breakout
+id: oobb_part_holder_electronic_breakout_microcontroller_rp2040_qt_py_without_headers_18_mm_width_21_mm_height_14_pin_adafruit_4900
+board_id: electronic_breakout_microcontroller_rp2040_qt_py_without_headers_18_mm_width_21_mm_height_14_pin_adafruit_4900
+board_name: Electronic Breakout Microcontroller Rp2040 Qt Py Without Headers 18 Mm Width 21 Mm Height 14 Pin Adafruit
+  4900
+board_size_mm:
+- 18
+- 21
+mounting_hole_status: not_recorded
+mounting_geometry_ready: null
+board_preview:
+  file: parts/electronic_breakout_microcontroller_rp2040_qt_py_without_headers_18_mm_width_21_mm_height_adafruit_4900/board/board.webp
+  caption: Bare PCB · Blender render of the archived board outline, drills, front copper and silkscreen. Colours
+    are illustrative.
+styles: []

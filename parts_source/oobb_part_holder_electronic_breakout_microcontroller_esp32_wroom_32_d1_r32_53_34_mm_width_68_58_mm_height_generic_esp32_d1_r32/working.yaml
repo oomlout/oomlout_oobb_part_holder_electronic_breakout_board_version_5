@@ -1,0 +1,13 @@
+generator: oobb_holder_electronic_breakout
+id: oobb_part_holder_electronic_breakout_microcontroller_esp32_wroom_32_d1_r32_53_34_mm_width_68_58_mm_height_generic_esp32_d1_r32
+board_id: electronic_breakout_microcontroller_esp32_wroom_32_d1_r32_53_34_mm_width_68_58_mm_height_generic_esp32_d1_r32
+board_name: Generic ESP32 D1 R32 (SDK aliases)
+board_size_mm:
+- 53.34
+- 68.58
+mounting_hole_status: not_verified
+mounting_geometry_ready: null
+board_preview:
+  file: parts/electronic_breakout_microcontroller_esp32_wroom_32_d1_r32_53_34_mm_width_68_58_mm_height_generic_esp32_d1_r32/working_svg.svg
+  caption: Catalogue top view · board envelope and available pin-position evidence.
+styles: []

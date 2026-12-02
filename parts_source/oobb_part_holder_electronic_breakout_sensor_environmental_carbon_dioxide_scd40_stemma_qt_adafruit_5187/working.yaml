@@ -1,0 +1,86 @@
+generator: oobb_holder_electronic_breakout
+id: oobb_part_holder_electronic_breakout_sensor_environmental_carbon_dioxide_scd40_stemma_qt_adafruit_5187
+board_id: electronic_breakout_sensor_environmental_carbon_dioxide_scd40_stemma_qt_adafruit_5187
+board_name: Adafruit SCD-40 CO2 Sensor, STEMMA QT
+board_size_mm:
+- 25.4
+- 22.86
+mounting_hole_status: verified
+mounting_geometry_ready: true
+board_preview:
+  file: parts/electronic_breakout_sensor_environmental_carbon_dioxide_scd40_stemma_qt_adafruit_5187/board/board.webp
+  caption: Bare PCB · Blender render of the archived board outline, drills, front copper and silkscreen. Colours
+    are illustrative.
+styles:
+- family: mounting_plate_default
+  layout: full_wrap
+  stem: 3dpr
+  parameters:
+    breakout_pcb_height: 22.86
+    breakout_pcb_width: 25.4
+    mounting_hole_radius_name: m2_5
+    mounting_hole_radius_names:
+    - m2_5
+    - m2_5
+    - m2_5
+    - m2_5
+    mounting_holes:
+    - - -10.16
+      - 8.89
+    - - 10.16
+      - 8.89
+    - - -10.16
+      - -8.89
+    - - 10.16
+      - -8.89
+    mounting_layout: full_wrap
+    mounting_lift: 3
+    wire_adapter: false
+- family: mounting_plate_default
+  layout: short_sides
+  stem: 3dpr_short_sides
+  parameters:
+    breakout_pcb_height: 22.86
+    breakout_pcb_width: 25.4
+    mounting_hole_radius_name: m2_5
+    mounting_hole_radius_names:
+    - m2_5
+    - m2_5
+    - m2_5
+    - m2_5
+    mounting_holes:
+    - - -10.16
+      - 8.89
+    - - 10.16
+      - 8.89
+    - - -10.16
+      - -8.89
+    - - 10.16
+      - -8.89
+    mounting_layout: short_sides
+    mounting_lift: 3
+    wire_adapter: false
+- family: mounting_plate_default
+  layout: long_side
+  stem: 3dpr_long_side
+  parameters:
+    breakout_pcb_height: 22.86
+    breakout_pcb_width: 25.4
+    mounting_hole_radius_name: m2_5
+    mounting_hole_radius_names:
+    - m2_5
+    - m2_5
+    - m2_5
+    - m2_5
+    mounting_holes:
+    - - -10.16
+      - 8.89
+    - - 10.16
+      - 8.89
+    - - -10.16
+      - -8.89
+    - - 10.16
+      - -8.89
+    mounting_layout: long_side
+    mounting_lift: 3
+    wire_adapter: false

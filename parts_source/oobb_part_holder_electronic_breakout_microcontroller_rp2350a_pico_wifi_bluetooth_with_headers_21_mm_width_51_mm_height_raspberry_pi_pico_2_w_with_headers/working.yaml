@@ -1,0 +1,121 @@
+generator: oobb_holder_electronic_breakout
+id: oobb_part_holder_electronic_breakout_microcontroller_rp2350a_pico_wifi_bluetooth_with_headers_21_mm_width_51_mm_height_raspberry_pi_pico_2_w_with_headers
+board_id: electronic_breakout_microcontroller_rp2350a_pico_wifi_bluetooth_with_headers_21_mm_width_51_mm_height_raspberry_pi_pico_2_w_with_headers
+board_name: Raspberry Pi Pico 2 W With Headers
+board_size_mm:
+- 21
+- 51
+mounting_hole_status: documented
+mounting_geometry_ready: null
+board_preview:
+  file: parts/electronic_breakout_microcontroller_rp2350a_pico_wifi_bluetooth_with_headers_21_mm_width_51_mm_height_raspberry_pi_pico_2_w_with_headers/source/reference/mechanical.png
+  caption: Manufacturer reference drawing for this board family.
+styles:
+- family: mounting_plate_default
+  layout: full_wrap
+  stem: 3dpr
+  parameters:
+    breakout_pcb_height: 51
+    breakout_pcb_width: 21
+    mounting_hole_radius_name: m2
+    mounting_holes:
+    - - -5.7
+      - -23.5
+    - - -5.7
+      - 23.5
+    - - 5.7
+      - -23.5
+    - - 5.7
+      - 23.5
+    mounting_layout: full_wrap
+    wire_adapter: false
+- family: mounting_plate_default
+  layout: short_sides
+  stem: 3dpr_short_sides
+  parameters:
+    breakout_pcb_height: 51
+    breakout_pcb_width: 21
+    mounting_hole_radius_name: m2
+    mounting_holes:
+    - - -5.7
+      - -23.5
+    - - -5.7
+      - 23.5
+    - - 5.7
+      - -23.5
+    - - 5.7
+      - 23.5
+    mounting_layout: short_sides
+    wire_adapter: false
+- family: mounting_plate_default
+  layout: long_side
+  stem: 3dpr_long_side
+  parameters:
+    breakout_pcb_height: 51
+    breakout_pcb_width: 21
+    mounting_hole_radius_name: m2
+    mounting_holes:
+    - - -5.7
+      - -23.5
+    - - -5.7
+      - 23.5
+    - - 5.7
+      - -23.5
+    - - 5.7
+      - 23.5
+    mounting_layout: long_side
+    wire_adapter: false
+- family: mounting_plate_oobb
+  layout: full_wrap
+  stem: working_oobb
+  parameters:
+    breakout_pcb_height: 51
+    breakout_pcb_width: 21
+    mounting_hole_radius_name: m2
+    mounting_holes:
+    - - -5.7
+      - -23.5
+    - - -5.7
+      - 23.5
+    - - 5.7
+      - -23.5
+    - - 5.7
+      - 23.5
+    mounting_layout: full_wrap
+    wire_adapter: true
+- family: mounting_plate_oobb
+  layout: short_sides
+  stem: working_oobb_short_sides
+  parameters:
+    breakout_pcb_height: 51
+    breakout_pcb_width: 21
+    mounting_hole_radius_name: m2
+    mounting_holes:
+    - - -5.7
+      - -23.5
+    - - -5.7
+      - 23.5
+    - - 5.7
+      - -23.5
+    - - 5.7
+      - 23.5
+    mounting_layout: short_sides
+    wire_adapter: true
+- family: mounting_plate_oobb
+  layout: long_side
+  stem: working_oobb_long_side
+  parameters:
+    breakout_pcb_height: 51
+    breakout_pcb_width: 21
+    mounting_hole_radius_name: m2
+    mounting_holes:
+    - - -5.7
+      - -23.5
+    - - -5.7
+      - 23.5
+    - - 5.7
+      - -23.5
+    - - 5.7
+      - 23.5
+    mounting_layout: long_side
+    wire_adapter: true

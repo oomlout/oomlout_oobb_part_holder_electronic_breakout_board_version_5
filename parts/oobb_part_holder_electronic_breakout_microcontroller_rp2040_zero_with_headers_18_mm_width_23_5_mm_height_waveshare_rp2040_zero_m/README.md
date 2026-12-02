@@ -1,0 +1,13 @@
+<!-- breakout-holder:start -->
+# Waveshare RP2040-ZERO-M holder
+
+[OOMP board page](https://github.com/oomlout/oomp_electronic_breakout_version_5/tree/main/parts/electronic_breakout_microcontroller_rp2040_zero_with_headers_18_mm_width_23_5_mm_height_waveshare_rp2040_zero_m) · [Holder catalogue](../../README.md) · [Holder dimensions and parameters](working.yaml)
+
+<img src="board-view.webp" width="510" alt="Waveshare RP2040-ZERO-M board">
+
+Waveshare RP2040-Zero · Blender view of the manufacturer&#x27;s STEP model, with the header population supplied in that model.
+
+PCB envelope · 18.0 × 23.5 mm
+
+No mounting holes are recorded for a screw-mounted holder.
+<!-- breakout-holder:end -->

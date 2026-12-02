@@ -1,27 +1,28 @@
 import copy
 
 def main(**kwargs):
-    run_oomp_populate = kwargs.get("run_oomp_populate", True)
-    #run_oomp_populate = False
-    kwargs["run_oomp_populate"] = run_oomp_populate
+    resolution = kwargs.get("resolution", 50)
 
-    run_oomp = kwargs.get("run_oomp", True)
-    #run_oomp = False
-    kwargs["run_oomp"] = run_oomp
+    from working_breakout import prune_outputs, settings
+    import working_oomp_populate
+    import working_oomp
+    import working_scad
+    import working_holder_preview
+    import working_readme
 
-    run_scad = kwargs.get("run_scad", True)
-    #run_scad = False
-    kwargs["run_scad"] = run_scad
+    config = settings(**kwargs)
+    holder_ids = working_oomp_populate.populate_breakouts(**config)
+    parts = working_oomp.materialize_breakouts(holder_ids=holder_ids, **config)
+    working_scad.build_breakouts(parts=parts, resolution=resolution, **config)
+    working_holder_preview.main(parts=parts, **config)
+    working_readme.main(parts=parts, **config)
+    prune_outputs(parts=parts, **config)
+    return {
+        "boards": len(parts),
+        "boards_with_holders": sum(bool(part["styles"]) for part in parts),
+        "styles": sum(len(part["styles"]) for part in parts),
+    }
 
-    run_action = kwargs.get("run_action", True)
-    #run_action = False
-    kwargs["run_action"] = run_action
-
-    generate_stl = kwargs.get("generate_stl", False)
-    #generate_stl = True
-    kwargs["generate_stl"] = generate_stl
-
-    run(**kwargs)
 
 def run(**kwargs):
 

@@ -1,0 +1,121 @@
+generator: oobb_holder_electronic_breakout
+id: oobb_part_holder_electronic_breakout_output_motor_dc_5_to_35_volt_5_amp_30_5_mm_width_26_5_mm_height_red_pcb_aliexpress
+board_id: electronic_breakout_output_motor_dc_5_to_35_volt_5_amp_30_5_mm_width_26_5_mm_height_red_pcb_aliexpress
+board_name: Electronic Breakout Output Motor Dc 5 To 35 Volt 5 Amp 30 5 Mm Width 26 5 Mm Height Red Pcb Aliexpress
+board_size_mm:
+- 30.5
+- 26.5
+mounting_hole_status: not_recorded
+mounting_geometry_ready: null
+board_preview:
+  file: parts/electronic_breakout_output_motor_dc_5_to_35_volt_5_amp_30_5_mm_width_26_5_mm_height_red_pcb_aliexpress/board/outline.svg
+  caption: Nominal board envelope · crosses mark mounting centres recorded in the catalogue.
+styles:
+- family: mounting_plate_default
+  layout: full_wrap
+  stem: 3dpr
+  parameters:
+    breakout_pcb_height: 26.5
+    breakout_pcb_width: 30.5
+    mounting_hole_radius_name: m2
+    mounting_holes:
+    - - 12.5
+      - 10.0
+    - - 12.5
+      - -10.0
+    - - -12.5
+      - 10.0
+    - - -12.5
+      - -10.0
+    mounting_layout: full_wrap
+    wire_adapter: false
+- family: mounting_plate_default
+  layout: short_sides
+  stem: 3dpr_short_sides
+  parameters:
+    breakout_pcb_height: 26.5
+    breakout_pcb_width: 30.5
+    mounting_hole_radius_name: m2
+    mounting_holes:
+    - - 12.5
+      - 10.0
+    - - 12.5
+      - -10.0
+    - - -12.5
+      - 10.0
+    - - -12.5
+      - -10.0
+    mounting_layout: short_sides
+    wire_adapter: false
+- family: mounting_plate_default
+  layout: long_side
+  stem: 3dpr_long_side
+  parameters:
+    breakout_pcb_height: 26.5
+    breakout_pcb_width: 30.5
+    mounting_hole_radius_name: m2
+    mounting_holes:
+    - - 12.5
+      - 10.0
+    - - 12.5
+      - -10.0
+    - - -12.5
+      - 10.0
+    - - -12.5
+      - -10.0
+    mounting_layout: long_side
+    wire_adapter: false
+- family: mounting_plate_oobb
+  layout: full_wrap
+  stem: working_oobb
+  parameters:
+    breakout_pcb_height: 26.5
+    breakout_pcb_width: 30.5
+    mounting_hole_radius_name: m2
+    mounting_holes:
+    - - 12.5
+      - 10.0
+    - - 12.5
+      - -10.0
+    - - -12.5
+      - 10.0
+    - - -12.5
+      - -10.0
+    mounting_layout: full_wrap
+    wire_adapter: true
+- family: mounting_plate_oobb
+  layout: short_sides
+  stem: working_oobb_short_sides
+  parameters:
+    breakout_pcb_height: 26.5
+    breakout_pcb_width: 30.5
+    mounting_hole_radius_name: m2
+    mounting_holes:
+    - - 12.5
+      - 10.0
+    - - 12.5
+      - -10.0
+    - - -12.5
+      - 10.0
+    - - -12.5
+      - -10.0
+    mounting_layout: short_sides
+    wire_adapter: true
+- family: mounting_plate_oobb
+  layout: long_side
+  stem: working_oobb_long_side
+  parameters:
+    breakout_pcb_height: 26.5
+    breakout_pcb_width: 30.5
+    mounting_hole_radius_name: m2
+    mounting_holes:
+    - - 12.5
+      - 10.0
+    - - 12.5
+      - -10.0
+    - - -12.5
+      - 10.0
+    - - -12.5
+      - -10.0
+    mounting_layout: long_side
+    wire_adapter: true

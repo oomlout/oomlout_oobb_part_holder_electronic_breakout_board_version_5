@@ -1,0 +1,24 @@
+generator: oobb_holder_electronic_breakout
+id: oobb_part_holder_electronic_breakout_microcontroller_rp2040_feather_without_headers_22_86_mm_width_50_8_mm_height_28_pin_adafruit_4884
+board_id: electronic_breakout_microcontroller_rp2040_feather_without_headers_22_86_mm_width_50_8_mm_height_28_pin_adafruit_4884
+board_name: Electronic Breakout Microcontroller Rp2040 Feather Without Headers 22 86 Mm Width 50 8 Mm Height 28
+  Pin Adafruit 4884
+board_size_mm:
+- 22.86
+- 50.8
+mounting_hole_status: not_recorded
+mounting_geometry_ready: null
+board_preview:
+  file: parts/electronic_breakout_microcontroller_rp2040_feather_without_headers_22_86_mm_width_50_8_mm_height_adafruit_4884/board/board.webp
+  caption: Bare PCB · Blender render of the archived board outline, drills, front copper and silkscreen. Colours
+    are illustrative.
+styles: []
+name_proper: Electronic Breakout Microcontroller Rp2040 Feather Without Headers 22 86 Mm Width 50 8 Mm Height 28
+  Pin Adafruit 4884 holder
+taxonomy_1: oobb
+taxonomy_2: part
+taxonomy_3: holder
+taxonomy_4: electronic_breakout_microcontroller_rp2040_feather_without_headers_22_86_mm_width_50_8_mm_height_28_pin_adafruit_4884
+oomp_board_url: https://github.com/oomlout/oomp_electronic_breakout_version_5/tree/main/parts/electronic_breakout_microcontroller_rp2040_feather_without_headers_22_86_mm_width_50_8_mm_height_28_pin_adafruit_4884
+holder_url: https://github.com/oomlout/oomlout_oobb_part_holder_electronic_breakout_board_version_5/tree/main/parts/oobb_part_holder_electronic_breakout_microcontroller_rp2040_feather_without_headers_22_86_mm_width_50_8_mm_height_28_pin_adafruit_4884
+preview_file: board-view.webp

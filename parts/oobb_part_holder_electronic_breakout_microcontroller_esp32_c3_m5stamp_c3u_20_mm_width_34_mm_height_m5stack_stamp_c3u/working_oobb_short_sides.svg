@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-17.5 -40 50 80" role="img">
+<title>M5Stack Stamp-C3U / Two short sides</title>
+<g transform="scale(1,-1)">
+<rect x="-14.5" y="-37" width="44" height="74" rx="7" fill="#168486"/>
+<rect x="-10" y="-17" width="20" height="34" fill="#105952" stroke="#a7ded3" stroke-width=".45" stroke-dasharray="1.4 .8"/>
+<circle cx="-7.5" cy="-30" r="3.25" fill="#fff"/>
+<circle cx="-7.5" cy="30" r="3.25" fill="#fff"/>
+<circle cx="7.5" cy="-30" r="3.25" fill="#fff"/>
+<circle cx="7.5" cy="30" r="3.25" fill="#fff"/>
+<circle cx="22.5" cy="-30" r="3.25" fill="#fff"/>
+<circle cx="22.5" cy="30" r="3.25" fill="#fff"/>
+<circle cx="0" cy="-30" r="1.6" fill="#fff"/>
+<circle cx="0" cy="30" r="1.6" fill="#fff"/>
+<circle cx="15" cy="-30" r="1.6" fill="#fff"/>
+<circle cx="15" cy="30" r="1.6" fill="#fff"/>
+<circle cx="0" cy="-2" r="2.75" fill="#efc566"/>
+<circle cx="0" cy="-2" r="1" fill="#315453"/>
+<circle cx="7.5" cy="15" r="6" fill="#fff"/>
+<circle cx="22.5" cy="7.5" r="1.6" fill="#fff"/>
+<circle cx="-7.5" cy="7.5" r="1.6" fill="#fff"/>
+<circle cx="22.5" cy="22.5" r="1.6" fill="#fff"/>
+<circle cx="-7.5" cy="22.5" r="1.6" fill="#fff"/>
+</g></svg>

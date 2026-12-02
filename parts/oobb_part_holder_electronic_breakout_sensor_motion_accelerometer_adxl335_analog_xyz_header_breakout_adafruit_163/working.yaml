@@ -1,0 +1,22 @@
+generator: oobb_holder_electronic_breakout
+id: oobb_part_holder_electronic_breakout_sensor_motion_accelerometer_adxl335_analog_xyz_header_breakout_adafruit_163
+board_id: electronic_breakout_sensor_motion_accelerometer_adxl335_analog_xyz_header_breakout_adafruit_163
+board_name: Adafruit ADXL335
+board_size_mm:
+- null
+- null
+mounting_hole_status: unverified
+mounting_geometry_ready: null
+board_preview:
+  file: parts/electronic_breakout_sensor_motion_accelerometer_adxl335_analog_xyz_header_breakout_adafruit_163/board/board.webp
+  caption: Bare PCB · Blender render of the archived board outline, drills, front copper and silkscreen. Colours
+    are illustrative.
+styles: []
+name_proper: Adafruit ADXL335 holder
+taxonomy_1: oobb
+taxonomy_2: part
+taxonomy_3: holder
+taxonomy_4: electronic_breakout_sensor_motion_accelerometer_adxl335_analog_xyz_header_breakout_adafruit_163
+oomp_board_url: https://github.com/oomlout/oomp_electronic_breakout_version_5/tree/main/parts/electronic_breakout_sensor_motion_accelerometer_adxl335_analog_xyz_header_breakout_adafruit_163
+holder_url: https://github.com/oomlout/oomlout_oobb_part_holder_electronic_breakout_board_version_5/tree/main/parts/oobb_part_holder_electronic_breakout_sensor_motion_accelerometer_adxl335_analog_xyz_header_breakout_adafruit_163
+preview_file: board-view.webp

@@ -1,0 +1,115 @@
+generator: oobb_holder_electronic_breakout
+id: oobb_part_holder_electronic_breakout_power_dc_to_dc_step_down_lm2596_48_mm_width_25_mm_height_blue_pcb_aliexpress
+board_id: electronic_breakout_power_dc_to_dc_step_down_lm2596_48_mm_width_25_mm_height_blue_pcb_aliexpress
+board_name: Electronic Breakout Power Dc To Dc Step Down Lm2596 48 Mm Width 25 Mm Height Blue Pcb Aliexpress
+board_size_mm:
+- 48
+- 25
+mounting_hole_status: not_recorded
+mounting_geometry_ready: null
+board_preview:
+  file: parts/electronic_breakout_power_dc_to_dc_step_down_lm2596_48_mm_width_25_mm_height_blue_pcb_aliexpress/board/outline.svg
+  caption: Nominal board envelope · crosses mark mounting centres recorded in the catalogue.
+styles:
+- family: mounting_plate_default
+  layout: full_wrap
+  stem: 3dpr
+  parameters:
+    breakout_pcb_height: 25
+    breakout_pcb_width: 48
+    breakout_pcb_width_extra: 10
+    mounting_hole_radius_name: m3
+    mounting_holes:
+    - - 18.0
+      - -10.0
+    - - -18.0
+      - 10.0
+    mounting_layout: full_wrap
+    shift_wire_hole_x: -5
+    shift_wire_hole_y: -5
+    wire_adapter: false
+- family: mounting_plate_default
+  layout: short_sides
+  stem: 3dpr_short_sides
+  parameters:
+    breakout_pcb_height: 25
+    breakout_pcb_width: 48
+    breakout_pcb_width_extra: 10
+    mounting_hole_radius_name: m3
+    mounting_holes:
+    - - 18.0
+      - -10.0
+    - - -18.0
+      - 10.0
+    mounting_layout: short_sides
+    shift_wire_hole_x: -5
+    shift_wire_hole_y: -5
+    wire_adapter: false
+- family: mounting_plate_default
+  layout: long_side
+  stem: 3dpr_long_side
+  parameters:
+    breakout_pcb_height: 25
+    breakout_pcb_width: 48
+    breakout_pcb_width_extra: 10
+    mounting_hole_radius_name: m3
+    mounting_holes:
+    - - 18.0
+      - -10.0
+    - - -18.0
+      - 10.0
+    mounting_layout: long_side
+    shift_wire_hole_x: -5
+    shift_wire_hole_y: -5
+    wire_adapter: false
+- family: mounting_plate_oobb
+  layout: full_wrap
+  stem: working_oobb
+  parameters:
+    breakout_pcb_height: 25
+    breakout_pcb_width: 48
+    breakout_pcb_width_extra: 10
+    mounting_hole_radius_name: m3
+    mounting_holes:
+    - - 18.0
+      - -10.0
+    - - -18.0
+      - 10.0
+    mounting_layout: full_wrap
+    shift_wire_hole_x: -5
+    shift_wire_hole_y: -5
+    wire_adapter: true
+- family: mounting_plate_oobb
+  layout: short_sides
+  stem: working_oobb_short_sides
+  parameters:
+    breakout_pcb_height: 25
+    breakout_pcb_width: 48
+    breakout_pcb_width_extra: 10
+    mounting_hole_radius_name: m3
+    mounting_holes:
+    - - 18.0
+      - -10.0
+    - - -18.0
+      - 10.0
+    mounting_layout: short_sides
+    shift_wire_hole_x: -5
+    shift_wire_hole_y: -5
+    wire_adapter: true
+- family: mounting_plate_oobb
+  layout: long_side
+  stem: working_oobb_long_side
+  parameters:
+    breakout_pcb_height: 25
+    breakout_pcb_width: 48
+    breakout_pcb_width_extra: 10
+    mounting_hole_radius_name: m3
+    mounting_holes:
+    - - 18.0
+      - -10.0
+    - - -18.0
+      - 10.0
+    mounting_layout: long_side
+    shift_wire_hole_x: -5
+    shift_wire_hole_y: -5
+    wire_adapter: true

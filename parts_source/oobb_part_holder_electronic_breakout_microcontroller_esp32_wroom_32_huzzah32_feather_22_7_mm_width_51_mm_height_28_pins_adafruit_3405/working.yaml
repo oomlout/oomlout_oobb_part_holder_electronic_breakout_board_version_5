@@ -1,0 +1,122 @@
+generator: oobb_holder_electronic_breakout
+id: oobb_part_holder_electronic_breakout_microcontroller_esp32_wroom_32_huzzah32_feather_22_7_mm_width_51_mm_height_28_pins_adafruit_3405
+board_id: electronic_breakout_microcontroller_esp32_wroom_32_huzzah32_feather_22_7_mm_width_51_mm_height_28_pins_adafruit_3405
+board_name: Adafruit HUZZAH32 ESP32 Feather (3405)
+board_size_mm:
+- 22.86
+- 50.8
+mounting_hole_status: manufacturer_cad
+mounting_geometry_ready: null
+board_preview:
+  file: parts/electronic_breakout_microcontroller_esp32_wroom_32_huzzah32_feather_22_7_mm_width_51_mm_height_28_pins_adafruit_3405/board/board.webp
+  caption: Bare PCB · Blender render of the archived board outline, drills, front copper and silkscreen. Colours
+    are illustrative.
+styles:
+- family: mounting_plate_default
+  layout: full_wrap
+  stem: 3dpr
+  parameters:
+    breakout_pcb_height: 50.8
+    breakout_pcb_width: 22.86
+    mounting_hole_radius_name: m2
+    mounting_holes:
+    - - -9.5885
+      - -22.86
+    - - 9.525
+      - -22.86
+    - - 8.89
+      - 22.86
+    - - -8.89
+      - 22.86
+    mounting_layout: full_wrap
+    wire_adapter: false
+- family: mounting_plate_default
+  layout: short_sides
+  stem: 3dpr_short_sides
+  parameters:
+    breakout_pcb_height: 50.8
+    breakout_pcb_width: 22.86
+    mounting_hole_radius_name: m2
+    mounting_holes:
+    - - -9.5885
+      - -22.86
+    - - 9.525
+      - -22.86
+    - - 8.89
+      - 22.86
+    - - -8.89
+      - 22.86
+    mounting_layout: short_sides
+    wire_adapter: false
+- family: mounting_plate_default
+  layout: long_side
+  stem: 3dpr_long_side
+  parameters:
+    breakout_pcb_height: 50.8
+    breakout_pcb_width: 22.86
+    mounting_hole_radius_name: m2
+    mounting_holes:
+    - - -9.5885
+      - -22.86
+    - - 9.525
+      - -22.86
+    - - 8.89
+      - 22.86
+    - - -8.89
+      - 22.86
+    mounting_layout: long_side
+    wire_adapter: false
+- family: mounting_plate_oobb
+  layout: full_wrap
+  stem: working_oobb
+  parameters:
+    breakout_pcb_height: 50.8
+    breakout_pcb_width: 22.86
+    mounting_hole_radius_name: m2
+    mounting_holes:
+    - - -9.5885
+      - -22.86
+    - - 9.525
+      - -22.86
+    - - 8.89
+      - 22.86
+    - - -8.89
+      - 22.86
+    mounting_layout: full_wrap
+    wire_adapter: true
+- family: mounting_plate_oobb
+  layout: short_sides
+  stem: working_oobb_short_sides
+  parameters:
+    breakout_pcb_height: 50.8
+    breakout_pcb_width: 22.86
+    mounting_hole_radius_name: m2
+    mounting_holes:
+    - - -9.5885
+      - -22.86
+    - - 9.525
+      - -22.86
+    - - 8.89
+      - 22.86
+    - - -8.89
+      - 22.86
+    mounting_layout: short_sides
+    wire_adapter: true
+- family: mounting_plate_oobb
+  layout: long_side
+  stem: working_oobb_long_side
+  parameters:
+    breakout_pcb_height: 50.8
+    breakout_pcb_width: 22.86
+    mounting_hole_radius_name: m2
+    mounting_holes:
+    - - -9.5885
+      - -22.86
+    - - 9.525
+      - -22.86
+    - - 8.89
+      - 22.86
+    - - -8.89
+      - 22.86
+    mounting_layout: long_side
+    wire_adapter: true

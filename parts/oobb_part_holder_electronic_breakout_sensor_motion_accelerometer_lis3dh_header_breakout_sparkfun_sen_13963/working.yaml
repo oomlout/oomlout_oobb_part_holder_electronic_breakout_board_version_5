@@ -1,0 +1,76 @@
+generator: oobb_holder_electronic_breakout
+id: oobb_part_holder_electronic_breakout_sensor_motion_accelerometer_lis3dh_header_breakout_sparkfun_sen_13963
+board_id: electronic_breakout_sensor_motion_accelerometer_lis3dh_header_breakout_sparkfun_sen_13963
+board_name: SparkFun LIS3DH, traditional carrier
+board_size_mm:
+- 22.86
+- 12.7
+mounting_hole_status: verified
+mounting_geometry_ready: true
+board_preview:
+  file: parts/electronic_breakout_sensor_motion_accelerometer_lis3dh_header_breakout_sparkfun_sen_13963/board/board.webp
+  caption: Bare PCB · Blender render of the archived board outline, drills, front copper and silkscreen. Colours
+    are illustrative.
+styles:
+- family: mounting_plate_default
+  layout: full_wrap
+  stem: 3dpr
+  parameters:
+    breakout_pcb_height: 12.7
+    breakout_pcb_width: 22.86
+    mounting_hole_radius_name: m3
+    mounting_hole_radius_names:
+    - m3
+    - m3
+    mounting_holes:
+    - - -8.89
+      - 0.0
+    - - 8.89
+      - 0.0
+    mounting_layout: full_wrap
+    mounting_lift: 3
+    wire_adapter: false
+- family: mounting_plate_default
+  layout: short_sides
+  stem: 3dpr_short_sides
+  parameters:
+    breakout_pcb_height: 12.7
+    breakout_pcb_width: 22.86
+    mounting_hole_radius_name: m3
+    mounting_hole_radius_names:
+    - m3
+    - m3
+    mounting_holes:
+    - - -8.89
+      - 0.0
+    - - 8.89
+      - 0.0
+    mounting_layout: short_sides
+    mounting_lift: 3
+    wire_adapter: false
+- family: mounting_plate_default
+  layout: long_side
+  stem: 3dpr_long_side
+  parameters:
+    breakout_pcb_height: 12.7
+    breakout_pcb_width: 22.86
+    mounting_hole_radius_name: m3
+    mounting_hole_radius_names:
+    - m3
+    - m3
+    mounting_holes:
+    - - -8.89
+      - 0.0
+    - - 8.89
+      - 0.0
+    mounting_layout: long_side
+    mounting_lift: 3
+    wire_adapter: false
+name_proper: SparkFun LIS3DH, traditional carrier holder
+taxonomy_1: oobb
+taxonomy_2: part
+taxonomy_3: holder
+taxonomy_4: electronic_breakout_sensor_motion_accelerometer_lis3dh_header_breakout_sparkfun_sen_13963
+oomp_board_url: https://github.com/oomlout/oomp_electronic_breakout_version_5/tree/main/parts/electronic_breakout_sensor_motion_accelerometer_lis3dh_header_breakout_sparkfun_sen_13963
+holder_url: https://github.com/oomlout/oomlout_oobb_part_holder_electronic_breakout_board_version_5/tree/main/parts/oobb_part_holder_electronic_breakout_sensor_motion_accelerometer_lis3dh_header_breakout_sparkfun_sen_13963
+preview_file: board-view.webp

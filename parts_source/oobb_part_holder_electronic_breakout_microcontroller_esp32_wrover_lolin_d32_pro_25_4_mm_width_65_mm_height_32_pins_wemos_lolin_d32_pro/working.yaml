@@ -1,0 +1,13 @@
+generator: oobb_holder_electronic_breakout
+id: oobb_part_holder_electronic_breakout_microcontroller_esp32_wrover_lolin_d32_pro_25_4_mm_width_65_mm_height_32_pins_wemos_lolin_d32_pro
+board_id: electronic_breakout_microcontroller_esp32_wrover_lolin_d32_pro_25_4_mm_width_65_mm_height_32_pins_wemos_lolin_d32_pro
+board_name: LOLIN D32 Pro v2.0
+board_size_mm:
+- 25.4
+- 65
+mounting_hole_status: partially_dimensioned_in_manufacturer_drawing
+mounting_geometry_ready: null
+board_preview:
+  file: parts/electronic_breakout_microcontroller_esp32_wrover_lolin_d32_pro_25_4_mm_width_65_mm_height_32_pins_wemos_lolin_d32_pro/working_svg.svg
+  caption: Catalogue top view · board envelope and available pin-position evidence.
+styles: []

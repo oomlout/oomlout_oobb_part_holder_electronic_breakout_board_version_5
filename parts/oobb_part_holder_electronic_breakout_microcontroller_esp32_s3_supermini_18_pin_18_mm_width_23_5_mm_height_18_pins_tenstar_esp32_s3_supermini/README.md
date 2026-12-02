@@ -1,0 +1,13 @@
+<!-- breakout-holder:start -->
+# Tenstar ESP32-S3 SuperMini (pinout unverified) holder
+
+[OOMP board page](https://github.com/oomlout/oomp_electronic_breakout_version_5/tree/main/parts/electronic_breakout_microcontroller_esp32_s3_supermini_18_pin_18_mm_width_23_5_mm_height_18_pins_tenstar_esp32_s3_supermini) · [Holder catalogue](../../README.md) · [Holder dimensions and parameters](working.yaml)
+
+<img src="board-view.svg" width="510" alt="Tenstar ESP32-S3 SuperMini (pinout unverified) board">
+
+Catalogue top view · board envelope and available pin-position evidence.
+
+PCB envelope · 18 × 23.5 mm
+
+A usable screw pattern is pending. Recorded status is not verified.
+<!-- breakout-holder:end -->

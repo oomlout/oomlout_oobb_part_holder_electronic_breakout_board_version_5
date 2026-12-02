@@ -171,3 +171,18 @@ cython_debug/
 #  and can be added to the global gitignore or merged into this file.  For a more nuclear
 #  option (not recommended) you can uncomment the following to ignore the entire idea folder.
 #.idea/
+
+
+# Keep catalogue CAD parametric. Published board and holder previews are 2D.
+*.stl
+*.3mf
+*.amf
+*.obj
+*.ply
+*.wrl
+*.vrml
+*.fbx
+*.glb
+*.gltf
+*.blend
+*.dae

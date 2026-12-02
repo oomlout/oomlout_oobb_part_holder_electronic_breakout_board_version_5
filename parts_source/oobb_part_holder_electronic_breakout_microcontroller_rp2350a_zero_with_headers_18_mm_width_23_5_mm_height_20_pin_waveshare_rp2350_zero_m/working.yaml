@@ -1,0 +1,15 @@
+generator: oobb_holder_electronic_breakout
+id: oobb_part_holder_electronic_breakout_microcontroller_rp2350a_zero_with_headers_18_mm_width_23_5_mm_height_20_pin_waveshare_rp2350_zero_m
+board_id: electronic_breakout_microcontroller_rp2350a_zero_with_headers_18_mm_width_23_5_mm_height_20_pin_waveshare_rp2350_zero_m
+board_name: Electronic Breakout Microcontroller Rp2350A Zero With Headers 18 Mm Width 23 5 Mm Height 20 Pin Waveshare
+  Rp2350 Zero M
+board_size_mm:
+- 18
+- 23.5
+mounting_hole_status: not_recorded
+mounting_geometry_ready: null
+board_preview:
+  file: parts/electronic_breakout_microcontroller_rp2350a_zero_without_headers_18_mm_width_23_5_mm_height_waveshare_rp2350_zero/board/assembly_rp2350_zero.webp
+  caption: Waveshare RP2350-Zero · Blender view of the manufacturer's STEP model, with the header population supplied
+    in that model.
+styles: []

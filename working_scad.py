@@ -290,5 +290,28 @@ def get_plate(thing, **kwargs):
         scad_help.prepare_base_for_print(thing, pos, **kwargs)
 
 
+def build_breakouts(**kwargs):
+    from pathlib import Path
+    from tempfile import TemporaryDirectory
+    import opsc
+    from working_breakout import GENERATOR, write_bytes
+
+    project_root = Path(kwargs["project_root"])
+    parts = kwargs["parts"]
+    resolution = kwargs.get("resolution", 50)
+
+    for part in parts:
+        folder = project_root / "parts" / part["id"]
+        for style in part["styles"]:
+            parameters = dict(style["parameters"])
+            parameters["shape"] = GENERATOR
+            components = oobb.oe(**parameters)
+            filename = style["stem"] + ".scad"
+            with TemporaryDirectory(dir=folder) as temporary:
+                candidate = Path(temporary) / filename
+                opsc.opsc_make_object(str(candidate), components, mode="3dpr",
+                                      resolution=resolution, save_type="none")
+                write_bytes(path=folder / filename, content=candidate.read_bytes())
+
 if __name__ == '__main__':
     main()

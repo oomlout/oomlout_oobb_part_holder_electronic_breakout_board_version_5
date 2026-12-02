@@ -12,7 +12,7 @@ def main(**kwargs):
     kwargs["run_scad"] = True
     kwargs["run_solidcraft"] = False
 
-    kwargs["generate_stl"] = True
+    kwargs["generate_stl"] = False
 
     import working
     working.run(**kwargs)

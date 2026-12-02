@@ -1,0 +1,24 @@
+generator: oobb_holder_electronic_breakout
+id: oobb_part_holder_electronic_breakout_microcontroller_rp2350a_pico_with_headers_21_mm_width_51_mm_height_40_pin_raspberry_pi_pico_2_with_headers
+board_id: electronic_breakout_microcontroller_rp2350a_pico_with_headers_21_mm_width_51_mm_height_40_pin_raspberry_pi_pico_2_with_headers
+board_name: Electronic Breakout Microcontroller Rp2350A Pico With Headers 21 Mm Width 51 Mm Height 40 Pin Raspberry
+  Pi Pico 2 With Headers
+board_size_mm:
+- 21
+- 51
+mounting_hole_status: not_recorded
+mounting_geometry_ready: null
+board_preview:
+  file: parts/electronic_breakout_microcontroller_rp2350a_pico_with_headers_21_mm_width_51_mm_height_raspberry_pi_pico_2_with_headers/board/assembly_pico_2_with_headers.webp
+  caption: Raspberry Pi Pico 2 H · Blender view of the manufacturer's STEP model, with the header population supplied
+    in that model.
+styles: []
+name_proper: Electronic Breakout Microcontroller Rp2350A Pico With Headers 21 Mm Width 51 Mm Height 40 Pin Raspberry
+  Pi Pico 2 With Headers holder
+taxonomy_1: oobb
+taxonomy_2: part
+taxonomy_3: holder
+taxonomy_4: electronic_breakout_microcontroller_rp2350a_pico_with_headers_21_mm_width_51_mm_height_40_pin_raspberry_pi_pico_2_with_headers
+oomp_board_url: https://github.com/oomlout/oomp_electronic_breakout_version_5/tree/main/parts/electronic_breakout_microcontroller_rp2350a_pico_with_headers_21_mm_width_51_mm_height_40_pin_raspberry_pi_pico_2_with_headers
+holder_url: https://github.com/oomlout/oomlout_oobb_part_holder_electronic_breakout_board_version_5/tree/main/parts/oobb_part_holder_electronic_breakout_microcontroller_rp2350a_pico_with_headers_21_mm_width_51_mm_height_40_pin_raspberry_pi_pico_2_with_headers
+preview_file: board-view.webp

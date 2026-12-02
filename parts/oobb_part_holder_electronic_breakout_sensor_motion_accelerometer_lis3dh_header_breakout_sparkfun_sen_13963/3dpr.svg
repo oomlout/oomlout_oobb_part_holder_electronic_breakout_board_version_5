@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-32.5 -25 65 50" role="img">
+<title>SparkFun LIS3DH, traditional carrier / Full wrap</title>
+<g transform="scale(1,-1)">
+<rect x="-29.5" y="-22" width="59" height="44" rx="7" fill="#168486"/>
+<rect x="-11.43" y="-6.35" width="22.86" height="12.7" fill="#105952" stroke="#a7ded3" stroke-width=".45" stroke-dasharray="1.4 .8"/>
+<circle cx="-22.5" cy="-15" r="3.25" fill="#fff"/>
+<circle cx="-22.5" cy="0" r="3.25" fill="#fff"/>
+<circle cx="-22.5" cy="15" r="3.25" fill="#fff"/>
+<circle cx="-7.5" cy="-15" r="3.25" fill="#fff"/>
+<circle cx="-7.5" cy="15" r="3.25" fill="#fff"/>
+<circle cx="7.5" cy="-15" r="3.25" fill="#fff"/>
+<circle cx="7.5" cy="15" r="3.25" fill="#fff"/>
+<circle cx="22.5" cy="-15" r="3.25" fill="#fff"/>
+<circle cx="22.5" cy="0" r="3.25" fill="#fff"/>
+<circle cx="22.5" cy="15" r="3.25" fill="#fff"/>
+<circle cx="-22.5" cy="-7.5" r="1.6" fill="#fff"/>
+<circle cx="-22.5" cy="7.5" r="1.6" fill="#fff"/>
+<circle cx="-15" cy="-15" r="1.6" fill="#fff"/>
+<circle cx="-15" cy="15" r="1.6" fill="#fff"/>
+<circle cx="0" cy="-15" r="1.6" fill="#fff"/>
+<circle cx="0" cy="15" r="1.6" fill="#fff"/>
+<circle cx="15" cy="-15" r="1.6" fill="#fff"/>
+<circle cx="15" cy="15" r="1.6" fill="#fff"/>
+<circle cx="22.5" cy="-7.5" r="1.6" fill="#fff"/>
+<circle cx="22.5" cy="7.5" r="1.6" fill="#fff"/>
+<circle cx="-8.89" cy="0" r="3.75" fill="#efc566"/>
+<circle cx="-8.89" cy="0" r="1.5" fill="#315453"/>
+<circle cx="8.89" cy="0" r="3.75" fill="#efc566"/>
+<circle cx="8.89" cy="0" r="1.5" fill="#315453"/>
+</g></svg>

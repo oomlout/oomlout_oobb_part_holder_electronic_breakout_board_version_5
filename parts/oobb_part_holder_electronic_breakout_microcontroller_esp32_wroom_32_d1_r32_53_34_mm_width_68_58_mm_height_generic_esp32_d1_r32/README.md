@@ -1,0 +1,13 @@
+<!-- breakout-holder:start -->
+# Generic ESP32 D1 R32 (SDK aliases) holder
+
+[OOMP board page](https://github.com/oomlout/oomp_electronic_breakout_version_5/tree/main/parts/electronic_breakout_microcontroller_esp32_wroom_32_d1_r32_53_34_mm_width_68_58_mm_height_generic_esp32_d1_r32) · [Holder catalogue](../../README.md) · [Holder dimensions and parameters](working.yaml)
+
+<img src="board-view.svg" width="510" alt="Generic ESP32 D1 R32 (SDK aliases) board">
+
+Catalogue top view · board envelope and available pin-position evidence.
+
+PCB envelope · 53.34 × 68.58 mm
+
+A usable screw pattern is pending. Recorded status is not verified.
+<!-- breakout-holder:end -->

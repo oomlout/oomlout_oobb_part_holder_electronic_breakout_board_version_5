@@ -1,10 +1,10 @@
-import working_oomp_populate
+from oomp_populate_helper import build_oomp_id
 
 def main(**kwargs):
     extras = kwargs.get("extras", [])
     extras_dict = {}
     for extra in extras:
-        oomp_id =  working_oomp_populate.build_oomp_id(extra)
+        oomp_id =  build_oomp_id(extra)
         extras_dict[oomp_id] = extra
 
     ######add notes here

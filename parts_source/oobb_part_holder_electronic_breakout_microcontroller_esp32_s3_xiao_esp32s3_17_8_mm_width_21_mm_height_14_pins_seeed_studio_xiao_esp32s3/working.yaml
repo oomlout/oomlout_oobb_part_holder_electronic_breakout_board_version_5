@@ -1,0 +1,13 @@
+generator: oobb_holder_electronic_breakout
+id: oobb_part_holder_electronic_breakout_microcontroller_esp32_s3_xiao_esp32s3_17_8_mm_width_21_mm_height_14_pins_seeed_studio_xiao_esp32s3
+board_id: electronic_breakout_microcontroller_esp32_s3_xiao_esp32s3_17_8_mm_width_21_mm_height_14_pins_seeed_studio_xiao_esp32s3
+board_name: Seeed Studio XIAO ESP32-S3 (base board)
+board_size_mm:
+- 17.8
+- 21
+mounting_hole_status: not_verified
+mounting_geometry_ready: null
+board_preview:
+  file: parts/electronic_breakout_microcontroller_esp32_s3_xiao_esp32s3_17_8_mm_width_21_mm_height_14_pins_seeed_studio_xiao_esp32s3/working_svg.svg
+  caption: Catalogue top view · board envelope and available pin-position evidence.
+styles: []

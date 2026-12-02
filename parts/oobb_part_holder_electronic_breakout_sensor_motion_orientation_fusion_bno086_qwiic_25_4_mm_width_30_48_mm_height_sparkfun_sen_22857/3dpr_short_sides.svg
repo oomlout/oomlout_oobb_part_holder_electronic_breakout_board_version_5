@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-18.7 -40 37.4 80" role="img">
+<title>SparkFun BNO086 VR IMU, Qwiic / Two short sides</title>
+<g transform="scale(1,-1)">
+<rect x="-15.7" y="-37" width="31.4" height="74" rx="7" fill="#168486"/>
+<rect x="-12.7" y="-15.24" width="25.4" height="30.48" fill="#105952" stroke="#a7ded3" stroke-width=".45" stroke-dasharray="1.4 .8"/>
+<circle cx="-7.5" cy="-30" r="3.25" fill="#fff"/>
+<circle cx="-7.5" cy="30" r="3.25" fill="#fff"/>
+<circle cx="7.5" cy="-30" r="3.25" fill="#fff"/>
+<circle cx="7.5" cy="30" r="3.25" fill="#fff"/>
+<circle cx="0" cy="-30" r="1.6" fill="#fff"/>
+<circle cx="0" cy="30" r="1.6" fill="#fff"/>
+<circle cx="-10.16" cy="-12.7" r="3.75" fill="#efc566"/>
+<circle cx="-10.16" cy="-12.7" r="1.5" fill="#315453"/>
+<circle cx="-10.16" cy="12.7" r="3.75" fill="#efc566"/>
+<circle cx="-10.16" cy="12.7" r="1.5" fill="#315453"/>
+</g></svg>

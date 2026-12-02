@@ -1,7 +1,4 @@
-import oomp
-import oomp_helper
 import copy
-import oomlout_roboclick
 
 def main(**kwargs):
     load_parts(**kwargs)
@@ -13,6 +10,10 @@ def load_parts(**kwargs):
     create_generic(**kwargs)
 
 def create_generic(**kwargs):
+    import oomp
+    import oomp_helper
+    import oomlout_roboclick
+
     print(f"  loading parts from part_source")
     things = {}    
     
@@ -35,6 +36,9 @@ def create_generic(**kwargs):
                 file_path = os.path.join(directory_full, filename)
                 with open(file_path, 'r', encoding='utf-8') as file:
                     data = yaml.safe_load(file)
+                    # The catalogue stages own the generated breakout records.
+                    if data.get("generator") == "oobb_holder_electronic_breakout":
+                        continue
                     thing_details = {}
                     for deet in data:
                         thing_details[deet] = data[deet]
@@ -240,6 +244,35 @@ def create_generic(**kwargs):
     time.sleep(2)
 
 
+
+def materialize_breakouts(**kwargs):
+    from pathlib import Path
+    from urllib.parse import quote
+    from working_breakout import read_yaml, write_yaml
+
+    project_root = Path(kwargs["project_root"])
+    holder_ids = kwargs["holder_ids"]
+    board_parts_url = kwargs["board_parts_url"]
+    holder_parts_url = kwargs["holder_parts_url"]
+
+    parts = []
+    for holder_id in holder_ids:
+        path = project_root / "parts_source" / holder_id / "working.yaml"
+        source = read_yaml(path=path)
+        part = dict(source)
+        part["name_proper"] = f"{source['board_name']} holder"
+        part["taxonomy_1"] = "oobb"
+        part["taxonomy_2"] = "part"
+        part["taxonomy_3"] = "holder"
+        part["taxonomy_4"] = source["board_id"]
+        part["oomp_board_url"] = board_parts_url + "/" + quote(source["board_id"], safe="")
+        part["holder_url"] = holder_parts_url + "/" + quote(holder_id, safe="")
+        if source.get("board_preview"):
+            extension = Path(source["board_preview"]["file"]).suffix.lower()
+            part["preview_file"] = "board-view" + extension
+        write_yaml(path=project_root / "parts" / holder_id / "working.yaml", record=part)
+        parts.append(part)
+    return parts
 
 if __name__ == "__main__":
     # run the function

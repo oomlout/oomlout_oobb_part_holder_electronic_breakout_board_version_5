@@ -32,21 +32,11 @@ def run_entry(filename, **kwargs):
 
 
 class BuildEntryTests(unittest.TestCase):
-    def test_make_all_runs_both_backends_after_population(self):
-        calls = run_entry("action_make_all.py")
-        self.assertEqual([name for name, _ in calls], list(BACKENDS))
-        self.assertTrue(calls[1][1]["wait_for_completion"])
-        self.assertEqual(calls[2][1]["typ"], "all")
-        self.assertEqual(calls[-1][1], {"solidcraft_context": {"recipe_source": "working_scad", "export_extras": True, "export_stl": True, "verify_solidcraft": False}})
-
-    def test_make_all_uses_scad_recipe_source_when_selected(self):
-        calls = run_entry("action_make_all.py", run_solidcraft="working_scad")
-        self.assertEqual([name for name, _ in calls], list(BACKENDS))
-        self.assertTrue(calls[1][1]["wait_for_completion"])
-        self.assertEqual(calls[-1][1], {"solidcraft_context": {
-            "recipe_source": "working_scad", "export_extras": True,
-            "export_stl": True, "verify_solidcraft": False}})
-        self.assertTrue(all("recipe_source" not in options for _, options in calls[:-1]))
+    def test_make_all_delegates_to_the_holder_build(self):
+        entry = load("action_make_all.py")
+        with patch.object(entry.working, "main", return_value={"styles": 3}) as build:
+            self.assertEqual(entry.main(board_repository="example"), {"styles": 3})
+        build.assert_called_once_with(board_repository="example")
 
     def test_solidcraft_only_honors_scad_source_and_explicit_disable(self):
         calls = run_entry("action_make_solidcraft.py", run_solidcraft="working_scad")
@@ -54,30 +44,19 @@ class BuildEntryTests(unittest.TestCase):
         calls = run_entry("action_make_solidcraft.py", run_solidcraft=False)
         self.assertNotIn("working_solidcraft", [name for name, _ in calls])
 
-    def test_explicit_true_keeps_independent_native_recipes_in_both_actions(self):
-        for filename in ("action_make_all.py", "action_make_solidcraft.py"):
-            with self.subTest(filename=filename):
-                calls = run_entry(filename, run_solidcraft=True)
-                self.assertNotIn("recipe_source", calls[-1][1]["solidcraft_context"])
-                self.assertTrue(calls[-1][1]["solidcraft_context"]["export_stl"])
+    def test_solidcraft_accepts_independent_native_recipes(self):
+        calls = run_entry("action_make_solidcraft.py", run_solidcraft=True)
+        self.assertNotIn("recipe_source", calls[-1][1]["solidcraft_context"])
+        self.assertFalse(calls[-1][1]["solidcraft_context"]["export_stl"])
 
     def test_invalid_solidcraft_mode_fails_before_actions_run(self):
         with self.assertRaisesRegex(ValueError, "run_solidcraft"):
-            run_entry("action_make_all.py", run_solidcraft="false")
+            run_entry("action_make_solidcraft.py", run_solidcraft="false")
 
-    def test_make_all_preserves_explicit_native_opt_out(self):
-        calls = run_entry("action_make_all.py", run_solidcraft=False)
-        self.assertNotIn("working_solidcraft", [name for name, _ in calls])
-
-    def test_make_all_preserves_explicit_export_opt_out(self):
-        calls = run_entry("action_make_all.py", export_extras=False, export_stl=False)
-        self.assertEqual(calls[-1][1], {"solidcraft_context": {
-            "recipe_source": "working_scad", "export_extras": False, "export_stl": False, "verify_solidcraft": False}})
-
-    def test_solidcraft_action_requests_step_png_and_stl_by_default(self):
+    def test_solidcraft_action_requests_step_and_png_without_meshes(self):
         calls = run_entry("action_make_solidcraft.py")
         self.assertEqual(calls[-1], ("working_solidcraft", {"solidcraft_context": {
-            "recipe_source": "working_scad", "export_extras": True, "export_stl": True, "verify_solidcraft": False}}))
+            "recipe_source": "working_scad", "export_extras": True, "export_stl": False, "verify_solidcraft": False}}))
 
     def test_native_only_routes_context_and_disables_other_outputs(self):
         context = {"modes": ["true"], "part_filter": "pilot"}

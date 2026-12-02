@@ -1,5 +1,7 @@
 # CAD type dispatch and per-part output selection
 
+For breakout holders, run `python action_make_all.py`. The [holder build guide](BUILD_HOLDERS.md) describes the board source, parametric CAD, previews and reciprocal links. The sections below describe the separate template CAD tools.
+
 ## SolidCraft startup and failures
 
 Run `python working_solidcraft.py` from the project folder to build populated, enabled parts using the helper Python configured in `solidcraft/config.json`. Ordinary native generation supports SolidCraft CLI 0.22.0 and 0.30.0; untested releases are still rejected. No AI session is needed to run the build.
@@ -24,13 +26,13 @@ SCAD outputs, part definitions, custom/manual files, sealed parts and build hist
 | `False` | Disable SolidCraft generation. |
 | `"working_scad"` | Generate native CAD from the `get_<oobb_type>` definitions in `working_scad.py`. |
 
-Both `action_make_all.py` and `action_make_solidcraft.py` now default to SCAD definitions as the SolidCraft source:
+`action_make_solidcraft.py` defaults to SCAD definitions as the SolidCraft source:
 
 ```python
 kwargs.setdefault("run_solidcraft", "working_scad")
 ```
 
-You can also call `action_make_all.main(run_solidcraft="working_scad")`. This selects the shared source for every enabled part while preserving per-part `run_solidcraft=False`. `run_scad=False` only disables the separate SCAD output; it does not prevent native generation from SCAD definitions.
+You can also call `action_make_solidcraft.main(run_solidcraft="working_scad")`. This selects the shared source for every enabled part while preserving per-part `run_solidcraft=False`. `run_scad=False` only disables the separate SCAD output; it does not prevent native generation from SCAD definitions.
 
 For individual parts, set `option["run_solidcraft"] = "working_scad"` during population. With the ordinary project-wide `True` switch, each such part uses its SCAD recipe; other enabled parts retain their separate native recipes. An explicit project source override takes precedence over per-part source selection. The make-action default is `"working_scad"`. Pass `run_solidcraft=True` to use the independent native recipes, or `False` to disable SolidCraft.
 
@@ -48,9 +50,9 @@ The shared source uses the same supported native components, arbitrary project d
 
 SolidCraft rebuilds every selected, enabled part/mode from the current recipe on every run, just like SCAD. Existing `.solidcraft`, STEP, PNG and STL files do not skip generation. There is no need to delete outputs after editing a recipe or changing dimensions.
 
-`action_make_all.py` and `action_make_solidcraft.py` regenerate native CAD, STEP, PNG and STL by default. Outputs in `parts/<part-id>/` are `<mode>.solidcraft`, `<mode>.step`, `<mode>_solidcraft.png` and `<mode>_solidcraft.stl`, for `true` and `3dpr`. Requested outputs are replaced after each successful build. A failed build reports its error and leaves that mode's previous published files available. Sealed parts, imported-library parts, disabled routes and filters keep their existing behavior.
+`action_make_solidcraft.py` regenerates native CAD, STEP and PNG previews. Outputs in `parts/<part-id>/` are `<mode>.solidcraft`, `<mode>.step` and `<mode>_solidcraft.png` for `true` and `3dpr`. Requested outputs are replaced after each successful build. A failed build reports its error and leaves that mode's previous published files available. Sealed parts, imported-library parts, disabled routes and filters keep their existing behavior.
 
-Direct `python working_solidcraft.py` rebuilds native CAD only by default. Use `python working_solidcraft.py --extras --stl` to rebuild native CAD and STEP/PNG/STL without running population, SCAD, SVG or other actions. Explicit `export_extras=False` and `export_stl=False` remain supported by both make actions; unrequested export formats are preserved.
+Direct `python working_solidcraft.py` rebuilds native CAD only by default. Use `python working_solidcraft.py --extras --stl` to rebuild native CAD and STEP/PNG/STL without running population, SCAD, SVG or other actions. Explicit `export_extras=False` and `export_stl=False` remain supported by the template action; unrequested export formats are preserved.
 
 Successful runs update `<mode>_solidcraft_manifest.json` with current recipe provenance and artifact hashes. The former missing-exports-only route is no longer used by builds. Verification remains independently controlled by `--verify` / `verify_solidcraft=True`, and now runs on each requested rebuild when enabled.
 
@@ -87,7 +89,7 @@ With verification on, native-only runs check reference measurements and saved-fi
 
 ## Default native output (updated)
 
-`action_make_all.py` and `action_make_solidcraft.py` enable native SolidCraft, STEP, PNG and STL outputs by default. They set ordinary `kwargs["export_extras"]` and `kwargs["export_stl"]` to True when not supplied. `working.run()` extracts these flags into the internal SolidCraft options before calling other actions; absent flags default to False. Explicit flat kwargs take precedence over legacy context values, and filters/modes are preserved. This differs intentionally from running `working_solidcraft.py` directly.
+`action_make_solidcraft.py` enables native SolidCraft, STEP and PNG outputs. It defaults `export_extras` to true and disables STL export. `working.run()` extracts these flags into the internal SolidCraft options before calling other actions; absent flags default to False. Explicit flat kwargs take precedence over legacy context values, and filters/modes are preserved. This differs intentionally from running `working_solidcraft.py` directly.
 
 `python working_solidcraft.py` now generates only `true.solidcraft` and `3dpr.solidcraft` in each enabled part's folder. `EXPORT_EXTRAS = False` and `EXPORT_STL = False` are visible in the recipe file. Add `--extras` for STEP and PNG previews; add `--verify` independently for generation verification; add `--stl` for STL independently. Python callers can use `solidcraft_context={"export_extras": True}`.
 
@@ -99,21 +101,20 @@ Run these from the project folder:
 
 | Command | Outputs |
 | --- | --- |
-| `python action_make_all.py` | SCAD/STL and SolidCraft, plus the existing SVG/project actions |
-| `python action_make_solidcraft.py` | SolidCraft only: native CAD, STEP, PNG previews and STL |
-| `python action_make_scad.py` | SCAD/STL only |
+| `python action_make_all.py` | Breakout holder SCAD, SVG previews, metadata, catalogue and cross-repository links |
+| `python action_make_solidcraft.py` | Template native CAD, STEP and PNG previews |
+| `python action_make_scad.py` | Template SCAD |
 | `python action_make_scad_no_stl.py` | SCAD only |
 
 The SolidCraft-only script populates/materializes parts first, waits for that
 work to finish, then builds native CAD. It skips the separate SCAD output route,
 SVG and project actions. The native pipeline uses independent exact geometry, STEP and reopen/edit verification, plus STL verification when explicitly enabled. Its optional `--reference-scad` audit requires the old libraries separately. Native scripts require the helper environment.
-Existing `action_make_all_no_stl.py` retains its legacy behavior.
+`action_make_all_no_stl.py` runs the same breakout catalogue build.
 
-Both make-all and SolidCraft-only honor per-part output flags and accept
+The SolidCraft-only action honors per-part output flags and accepts
 `solidcraft_context` through their Python `main()` functions, for example
 `main(solidcraft_context={"part_filter": "plate", "modes": ["true"]})`.
-With no context they process all enabled parts in both `true` and `3dpr` modes.
-Make-all supports an explicit `main(run_solidcraft=False)` opt-out.
+With no context it processes all enabled parts in both `true` and `3dpr` modes.
 
 ## Part definitions
 
@@ -166,8 +167,8 @@ or legacy name; it does not override the type. Old definitions without
 
 The two output controls are independent and default to true when omitted. Use
 a boolean for run_scad and True, False or "working_scad" for run_solidcraft. False skips that part's route and preserves previous files.
-Project-wide run switches still apply. `action_make_all.py` enables both
-backends; direct calls to `working.main()` still require `run_solidcraft=True`
+Project-wide run switches apply to the template's `working.run()` entry point.
+Pass `run_solidcraft=True` to enable the native helper
 in the tested helper environment. The native adapter automatically uses this project's
 `working_solidcraft.py` when it contains recipe functions. Older launchers with
 no recipes retain their shared `working_scad.py` builder.

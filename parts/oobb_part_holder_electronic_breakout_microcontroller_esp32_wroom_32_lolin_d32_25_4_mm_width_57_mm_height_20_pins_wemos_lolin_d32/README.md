@@ -1,0 +1,13 @@
+<!-- breakout-holder:start -->
+# LOLIN D32 v1.0 holder
+
+[OOMP board page](https://github.com/oomlout/oomp_electronic_breakout_version_5/tree/main/parts/electronic_breakout_microcontroller_esp32_wroom_32_lolin_d32_25_4_mm_width_57_mm_height_20_pins_wemos_lolin_d32) · [Holder catalogue](../../README.md) · [Holder dimensions and parameters](working.yaml)
+
+<img src="board-view.svg" width="510" alt="LOLIN D32 v1.0 board">
+
+Catalogue top view · board envelope and available pin-position evidence.
+
+PCB envelope · 25.4 × 57 mm
+
+A usable screw pattern is pending. Recorded status is partially dimensioned in manufacturer drawing.
+<!-- breakout-holder:end -->
