@@ -52,6 +52,10 @@ class BreakoutCatalogueTests(unittest.TestCase):
             board_page.write_bytes(b"# Bench notes\r\n\r\nMeasured on Friday.\r\n")
             result = action_make_all.main(**options)
             self.assertEqual(result, {"boards": 2, "boards_with_holders": 1, "styles": 6})
+            designer = project / "standalone" / "index.html"
+            self.assertIn("(standalone/index.html)", (project / "README.md").read_text(encoding="utf-8"))
+            self.assertIn('"name":"Mixed screws"', designer.read_text(encoding="utf-8"))
+            self.assertIn('"id":"empty"', designer.read_text(encoding="utf-8"))
             folder = project / "parts" / (HOLDER_PREFIX + "mixed")
             page = folder / "README.md"
             self.assertIn("https://example.org/boards/parts/mixed", page.read_text())
@@ -87,6 +91,7 @@ class BreakoutCatalogueTests(unittest.TestCase):
             mounted["taxonomy_2"] = "module"
             write_yaml(path=source, record=mounted)
             action_make_all.main(**options)
+            self.assertNotIn('"name":"Mixed screws"', designer.read_text(encoding="utf-8"))
             self.assertEqual(page.read_text().strip(), "Holder bench notes.")
             self.assertEqual(board_page.read_text().strip(), "# Bench notes\n\nMeasured on Friday.")
             self.assertTrue(model.exists())

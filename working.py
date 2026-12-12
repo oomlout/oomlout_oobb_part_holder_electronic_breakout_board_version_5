@@ -10,10 +10,12 @@ def main(**kwargs):
     import working_holder_preview
     import working_readme
     import working_3mf
+    from standalone import working_standalone
 
     config = settings(**kwargs)
     holder_ids = working_oomp_populate.populate_breakouts(**config)
     parts = working_oomp.materialize_breakouts(holder_ids=holder_ids, **config)
+    working_standalone.main(parts=parts, **config)
     working_scad.build_breakouts(parts=parts, resolution=resolution, **config)
     working_holder_preview.main(parts=parts, **config)
     prune_outputs(parts=parts, **config)

@@ -1,6 +1,10 @@
 <!-- breakout-catalogue:start -->
 # OOBB breakout-board holders
 
+**[Offline holder designer](standalone/index.html)** · [Download the single HTML file](standalone/index.html?raw=true)
+
+Save the file and open it in your browser. Pick an OOMP board, enter your own dimensions and hole pattern, or load a KiCad PCB. Preview the holder and export editable SCAD or printable STL offline.
+
 177 editable holder models for 45 of 116 OOMP board records. The catalogue also tracks boards awaiting a usable screw pattern.
 
 This is an entirely AI-generated coding project. The source code is largely unreadable by humans, but usable generated files are included. It is published so others can use their own AI tools to understand, modify and regenerate the design.
