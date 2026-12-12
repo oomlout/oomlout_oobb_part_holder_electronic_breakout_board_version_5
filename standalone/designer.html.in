@@ -34,11 +34,13 @@
         <button data-val="catalogue">Catalogue</button><button data-val="custom">Custom</button><button data-val="kicad">KiCad</button>
       </div>
       <div id="catalogue">
-        <div class="line"><label for="search">OOMP catalogue</label><span id="count"></span></div>
+        <div class="line"><label for="search">OOMP catalogue</label><span id="count" role="status"></span></div>
+        <div class="selection"><span>Selected</span> <strong id="selectedBoard"></strong></div>
         <div class="picker">
           <svg><use href="#searchIcon"/></svg>
-          <input id="search" type="text" role="combobox" autocomplete="off" aria-controls="list" aria-expanded="false" placeholder="Find a board or part number">
-          <div id="list" role="listbox" hidden></div>
+          <input id="search" type="text" role="combobox" autocomplete="off" spellcheck="false" aria-label="Filter OOMP catalogue by name or OOMP ID" aria-autocomplete="list" aria-controls="list" aria-expanded="false" placeholder="Filter by name or OOMP ID">
+          <button id="clearFilter" aria-label="Clear filter" hidden>×</button>
+          <div id="list" role="listbox" aria-label="Matching boards" hidden></div>
         </div>
         <div id="boardInfo" class="hint"></div>
       </div>

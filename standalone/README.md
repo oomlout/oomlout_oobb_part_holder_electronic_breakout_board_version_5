@@ -2,7 +2,7 @@
 
 [Download index.html](index.html?raw=true) and open the saved file in a modern browser. You only need that one file. It includes the board catalogue, 3D viewer, KiCad reader and CAD engine. You can rename the file or copy it to another computer. No server, installation or network connection is required.
 
-- **Catalogue** searches the OOMP names and part IDs. Boards with known patterns come first. If the measurements are missing, check the board revision and supply them before exporting.
+- **Catalogue** filters by board name and OOMP ID as you type. Combine words or paste a full ID. Choosing a board keeps your filter until you clear it with ×. Boards with known patterns come first. If the measurements are missing, check the board revision and supply them before exporting.
 - **Custom** starts with a 40 × 30 mm example. Enter the board dimensions and centre-to-centre spacing. For offset or mixed-size holes, use **Coordinates**. The origin is the centre of the PCB, with positive X to the right and positive Y up in the top view. Select the nominal screw size for each post.
 - **KiCad** reads a local `.kicad_pcb` file. Check the detected dimensions and tick only the mounting holes you want. The reader uses the bounding box of Edge.Cuts lines, rectangles, circles, arcs and straight-sided polygons, including footprint graphics. It considers round pad drills of at least 2.2 mm. Non-plated holes and named mounting-hole footprints are preselected. Check plated holes manually. Slots, offset drills and vias are excluded. For panelised boards, incomplete outlines or unusual cutouts, use manual dimensions.
 

@@ -138,8 +138,8 @@ function loadBoard(board) {
   $("lift").value=(board?.options?.mounting_lift??3)+($("wire").checked?3:0);
   $("thickness").value=board?.options?.depth??3;
   if (source==="catalogue") {
-    $("search").value=board.name;
-    $("search").title=board.name+" · "+board.id;
+    $("selectedBoard").textContent=board.name;
+    $("selectedBoard").title=board.id;
     $("boardInfo").textContent=holes.length?"":board.status==="no_holes"?
       "No mounting holes recorded on this board. Only enter holes if your revision has them.":
       "Mounting pattern unavailable. Enter your measured hole locations or spacing.";
@@ -155,10 +155,16 @@ function switchSource(key) {
 group("source",key=>{if (source!==key) switchSource(key);});
 $("restore").onclick=()=>{
   layout="full_wrap";press("layout",layout);$("wire").checked=false;
+  if (source==="catalogue") resetFilter();
   switchSource(source);
 };
-const search=$("search"), list=$("list");
-$("count").textContent=boards.length+" boards";
+const search=$("search"), list=$("list"), clearFilter=$("clearFilter");
+function resetFilter() {
+  search.value="";
+  clearFilter.hidden=true;
+  $("count").textContent=boards.length+" boards";
+}
+resetFilter();
 let results=[], cursor=0;
 function highlight() {
   [...list.children].forEach((el,i)=>el.setAttribute("aria-selected",i===cursor));
@@ -169,35 +175,50 @@ function highlight() {
 }
 function closeList() {
   list.hidden=true;search.setAttribute("aria-expanded","false");
-  search.removeAttribute("aria-activedescendant");search.value=selected.name;
+  search.removeAttribute("aria-activedescendant");
 }
 function choose(board) {
   selected=board;closeList();search.blur();loadBoard(board);
 }
-function findBoards(query) {
-  const terms=query.toLowerCase().trim().split(/\s+/);
-  results=boards.filter(b=>terms.every(t=>(b.name+" "+b.id).toLowerCase().includes(t)));
+function findBoards() {
+  const query=search.value.trim().toLowerCase();
+  const terms=query.split(/\s+/);
+  results=boards.filter(board=>{
+    const text=(board.name+" "+board.id).toLowerCase();
+    return terms.every(term=>text.includes(term));
+  });
+  clearFilter.hidden=!search.value;
+  $("count").textContent=(query?results.length+" of ":"")+boards.length+" boards";
+  search.removeAttribute("aria-activedescendant");
   list.replaceChildren();cursor=0;
-  if (!results.length) list.textContent="No matching boards. Try Custom.";
+  if (!results.length) list.textContent="No matching boards. Try a different name or ID.";
   results.forEach((board,i)=>{
-    const btn=document.createElement("button"), detail=document.createElement("small");
+    const btn=document.createElement("button"), detail=document.createElement("small"), id=document.createElement("small");
     btn.id="board-"+i;
     btn.setAttribute("role","option");btn.tabIndex=-1;
     btn.textContent=board.name;
+    id.className="oomp-id";
+    id.textContent=board.id;
     detail.textContent=(board.size.every(Boolean)?board.size.join(" × ")+" mm":"Size needed")+" · "+
       (board.holes.length?board.holes.length+" mounting holes":"Needs measurements");
-    btn.append(detail);btn.onmousedown=e=>e.preventDefault();btn.onclick=()=>choose(board);
+    btn.append(id,detail);btn.onmousedown=e=>e.preventDefault();btn.onclick=()=>choose(board);
     list.append(btn);
   });
   list.hidden=false;search.setAttribute("aria-expanded","true");highlight();
 }
-search.onfocus=()=>{search.select();findBoards("");};
-search.onclick=()=>{if(list.hidden){search.select();findBoards("");}};
-search.oninput=()=>findBoards(search.value);
+clearFilter.onmousedown=e=>e.preventDefault();
+clearFilter.onclick=()=>{
+  resetFilter();
+  if (document.activeElement===search) findBoards();
+  else search.focus();
+};
+search.onfocus=findBoards;
+search.onclick=()=>{if(list.hidden) findBoards();};
+search.oninput=findBoards;
 search.onblur=closeList;
 search.onkeydown=e=>{
   if (e.key==="Escape") {search.blur();return;}
-  if (e.key==="Enter" && results[cursor]) choose(results[cursor]);
+  if (e.key==="Enter" && results[cursor]) {choose(results[cursor]);return;}
   if (e.key==="ArrowDown"||e.key==="ArrowUp") {
     e.preventDefault();cursor=Math.max(0,Math.min(results.length-1,cursor+(e.key==="ArrowDown"?1:-1)));highlight();
   }

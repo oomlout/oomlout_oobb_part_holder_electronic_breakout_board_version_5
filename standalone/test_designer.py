@@ -90,6 +90,37 @@ class OfflineDesignerTest(unittest.TestCase):
         self.assertTrue(page.is_disabled("#scad"))
         self.assertTrue(page.is_disabled("#stl"))
 
+    def test_catalogue_filter(self):
+        page = self.page
+        original = page.inner_text("#selectedBoard")
+        total = page.inner_text("#count")
+        results = page.locator("#list button")
+        page.fill("#search", "AdAfRuIt")
+        self.assertGreater(results.count(), 1)
+        self.assertEqual(page.inner_text("#count"), f"{results.count()} of {total}")
+        page.fill("#search", "stemma qt 1085")
+        self.assertEqual(results.count(), 1)
+        board_id = "electronic_breakout_interface_adc_general_purpose_ads1115_stemma_qt_adafruit_1085"
+        self.assertEqual(page.inner_text("#list .oomp-id"), board_id)
+        page.fill("#search", board_id.upper())
+        self.assertEqual(results.count(), 1)
+        page.fill("#search", "missing-board-xyz")
+        self.assertEqual(results.count(), 0)
+        self.assertIn("No matching boards", page.inner_text("#list"))
+        self.assertEqual(page.inner_text("#selectedBoard"), original)
+        self.assertTrue(page.is_enabled("#stl"))
+        page.fill("#search", "adxl335")
+        page.press("#search", "Enter")
+        self.assertIn("ADXL335", page.inner_text("#selectedBoard"))
+        self.assertEqual(page.input_value("#search"), "adxl335")
+        page.click("#search")
+        self.assertEqual(results.count(), 1)
+        page.click("#clearFilter")
+        self.assertEqual(page.input_value("#search"), "")
+        self.assertEqual(page.inner_text("#count"), total)
+        self.assertEqual(f"{results.count()} boards", total)
+        self.assertIn("ADXL335", page.inner_text("#selectedBoard"))
+
     def test_custom(self):
         page = self.page
         page.click('[data-val="custom"]')
