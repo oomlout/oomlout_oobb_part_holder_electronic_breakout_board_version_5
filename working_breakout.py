@@ -27,6 +27,7 @@ def settings(**kwargs):
         "board_repository": board_repository,
         "board_parts_url": config["board_parts_url"].rstrip("/"),
         "holder_parts_url": config["holder_parts_url"].rstrip("/"),
+        "designer_url": config.get("designer_url"),
     }
 
 

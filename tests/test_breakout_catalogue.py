@@ -20,6 +20,7 @@ class BreakoutCatalogueTests(unittest.TestCase):
                 "board_repository": "../boards",
                 "board_parts_url": "https://example.org/boards/parts",
                 "holder_parts_url": "https://example.org/holders/parts",
+                "designer_url": "https://example.org/designer/",
             })
             with patch.dict("os.environ", {"OOMP_BREAKOUT_REPO": str(base / "elsewhere")}):
                 self.assertEqual(settings(project_root=project)["board_repository"], base / "elsewhere")
@@ -53,7 +54,9 @@ class BreakoutCatalogueTests(unittest.TestCase):
             result = action_make_all.main(**options)
             self.assertEqual(result, {"boards": 2, "boards_with_holders": 1, "styles": 6})
             designer = project / "standalone" / "index.html"
-            self.assertIn("(standalone/index.html)", (project / "README.md").read_text(encoding="utf-8"))
+            index = (project / "README.md").read_text(encoding="utf-8")
+            self.assertIn("(https://example.org/designer/)", index)
+            self.assertIn("(standalone/index.html)", index)
             self.assertIn('"name":"Mixed screws"', designer.read_text(encoding="utf-8"))
             self.assertIn('"id":"empty"', designer.read_text(encoding="utf-8"))
             folder = project / "parts" / (HOLDER_PREFIX + "mixed")

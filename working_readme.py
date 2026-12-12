@@ -61,11 +61,13 @@ def main(**kwargs):
     project_root = Path(kwargs["project_root"])
     board_repository = Path(kwargs["board_repository"])
     parts = kwargs["parts"]
+    designer_url = kwargs.get("designer_url")
+    live_link = f"**[Open the holder designer]({designer_url})** · " if designer_url else ""
     ready = sum(bool(part["styles"]) for part in parts)
     total = sum(len(part["styles"]) for part in parts)
     lines = ["# OOBB breakout-board holders", "",
-             "**[Offline holder designer](standalone/index.html)** · [Download the single HTML file](standalone/index.html?raw=true)", "",
-             "Save the file and open it in your browser. Pick an OOMP board, enter your own dimensions and hole pattern, or load a KiCad PCB. Preview the holder and export editable SCAD or printable STL offline.", "",
+             live_link + "[Download for offline use](standalone/index.html?raw=true) · [HTML file](standalone/index.html)", "",
+             "Pick an OOMP board, enter your own dimensions and hole pattern, or load a KiCad PCB. Preview the holder and export editable SCAD or printable STL directly in your browser. For offline use, save the HTML file and open it locally.", "",
              f"{total} editable holder models for {ready} of {len(parts)} OOMP board records. The catalogue also tracks boards awaiting a usable screw pattern.", "",
              "This is an entirely AI-generated coding project. The source code is largely unreadable by humans, but usable generated files are included. It is published so others can use their own AI tools to understand, modify and regenerate the design.", "",
              "AI-generated CAD images and instructions. Errors possible.", "",

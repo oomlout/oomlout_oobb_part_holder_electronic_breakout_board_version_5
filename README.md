@@ -1,9 +1,9 @@
 <!-- breakout-catalogue:start -->
 # OOBB breakout-board holders
 
-**[Offline holder designer](standalone/index.html)** · [Download the single HTML file](standalone/index.html?raw=true)
+**[Open the holder designer](https://oomlout.github.io/oomlout_oobb_part_holder_electronic_breakout_board_version_5/)** · [Download for offline use](standalone/index.html?raw=true) · [HTML file](standalone/index.html)
 
-Save the file and open it in your browser. Pick an OOMP board, enter your own dimensions and hole pattern, or load a KiCad PCB. Preview the holder and export editable SCAD or printable STL offline.
+Pick an OOMP board, enter your own dimensions and hole pattern, or load a KiCad PCB. Preview the holder and export editable SCAD or printable STL directly in your browser. For offline use, save the HTML file and open it locally.
 
 177 editable holder models for 45 of 116 OOMP board records. The catalogue also tracks boards awaiting a usable screw pattern.
 
