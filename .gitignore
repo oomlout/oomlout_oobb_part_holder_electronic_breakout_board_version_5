@@ -181,6 +181,7 @@ cython_debug/
 *.vrml
 *.fbx
 *.glb
+!presentation/assets/m2-button-head-6mm.glb
 *.gltf
 *.blend
 *.dae

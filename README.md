@@ -1,23 +1,35 @@
 <!-- breakout-catalogue:start -->
 # OOBB breakout-board holders
 
-**[Open the holder designer](https://oomlout.github.io/oomlout_oobb_part_holder_electronic_breakout_board_version_5/)** · [Download for offline use](standalone/index.html?raw=true) · [HTML file](standalone/index.html)
+Mount a breakout board on the 15 mm OOBB grid with a single 3D print. The raised posts match the screw holes on your PCB. The holes around the edge attach the holder to your build.
 
-Pick an OOMP board, enter your own dimensions and hole pattern, or load a KiCad PCB. Preview the holder and export editable SCAD or printable STL directly in your browser. For offline use, save the HTML file and open it locally.
+**[Open the holder designer](https://oomlout.github.io/oomlout_oobb_part_holder_electronic_breakout_board_version_5/)** · **[Find your board](#boards-with-holders)** · **[Browse print projects](output/main/README.md)**
 
-177 editable holder models for 45 of 116 OOMP board records. The catalogue also tracks boards awaiting a usable screw pattern.
+[![Feather RP2040 on a teal plate beside an exploded view of an ADXL345, four screws and an orange holder](presentation/holders.png)](presentation/holders.png)
 
-This is an entirely AI-generated coding project. The source code is largely unreadable by humans, but usable generated files are included. It is published so others can use their own AI tools to understand, modify and regenerate the design.
+*The [Feather RP2040](parts/oobb_part_holder_electronic_breakout_microcontroller_rp2040_feather_without_headers_22_86_mm_width_50_8_mm_height_adafruit_4884/) sits on a [full-wrap plate](parts/oobb_part_holder_electronic_breakout_microcontroller_rp2040_feather_without_headers_22_86_mm_width_50_8_mm_height_adafruit_4884/3dpr.stl). The [ADXL345 STEMMA QT](parts/oobb_part_holder_electronic_breakout_sensor_motion_accelerometer_adxl345_stemma_qt_adafruit_1231/) is lifted off its [narrow plate](parts/oobb_part_holder_electronic_breakout_sensor_motion_accelerometer_adxl345_stemma_qt_adafruit_1231/3dpr_short_sides.stl) to show the four standoffs. [Render sources](BUILD_HOLDERS.md#readme-render).*
 
-AI-generated CAD images and instructions. Errors possible.
+## Choose a holder
 
-[Build configuration](config_breakout.yaml) · [Regeneration instructions](BUILD_HOLDERS.md)
+**177 printable designs for 45 boards.** Open a holder record below to compare layouts. Download an STL to print one layout, edit its OpenSCAD file, or open the board’s `working.3mf` in Bambu Studio to see all its layouts on separate plates.
+
+Compare the [Feather RP2040 layouts](parts/oobb_part_holder_electronic_breakout_microcontroller_rp2040_feather_without_headers_22_86_mm_width_50_8_mm_height_adafruit_4884/working.3mf) or select a drawing to open its STL.
+
+| Full wrap | Two short sides | One long side |
+| :---: | :---: | :---: |
+| [<img src="parts/oobb_part_holder_electronic_breakout_microcontroller_rp2040_feather_without_headers_22_86_mm_width_50_8_mm_height_adafruit_4884/3dpr.svg" height="118" alt="Feather RP2040, Full wrap">](parts/oobb_part_holder_electronic_breakout_microcontroller_rp2040_feather_without_headers_22_86_mm_width_50_8_mm_height_adafruit_4884/3dpr.stl) | [<img src="parts/oobb_part_holder_electronic_breakout_microcontroller_rp2040_feather_without_headers_22_86_mm_width_50_8_mm_height_adafruit_4884/3dpr_short_sides.svg" height="118" alt="Feather RP2040, Two short sides">](parts/oobb_part_holder_electronic_breakout_microcontroller_rp2040_feather_without_headers_22_86_mm_width_50_8_mm_height_adafruit_4884/3dpr_short_sides.stl) | [<img src="parts/oobb_part_holder_electronic_breakout_microcontroller_rp2040_feather_without_headers_22_86_mm_width_50_8_mm_height_adafruit_4884/3dpr_long_side.svg" height="118" alt="Feather RP2040, One long side">](parts/oobb_part_holder_electronic_breakout_microcontroller_rp2040_feather_without_headers_22_86_mm_width_50_8_mm_height_adafruit_4884/3dpr_long_side.stl) |
+| Attach the plate on any of its four sides. | Keep the long edges clear for neighbouring boards. | Mount the board along a rail or panel edge. |
+
+Some boards also have wire-adapter versions with extra holes for securing wires.
+
+**Design your own holder.** Pick a board in the designer, enter your own dimensions and hole positions, or load a KiCad PCB. Preview the result and export STL or OpenSCAD in your browser. To work offline, [download the designer](standalone/index.html?raw=true) and open the saved [HTML file](standalone/index.html) locally.
+
+> [!NOTE]
+> This is an AI-generated repository, written mainly for other AIs to work with. You can use the print files directly or ask your own AI to adapt the designs. The [build instructions](BUILD_HOLDERS.md) and [configuration](config_breakout.yaml) let you regenerate the catalogue without AI. Check the mounting holes against your board revision before printing.
+
+Of the 116 OOMP board records, [71 still need a usable mounting pattern](#boards-awaiting-usable-mounting-geometry).
 
 [All boards](https://github.com/oomlout/oomp_electronic_breakout_version_5/tree/main/navigation/all/) · [Adafruit](https://github.com/oomlout/oomp_electronic_breakout_version_5/tree/main/navigation/adafruit/) · [SparkFun](https://github.com/oomlout/oomp_electronic_breakout_version_5/tree/main/navigation/sparkfun/) · [Board asset coverage](https://github.com/oomlout/oomp_electronic_breakout_version_5/tree/main/navigation/assets/)
-
-[<img src="parts/oobb_part_holder_electronic_breakout_input_encoder_rotary_qwiic_twist_qwiic_25_4_mm_width_30_5_mm_height_sparkfun_dev_15083/board-view.webp" width="400" alt="SparkFun Qwiic Twist RGB Rotary Encoder board">](parts/oobb_part_holder_electronic_breakout_input_encoder_rotary_qwiic_twist_qwiic_25_4_mm_width_30_5_mm_height_sparkfun_dev_15083/)
-
-[SparkFun Qwiic Twist RGB Rotary Encoder holder layouts](parts/oobb_part_holder_electronic_breakout_input_encoder_rotary_qwiic_twist_qwiic_25_4_mm_width_30_5_mm_height_sparkfun_dev_15083/)
 
 ## Boards with holders
 

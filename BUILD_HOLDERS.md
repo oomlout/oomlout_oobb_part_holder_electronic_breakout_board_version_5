@@ -52,3 +52,22 @@ The board documentation build publishes its image selection and captions in `cat
 The source of a dimensional correction is the OOMP board record or its upstream populate definition. New records with a usable screw pattern get a standard plate. Boards that declare the wire-adapter family get its layouts as well. Each family supports full wrap, two short sides, and one long side. An empty or unready screw pattern gets a status page so its source and holder record can still be found in either direction.
 
 Rebuild after changing a board record. Generated sections in READMEs have HTML comment markers. Keep handwritten notes outside the markers. The build runs locally without AI or network access. The filename `3dpr.scad` is the existing OOBB name for the standard full-wrap geometry. Every printable holder is a single part, so it does not need an assembly manual. Wire-adapter layouts place the wire mounting holes clear of the board standoffs to keep the printed holder connected.
+
+## README render
+
+The [splash image](presentation/holders.png) uses the production holder STLs and two populated board scenes from OOMP Electronic Projects. Both assemblies share the same scale. The ADXL345 and its screws are raised to expose the standoffs. Colours are illustrative and component coverage depends on the available OOMP models.
+
+| Assembly | Holder mesh | OOMP board scene |
+| --- | --- | --- |
+| Teal | [Full wrap](parts/oobb_part_holder_electronic_breakout_microcontroller_rp2040_feather_without_headers_22_86_mm_width_50_8_mm_height_adafruit_4884/3dpr.stl) | [Adafruit Feather RP2040](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_adafruit_adafruit_feather_rp2040_pcb_adafruit_feather_rp2040_current) |
+| Orange | [Two short sides](parts/oobb_part_holder_electronic_breakout_sensor_motion_accelerometer_adxl345_stemma_qt_adafruit_1231/3dpr_short_sides.stl) | [Adafruit ADXL345 STEMMA QT](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_adafruit_adafruit_adxl345_pcb_adxl345_stemma_qt_current) |
+
+The [M2 × 6 mm button head screw](presentation/assets/m2-button-head-6mm.glb) is the unmodified `model_display.glb` from [OOMP Hardware Screw v5](https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_button_head_hex_head_black_m2_diameter_6_mm_length/three_d_model). The scene uses four copies per board.
+
+The catalogue build reuses the checked-in PNG. To change the scene, first render the two boards in [OOMP Electronic Projects](https://github.com/oomlout/oomp_electronic_project_version_5) with its `action_render.bat` workflow. Each project needs its local `data_not_in_git/studio.blend` cache. The [Blender script](presentation/render_splash.py) looks for a sibling checkout by default. Set `OOMP_PROJECT_REPO` to use another path.
+
+Run from this repository with Blender 5.3. Append `-- --preview` to write a quick draft in `build/splash-preview.png`.
+
+```powershell
+blender -b --python-exit-code 1 -P presentation/render_splash.py
+```

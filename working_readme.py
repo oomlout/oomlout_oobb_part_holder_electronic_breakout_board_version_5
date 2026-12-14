@@ -3,10 +3,7 @@ from html import escape
 from pathlib import Path
 from urllib.parse import quote
 
-from components.oobb_holder_electronic_breakout.layouts import LABELS
-from components.oobb_holder_electronic_breakout.variants import FAMILIES
 from working_breakout import update_section
-from working_presentation import image_name
 
 
 def md_text(**kwargs):
@@ -31,6 +28,10 @@ def status_text(**kwargs):
 def holder_page(**kwargs):
     part = kwargs["part"]
     folder = Path(kwargs.get("folder", "."))
+    from components.oobb_holder_electronic_breakout.layouts import LABELS
+    from components.oobb_holder_electronic_breakout.variants import FAMILIES
+    from working_presentation import image_name
+
     title = md_text(value=part["board_name"])
     lines = [f"# {title} holder", "", f"[OOMP board page]({part['oomp_board_url']}) · [Holder catalogue](../../README.md) · [Holder dimensions and parameters](working.yaml)", ""]
     if part.get("preview_file"):
@@ -57,22 +58,71 @@ def holder_page(**kwargs):
     return "\n".join(lines)
 
 
-def main(**kwargs):
+def catalogue_intro(**kwargs):
     project_root = Path(kwargs["project_root"])
-    board_repository = Path(kwargs["board_repository"])
     parts = kwargs["parts"]
     designer_url = kwargs.get("designer_url")
     live_link = f"**[Open the holder designer]({designer_url})** · " if designer_url else ""
     ready = sum(bool(part["styles"]) for part in parts)
     total = sum(len(part["styles"]) for part in parts)
-    lines = ["# OOBB breakout-board holders", "",
-             live_link + "[Download for offline use](standalone/index.html?raw=true) · [HTML file](standalone/index.html)", "",
-             "Pick an OOMP board, enter your own dimensions and hole pattern, or load a KiCad PCB. Preview the holder and export editable SCAD or printable STL directly in your browser. For offline use, save the HTML file and open it locally.", "",
-             f"{total} editable holder models for {ready} of {len(parts)} OOMP board records. The catalogue also tracks boards awaiting a usable screw pattern.", "",
-             "This is an entirely AI-generated coding project. The source code is largely unreadable by humans, but usable generated files are included. It is published so others can use their own AI tools to understand, modify and regenerate the design.", "",
-             "AI-generated CAD images and instructions. Errors possible.", "",
-             "[Build configuration](config_breakout.yaml) · [Regeneration instructions](BUILD_HOLDERS.md)", ""]
+    lines = [
+        "# OOBB breakout-board holders", "",
+        "Mount a breakout board on the 15 mm OOBB grid with a single 3D print. "
+        "The raised posts match the screw holes on your PCB. The holes around the edge attach the holder to your build.", "",
+        live_link + "**[Find your board](#boards-with-holders)** · **[Browse print projects](output/main/README.md)**", "",
+    ]
+    splash = "presentation/holders.png"
+    feather = "oobb_part_holder_electronic_breakout_microcontroller_rp2040_feather_without_headers_22_86_mm_width_50_8_mm_height_adafruit_4884"
+    sensor = "oobb_part_holder_electronic_breakout_sensor_motion_accelerometer_adxl345_stemma_qt_adafruit_1231"
+    available = {part["id"] for part in parts if part["styles"]}
+    if (project_root / splash).is_file() and {feather, sensor} <= available:
+        lines += [
+            f"[![Feather RP2040 on a teal plate beside an exploded view of an ADXL345, four screws and an orange holder]({splash})]({splash})", "",
+            f"*The [Feather RP2040](parts/{feather}/) sits on a [full-wrap plate](parts/{feather}/3dpr.stl). "
+            f"The [ADXL345 STEMMA QT](parts/{sensor}/) is lifted off its [narrow plate](parts/{sensor}/3dpr_short_sides.stl) "
+            "to show the four standoffs. [Render sources](BUILD_HOLDERS.md#readme-render).*", "",
+        ]
+    lines += [
+        "## Choose a holder", "",
+        f"**{total} printable designs for {ready} boards.** Open a holder record below to compare layouts. "
+        "Download an STL to print one layout, edit its OpenSCAD file, or open the board’s `working.3mf` in Bambu Studio to see all its layouts on separate plates.", "",
+    ]
+    layouts = (("3dpr", "Full wrap"), ("3dpr_short_sides", "Two short sides"), ("3dpr_long_side", "One long side"))
+    folder = project_root / "parts" / feather
+    examples = feather in available and all((folder / (stem + ext)).is_file()
+                                             for stem, _ in layouts for ext in (".svg", ".stl"))
+    if examples:
+        lines += [f"Compare the [Feather RP2040 layouts](parts/{feather}/working.3mf) or select a drawing to open its STL.", ""]
+    lines += ["| Full wrap | Two short sides | One long side |", "| :---: | :---: | :---: |"]
+    if examples:
+        views = []
+        for stem, label in layouts:
+            path = f"parts/{feather}/{stem}"
+            views.append(f'[<img src="{path}.svg" height="118" alt="Feather RP2040, {label}">]({path}.stl)')
+        lines.append("| " + " | ".join(views) + " |")
+    lines += [
+        "| Attach the plate on any of its four sides. | Keep the long edges clear for neighbouring boards. "
+        "| Mount the board along a rail or panel edge. |", "",
+        "Some boards also have wire-adapter versions with extra holes for securing wires.", "",
+        "**Design your own holder.** Pick a board in the designer, enter your own dimensions and hole positions, "
+        "or load a KiCad PCB. Preview the result and export STL or OpenSCAD in your browser. "
+        "To work offline, [download the designer](standalone/index.html?raw=true) and open the saved [HTML file](standalone/index.html) locally.", "",
+        "> [!NOTE]",
+        "> This is an AI-generated repository, written mainly for other AIs to work with. "
+        "You can use the print files directly or ask your own AI to adapt the designs. "
+        "The [build instructions](BUILD_HOLDERS.md) and [configuration](config_breakout.yaml) let you regenerate the catalogue without AI. "
+        "Check the mounting holes against your board revision before printing.", "",
+        f"Of the {len(parts)} OOMP board records, [{len(parts) - ready} still need a usable mounting pattern](#boards-awaiting-usable-mounting-geometry).", "",
+    ]
+    return lines
+
+
+def main(**kwargs):
+    project_root = Path(kwargs["project_root"])
+    board_repository = Path(kwargs["board_repository"])
+    parts = kwargs["parts"]
     board_base = kwargs["board_parts_url"].rsplit("/", 1)[0]
+    lines = catalogue_intro(**kwargs)
     guides = []
     for slug, title in (("all", "All boards"), ("adafruit", "Adafruit"), ("sparkfun", "SparkFun"),
                         ("assets", "Board asset coverage")):
@@ -80,12 +130,6 @@ def main(**kwargs):
             guides.append(f"[{title}]({board_base}/navigation/{slug}/)")
     if guides:
         lines += [" · ".join(guides), ""]
-    example = next((part for part in parts if part["styles"] and part.get("preview_file")), None)
-    if example:
-        directory = "parts/" + quote(example["id"], safe="") + "/"
-        name = md_text(value=example["board_name"])
-        lines += [f'[<img src="{directory}{example["preview_file"]}" width="400" alt="{name} board">]({directory})',
-                  "", f"[{name} holder layouts]({directory})", ""]
     for available, heading in ((True, "Boards with holders"), (False, "Boards awaiting usable mounting geometry")):
         lines += [f"## {heading}", "", "| Board | Holder record |", "| --- | --- |"]
         for part in parts:
