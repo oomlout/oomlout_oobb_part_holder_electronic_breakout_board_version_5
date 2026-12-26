@@ -11,6 +11,22 @@ board_preview:
   file: parts/electronic_breakout_interface_gpio_expander_16_bit_mcp23017_stemma_qt_adafruit_5346/board/board.webp
   caption: Bare PCB · Blender render of the archived board outline, drills, front copper and silkscreen. Colours
     are illustrative.
+mounting_evidence:
+  source: source/mounting.yaml
+  sha256: 37e602465a4f057b774032bc6dd62a11d1b1a560b8312e388078d566b77ab70d
+  drills:
+  - x_mm: -19.05
+    y_mm: 6.35
+    diameter_mm: 2.5
+  - x_mm: 19.05
+    y_mm: 6.35
+    diameter_mm: 2.5
+  - x_mm: -19.05
+    y_mm: -6.35
+    diameter_mm: 2.5
+  - x_mm: 19.05
+    y_mm: -6.35
+    diameter_mm: 2.5
 styles:
 - family: mounting_plate_default
   layout: full_wrap

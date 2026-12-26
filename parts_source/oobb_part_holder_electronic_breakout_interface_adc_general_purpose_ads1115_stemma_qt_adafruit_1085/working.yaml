@@ -11,6 +11,22 @@ board_preview:
   file: parts/electronic_breakout_interface_adc_general_purpose_ads1115_stemma_qt_adafruit_1085/board/board.webp
   caption: Bare PCB · Blender render of the archived board outline, drills, front copper and silkscreen. Colours
     are illustrative.
+mounting_evidence:
+  source: source/mounting.yaml
+  sha256: f645f4bf5b46254d20ff7c92ff08340d02a4e0dc37ec7c4d567cc1fd45eaca43
+  drills:
+  - x_mm: -10.16
+    y_mm: 6.35
+    diameter_mm: 2.5
+  - x_mm: 10.16
+    y_mm: 6.35
+    diameter_mm: 2.5
+  - x_mm: -10.16
+    y_mm: -6.35
+    diameter_mm: 2.5
+  - x_mm: 10.16
+    y_mm: -6.35
+    diameter_mm: 2.5
 styles:
 - family: mounting_plate_default
   layout: full_wrap

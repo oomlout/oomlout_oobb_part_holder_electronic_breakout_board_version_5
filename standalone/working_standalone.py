@@ -17,12 +17,23 @@ def catalogue_entry(**kwargs):
     for (x, y), name in zip(points, sizes, strict=True):
         holes.append([x, y, float(name[1:].replace("_", "."))])
     width, height = part["board_size_mm"]
+    evidence = part.get("mounting_evidence") or {}
+    styles = []
+    for style in part["styles"]:
+        styles.append(dict(stem=style["stem"],layout=style["layout"],wire=style["parameters"]["wire_adapter"]))
+    board_url = part.get("oomp_board_url", "")
+    evidence_url = board_url
+    if board_url and evidence.get("source"):
+        evidence_url = board_url.replace("/tree/main/", "/blob/main/") + "/" + evidence["source"]
     return {
         "id": part["board_id"],
         "name": part["board_name"].removeprefix("Electronic Breakout "),
         "size": [params.get("breakout_pcb_width", width), params.get("breakout_pcb_height", height)],
         "status": part["mounting_hole_status"],
         "holes": holes,
+        "styles": styles,
+        "evidence": evidence_url,
+        "holder": part.get("holder_url",""),
         "options": {key: params[key] for key in (
             "breakout_pcb_width_extra", "breakout_pcb_height_extra", "shift_wire_hole_x",
             "shift_wire_hole_y", "mounting_lift", "depth") if key in params},

@@ -11,4 +11,7 @@ board_preview:
   file: parts/electronic_breakout_microcontroller_rp2040_xiao_without_headers_17_8_mm_width_21_mm_height_seeed_studio_102010428/board/board.webp
   caption: Bare PCB · Blender render of the archived board outline, drills, front copper and silkscreen. Colours
     are illustrative.
+mounting_evidence:
+  source: source/mounting.yaml
+  sha256: 72f01893fbd10c15207f9389f433d33fce11ac7e922d2f6f50d2943556da0d77
 styles: []

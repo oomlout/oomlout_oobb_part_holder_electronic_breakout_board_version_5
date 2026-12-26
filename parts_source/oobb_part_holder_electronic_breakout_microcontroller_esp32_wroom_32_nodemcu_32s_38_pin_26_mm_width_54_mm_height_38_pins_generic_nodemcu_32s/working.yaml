@@ -10,4 +10,5 @@ mounting_geometry_ready: null
 board_preview:
   file: parts/electronic_breakout_microcontroller_esp32_wroom_32_nodemcu_32s_38_pin_26_mm_width_54_mm_height_38_pins_generic_nodemcu_32s/working_svg.svg
   caption: Catalogue top view · board envelope and available pin-position evidence.
+mounting_evidence: {}
 styles: []

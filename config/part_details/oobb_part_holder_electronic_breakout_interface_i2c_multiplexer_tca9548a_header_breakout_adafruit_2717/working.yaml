@@ -1,0 +1,8 @@
+id: oobb_part_holder_electronic_breakout_interface_i2c_multiplexer_tca9548a_header_breakout_adafruit_2717
+board_id: electronic_breakout_interface_i2c_multiplexer_tca9548a_header_breakout_adafruit_2717
+layouts:
+- full_wrap
+- short_sides
+- long_side
+include_declared_wire_adapter: true
+parameters: {}

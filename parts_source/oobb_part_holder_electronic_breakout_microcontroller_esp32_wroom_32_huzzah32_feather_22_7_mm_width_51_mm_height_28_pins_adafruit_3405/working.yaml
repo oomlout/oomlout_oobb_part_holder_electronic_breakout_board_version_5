@@ -11,6 +11,20 @@ board_preview:
   file: parts/electronic_breakout_microcontroller_esp32_wroom_32_huzzah32_feather_22_7_mm_width_51_mm_height_28_pins_adafruit_3405/board/board.webp
   caption: Bare PCB · Blender render of the archived board outline, drills, front copper and silkscreen. Colours
     are illustrative.
+mounting_evidence:
+  drills:
+  - x_mm: -9.5885
+    y_mm: -22.86
+    diameter_mm: 2.2
+  - x_mm: 9.525
+    y_mm: -22.86
+    diameter_mm: 2.2
+  - x_mm: 8.89
+    y_mm: 22.86
+    diameter_mm: 2.5
+  - x_mm: -8.89
+    y_mm: 22.86
+    diameter_mm: 2.5
 styles:
 - family: mounting_plate_default
   layout: full_wrap

@@ -1,0 +1,8 @@
+id: oobb_part_holder_electronic_breakout_microcontroller_rp2040_zero_with_headers_18_mm_width_23_5_mm_height_20_pin_waveshare_rp2040_zero_m
+board_id: electronic_breakout_microcontroller_rp2040_zero_with_headers_18_mm_width_23_5_mm_height_20_pin_waveshare_rp2040_zero_m
+layouts:
+- full_wrap
+- short_sides
+- long_side
+include_declared_wire_adapter: true
+parameters: {}

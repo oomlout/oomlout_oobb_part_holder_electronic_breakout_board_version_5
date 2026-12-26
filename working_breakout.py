@@ -132,6 +132,7 @@ def prune_outputs(**kwargs):
             board_page = board_repository / "parts" / old["board_id"] / "README.md"
             update_section(path=board_page, section="oobb-breakout-holder", remove=True)
             update_section(path=folder / "README.md", section="breakout-holder", remove=True)
+            update_section(path=folder / "README_AI.md", section="holder-inputs", remove=True)
             materialized = folder / "working.yaml"
             if materialized.exists() and read_yaml(path=materialized).get("generator") == GENERATOR:
                 materialized.unlink()

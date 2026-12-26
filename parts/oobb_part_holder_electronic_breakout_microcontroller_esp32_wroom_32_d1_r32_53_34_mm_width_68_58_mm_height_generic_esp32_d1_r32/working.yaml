@@ -10,6 +10,7 @@ mounting_geometry_ready: null
 board_preview:
   file: parts/electronic_breakout_microcontroller_esp32_wroom_32_d1_r32_53_34_mm_width_68_58_mm_height_generic_esp32_d1_r32/working_svg.svg
   caption: Catalogue top view · board envelope and available pin-position evidence.
+mounting_evidence: {}
 styles: []
 name_proper: Generic ESP32 D1 R32 (SDK aliases) holder
 taxonomy_1: oobb

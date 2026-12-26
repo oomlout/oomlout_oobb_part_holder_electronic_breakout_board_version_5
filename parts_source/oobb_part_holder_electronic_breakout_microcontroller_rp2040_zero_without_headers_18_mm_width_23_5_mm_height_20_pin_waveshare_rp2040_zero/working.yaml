@@ -12,4 +12,5 @@ board_preview:
   file: parts/electronic_breakout_microcontroller_rp2040_zero_without_headers_18_mm_width_23_5_mm_height_waveshare_rp2040_zero/board/assembly_rp2040_zero.webp
   caption: Waveshare RP2040-Zero · Blender view of the manufacturer's STEP model, with the header population supplied
     in that model.
+mounting_evidence: {}
 styles: []

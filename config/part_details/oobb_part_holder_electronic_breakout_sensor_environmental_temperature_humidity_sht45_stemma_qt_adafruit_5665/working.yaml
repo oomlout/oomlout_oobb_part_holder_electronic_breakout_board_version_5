@@ -1,0 +1,8 @@
+id: oobb_part_holder_electronic_breakout_sensor_environmental_temperature_humidity_sht45_stemma_qt_adafruit_5665
+board_id: electronic_breakout_sensor_environmental_temperature_humidity_sht45_stemma_qt_adafruit_5665
+layouts:
+- full_wrap
+- short_sides
+- long_side
+include_declared_wire_adapter: true
+parameters: {}

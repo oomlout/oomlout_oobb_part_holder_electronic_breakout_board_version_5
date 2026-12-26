@@ -1,0 +1,8 @@
+id: oobb_part_holder_electronic_breakout_microcontroller_esp32_s_esp32_cam_16_pin_27_mm_width_40_5_mm_height_16_pins_ai_thinker_esp32_cam
+board_id: electronic_breakout_microcontroller_esp32_s_esp32_cam_16_pin_27_mm_width_40_5_mm_height_16_pins_ai_thinker_esp32_cam
+layouts:
+- full_wrap
+- short_sides
+- long_side
+include_declared_wire_adapter: true
+parameters: {}

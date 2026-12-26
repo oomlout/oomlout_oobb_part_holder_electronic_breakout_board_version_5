@@ -10,4 +10,7 @@ mounting_geometry_ready: false
 board_preview:
   file: parts/electronic_breakout_microcontroller_esp32_c6_mini_1_n4_devkitm_1_30_pin_25_4_mm_width_53_65_mm_height_30_pins_espressif_esp32_c6_devkitm_1_n4/working_svg.svg
   caption: Catalogue top view · board envelope and available pin-position evidence.
+mounting_evidence:
+  source: source/mounting.yaml
+  sha256: a97c987a7d11788363392887d56e9d7afc8ebf7c9381e88a2cc4a6e9fbf9d9e1
 styles: []

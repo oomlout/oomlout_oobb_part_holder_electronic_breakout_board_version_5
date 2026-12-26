@@ -10,4 +10,7 @@ mounting_geometry_ready: false
 board_preview:
   file: parts/electronic_breakout_microcontroller_esp32_c3_wroom_02_devkitc_02_30_pin_38_9_mm_width_25_4_mm_height_30_pins_espressif_esp32_c3_devkitc_02/working_svg.svg
   caption: Catalogue top view · board envelope and available pin-position evidence.
+mounting_evidence:
+  source: source/mounting.yaml
+  sha256: 9c73f2b2f60634c74279fb99c1cfa283b3ddc5786e283fe6e7b2dd933f841d18
 styles: []

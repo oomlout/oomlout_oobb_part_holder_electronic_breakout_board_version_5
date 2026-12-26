@@ -1,0 +1,8 @@
+id: oobb_part_holder_electronic_breakout_microcontroller_esp32_c6_mini_1_n4_devkitm_1_30_pin_25_4_mm_width_53_65_mm_height_30_pins_espressif_esp32_c6_devkitm_1_n4
+board_id: electronic_breakout_microcontroller_esp32_c6_mini_1_n4_devkitm_1_30_pin_25_4_mm_width_53_65_mm_height_30_pins_espressif_esp32_c6_devkitm_1_n4
+layouts:
+- full_wrap
+- short_sides
+- long_side
+include_declared_wire_adapter: true
+parameters: {}

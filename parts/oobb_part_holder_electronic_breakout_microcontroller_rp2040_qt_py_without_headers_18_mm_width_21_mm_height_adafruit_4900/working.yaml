@@ -11,6 +11,9 @@ board_preview:
   file: parts/electronic_breakout_microcontroller_rp2040_qt_py_without_headers_18_mm_width_21_mm_height_adafruit_4900/board/board.webp
   caption: Bare PCB · Blender render of the archived board outline, drills, front copper and silkscreen. Colours
     are illustrative.
+mounting_evidence:
+  source: source/mounting.yaml
+  sha256: 1a3a399c0d553a7f2ec0f3406feac6e6d5618d4220183c38aa8ec2f8662264a0
 styles: []
 name_proper: Adafruit QT Py RP2040 holder
 taxonomy_1: oobb

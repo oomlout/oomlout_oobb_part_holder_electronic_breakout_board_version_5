@@ -10,6 +10,11 @@ mounting_geometry_ready: null
 board_preview:
   file: parts/electronic_breakout_microcontroller_esp32_c3_m5stamp_c3u_20_mm_width_34_mm_height_m5stack_stamp_c3u/source/reference/dimensions.webp
   caption: Manufacturer reference drawing for this board family.
+mounting_evidence:
+  drills:
+  - x_mm: 0
+    y_mm: -2
+    diameter_mm: 2.1
 styles:
 - family: mounting_plate_default
   layout: full_wrap

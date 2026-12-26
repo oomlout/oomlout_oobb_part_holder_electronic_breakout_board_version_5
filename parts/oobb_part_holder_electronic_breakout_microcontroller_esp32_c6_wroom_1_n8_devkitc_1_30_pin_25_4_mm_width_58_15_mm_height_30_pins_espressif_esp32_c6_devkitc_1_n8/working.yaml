@@ -10,6 +10,9 @@ mounting_geometry_ready: false
 board_preview:
   file: parts/electronic_breakout_microcontroller_esp32_c6_wroom_1_n8_devkitc_1_30_pin_25_4_mm_width_58_15_mm_height_30_pins_espressif_esp32_c6_devkitc_1_n8/working_svg.svg
   caption: Catalogue top view · board envelope and available pin-position evidence.
+mounting_evidence:
+  source: source/mounting.yaml
+  sha256: cbca8b317c2ba2dc4da3c4057980412ead96de332b68ddae2fc54226f609ad2f
 styles: []
 name_proper: Espressif ESP32-C6 DevKitC-1 N8 (32 contacts) holder
 taxonomy_1: oobb

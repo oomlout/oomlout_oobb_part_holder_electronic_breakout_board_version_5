@@ -10,6 +10,7 @@ mounting_geometry_ready: null
 board_preview:
   file: parts/electronic_breakout_microcontroller_esp32_c3fh4_lolin_c3_mini_25_4_mm_width_34_3_mm_height_wemos_lolin_c3_mini/working_svg.svg
   caption: Catalogue top view · board envelope and available pin-position evidence.
+mounting_evidence: {}
 styles: []
 name_proper: LOLIN C3 Mini v2.1 holder
 taxonomy_1: oobb

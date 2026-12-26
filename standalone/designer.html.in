@@ -43,6 +43,10 @@
           <div id="list" role="listbox" aria-label="Matching boards" hidden></div>
         </div>
         <div id="boardInfo" class="hint"></div>
+        <div id="recordLinks" class="hint">
+          <a id="evidence" target="_blank" rel="noopener">OOMP mounting record</a>
+          <a id="holderRecord" target="_blank" rel="noopener">Holder files and fit notes</a>
+        </div>
       </div>
       <div id="kicad" hidden>
         <label for="file" class="drop" id="drop">Choose or drop a .kicad_pcb file<input type="file" id="file" accept=".kicad_pcb"></label>

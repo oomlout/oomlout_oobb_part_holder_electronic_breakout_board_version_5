@@ -11,6 +11,16 @@ board_preview:
   file: parts/electronic_breakout_sensor_motion_accelerometer_mma8451_header_breakout_adafruit_2019/board/board.webp
   caption: Bare PCB · Blender render of the archived board outline, drills, front copper and silkscreen. Colours
     are illustrative.
+mounting_evidence:
+  source: source/mounting.yaml
+  sha256: cba08c724a3a1747ac4dc94381ab70bc4ca72c614be0d94757cf4b518ae27aae
+  drills:
+  - x_mm: -7.62
+    y_mm: 6.35
+    diameter_mm: 2.5
+  - x_mm: 7.62
+    y_mm: 6.35
+    diameter_mm: 2.5
 styles:
 - family: mounting_plate_default
   layout: full_wrap

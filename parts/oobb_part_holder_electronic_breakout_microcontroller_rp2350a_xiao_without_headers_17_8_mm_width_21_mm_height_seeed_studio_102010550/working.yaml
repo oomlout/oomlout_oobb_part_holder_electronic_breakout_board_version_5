@@ -11,6 +11,9 @@ board_preview:
   file: parts/electronic_breakout_microcontroller_rp2350a_xiao_without_headers_17_8_mm_width_21_mm_height_seeed_studio_102010550/board/board.webp
   caption: Bare PCB · Blender render of the archived board outline, drills, front copper and silkscreen. Colours
     are illustrative.
+mounting_evidence:
+  source: source/mounting.yaml
+  sha256: 30c2e65f494e373fd8db5686ec898560dd1d7987408eb8df25fc18392dcc5cb8
 styles: []
 name_proper: Seeed Studio XIAO RP2350 holder
 taxonomy_1: oobb

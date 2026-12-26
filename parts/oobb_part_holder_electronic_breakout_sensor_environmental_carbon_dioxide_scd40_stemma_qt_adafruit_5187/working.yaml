@@ -11,6 +11,22 @@ board_preview:
   file: parts/electronic_breakout_sensor_environmental_carbon_dioxide_scd40_stemma_qt_adafruit_5187/board/board.webp
   caption: Bare PCB · Blender render of the archived board outline, drills, front copper and silkscreen. Colours
     are illustrative.
+mounting_evidence:
+  source: source/mounting.yaml
+  sha256: cb8de8f39d02255fdefe969dedcac028e6d5928b04e0fd135e66f1adc44e74cc
+  drills:
+  - x_mm: -10.16
+    y_mm: 8.89
+    diameter_mm: 3.0
+  - x_mm: 10.16
+    y_mm: 8.89
+    diameter_mm: 3.0
+  - x_mm: -10.16
+    y_mm: -8.89
+    diameter_mm: 3.0
+  - x_mm: 10.16
+    y_mm: -8.89
+    diameter_mm: 3.0
 styles:
 - family: mounting_plate_default
   layout: full_wrap

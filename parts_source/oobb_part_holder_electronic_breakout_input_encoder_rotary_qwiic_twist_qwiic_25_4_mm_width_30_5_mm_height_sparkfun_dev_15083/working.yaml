@@ -11,6 +11,22 @@ board_preview:
   file: parts/electronic_breakout_input_encoder_rotary_qwiic_twist_qwiic_25_4_mm_width_30_5_mm_height_sparkfun_dev_15083/board/board.webp
   caption: Bare PCB · Blender render of the archived board outline, drills, front copper and silkscreen. Colours
     are illustrative.
+mounting_evidence:
+  source: source/mounting.yaml
+  sha256: dc195b9d1e0425625ae5b45c4b34383c3c5d22ef2c47459dfabbe2c820147505
+  drills:
+  - x_mm: -10.16
+    y_mm: -12.7
+    diameter_mm: 3.302
+  - x_mm: -10.16
+    y_mm: 12.7
+    diameter_mm: 3.302
+  - x_mm: 10.16
+    y_mm: -12.7
+    diameter_mm: 3.302
+  - x_mm: 10.16
+    y_mm: 12.7
+    diameter_mm: 3.302
 styles:
 - family: mounting_plate_default
   layout: full_wrap

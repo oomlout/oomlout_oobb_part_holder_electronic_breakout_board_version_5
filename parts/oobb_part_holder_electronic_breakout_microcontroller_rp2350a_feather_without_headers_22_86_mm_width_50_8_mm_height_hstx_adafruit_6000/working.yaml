@@ -11,6 +11,22 @@ board_preview:
   file: parts/electronic_breakout_microcontroller_rp2350a_feather_without_headers_22_86_mm_width_50_8_mm_height_hstx_adafruit_6000/board/board.webp
   caption: Bare PCB · Blender render of the archived board outline, drills, front copper and silkscreen. Colours
     are illustrative.
+mounting_evidence:
+  source: source/mounting.yaml
+  sha256: cbdff2697ecf5171347bb0cd29c2c61868bc1dd2ff27c1c4ac22cc6aceb16236
+  drills:
+  - x_mm: 8.89
+    y_mm: -22.86
+    diameter_mm: 2.54
+  - x_mm: -8.89
+    y_mm: -22.86
+    diameter_mm: 2.54
+  - x_mm: 8.89
+    y_mm: 22.86
+    diameter_mm: 2.5
+  - x_mm: -8.89
+    y_mm: 22.86
+    diameter_mm: 2.5
 styles:
 - family: mounting_plate_default
   layout: full_wrap

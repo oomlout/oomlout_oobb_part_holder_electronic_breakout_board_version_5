@@ -11,6 +11,22 @@ board_preview:
   file: parts/electronic_breakout_interface_dac_voltage_output_mcp4725_stemma_qt_adafruit_935/board/board.webp
   caption: Bare PCB · Blender render of the archived board outline, drills, front copper and silkscreen. Colours
     are illustrative.
+mounting_evidence:
+  source: source/mounting.yaml
+  sha256: 099377c0f524387735128b04f7e6c9e461bce5366d529d5ab49b3b59b899f276
+  drills:
+  - x_mm: -10.16
+    y_mm: 6.35
+    diameter_mm: 2.5
+  - x_mm: 10.16
+    y_mm: 6.35
+    diameter_mm: 2.5
+  - x_mm: -10.16
+    y_mm: -6.35
+    diameter_mm: 2.5
+  - x_mm: 10.16
+    y_mm: -6.35
+    diameter_mm: 2.5
 styles:
 - family: mounting_plate_default
   layout: full_wrap

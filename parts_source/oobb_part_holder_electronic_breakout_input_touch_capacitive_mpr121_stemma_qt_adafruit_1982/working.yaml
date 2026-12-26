@@ -11,6 +11,16 @@ board_preview:
   file: parts/electronic_breakout_input_touch_capacitive_mpr121_stemma_qt_adafruit_1982/board/board.webp
   caption: Bare PCB · Blender render of the archived board outline, drills, front copper and silkscreen. Colours
     are illustrative.
+mounting_evidence:
+  source: source/mounting.yaml
+  sha256: da025d9d7b0a2eba184e84bc3d66c93af02220d735999e91420ca2b2e9ac8c63
+  drills:
+  - x_mm: -13.97
+    y_mm: -6.9215
+    diameter_mm: 2.5
+  - x_mm: 13.97
+    y_mm: -6.9215
+    diameter_mm: 2.5
 styles:
 - family: mounting_plate_default
   layout: full_wrap

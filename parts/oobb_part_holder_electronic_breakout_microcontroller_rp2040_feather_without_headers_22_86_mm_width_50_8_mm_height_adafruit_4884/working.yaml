@@ -11,6 +11,22 @@ board_preview:
   file: parts/electronic_breakout_microcontroller_rp2040_feather_without_headers_22_86_mm_width_50_8_mm_height_adafruit_4884/board/board.webp
   caption: Bare PCB · Blender render of the archived board outline, drills, front copper and silkscreen. Colours
     are illustrative.
+mounting_evidence:
+  source: source/mounting.yaml
+  sha256: 682a20915710a1f9d8ddd9fc83944ee25ddd222575f146fd2b8d31c6e4dd6b86
+  drills:
+  - x_mm: 8.89
+    y_mm: -22.86
+    diameter_mm: 2.54
+  - x_mm: -8.89
+    y_mm: -22.86
+    diameter_mm: 2.54
+  - x_mm: 8.89
+    y_mm: 22.86
+    diameter_mm: 2.5
+  - x_mm: -8.89
+    y_mm: 22.86
+    diameter_mm: 2.5
 styles:
 - family: mounting_plate_default
   layout: full_wrap

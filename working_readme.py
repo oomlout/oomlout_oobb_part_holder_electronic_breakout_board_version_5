@@ -4,6 +4,7 @@ from pathlib import Path
 from urllib.parse import quote
 
 from working_breakout import update_section
+import working_mounting as mounting
 
 
 def md_text(**kwargs):
@@ -28,12 +29,16 @@ def status_text(**kwargs):
 def holder_page(**kwargs):
     part = kwargs["part"]
     folder = Path(kwargs.get("folder", "."))
+    designer_url = kwargs.get("designer_url")
     from components.oobb_holder_electronic_breakout.layouts import LABELS
     from components.oobb_holder_electronic_breakout.variants import FAMILIES
     from working_presentation import image_name
 
     title = md_text(value=part["board_name"])
     lines = [f"# {title} holder", "", f"[OOMP board page]({part['oomp_board_url']}) · [Holder catalogue](../../README.md) · [Holder dimensions and parameters](working.yaml)", ""]
+    lines += [mounting.evidence(part=part), ""]
+    if designer_url:
+        lines += [f"[Open this board in the designer]({mounting.designer(part=part, designer_url=designer_url)})", ""]
     if part.get("preview_file"):
         picture = part["preview_file"]
         caption = md_text(value=part["board_preview"]["caption"])
@@ -44,7 +49,12 @@ def holder_page(**kwargs):
     if not part["styles"]:
         lines.append(status_text(part=part))
         return "\n".join(lines)
-    lines += ["## Holder styles", "", "Choose a holder layout for the board.", "",
+    if part["mounting_hole_status"] == "not_recorded":
+        lines += ["The source lists screw positions without a verification status. Measure your board before printing.", ""]
+    lines += ["## Holder styles", "", "Print one layout. Each plate is a complete holder.", ""]
+    if (folder / "working.3mf").is_file():
+        lines += ["[Download all layouts as separate plates in one 3MF](working.3mf)", ""]
+    lines += [
               "| Preview | Holder | Layout | Files |", "| --- | --- | --- | --- |"]
     for style in part["styles"]:
         stem = style["stem"]
@@ -54,7 +64,13 @@ def holder_page(**kwargs):
         files = f"[OpenSCAD]({stem}.scad)"
         if (folder / (stem + ".stl")).is_file():
             files += f" · [STL]({stem}.stl)"
+        if (folder / (stem + ".svg")).is_file():
+            files += f" · [Drawing]({stem}.svg)"
+        if designer_url:
+            url = mounting.designer(part=part, style=style, designer_url=designer_url)
+            files += f" · [Designer]({url})"
         lines.append(f'| [<img src="{preview}" width="116" alt="{family}, {layout}">](./) | {family} | {layout} | {files} |')
+    lines += ["", *mounting.instructions(part=part)]
     return "\n".join(lines)
 
 
@@ -69,7 +85,7 @@ def catalogue_intro(**kwargs):
         "# OOBB breakout-board holders", "",
         "Mount a breakout board on the 15 mm OOBB grid with a single 3D print. "
         "The raised posts match the screw holes on your PCB. The holes around the edge attach the holder to your build.", "",
-        live_link + "**[Find your board](#boards-with-holders)** · **[Browse print projects](output/main/README.md)**", "",
+        live_link + "**[Find your board](#boards-with-holders)** · **[Browse print projects](output/main/README.md)** · **[Mounting data (CSV)](mounting.csv)**", "",
     ]
     splash = "presentation/holders.png"
     feather = "oobb_part_holder_electronic_breakout_microcontroller_rp2040_feather_without_headers_22_86_mm_width_50_8_mm_height_adafruit_4884"
@@ -123,6 +139,7 @@ def main(**kwargs):
     parts = kwargs["parts"]
     board_base = kwargs["board_parts_url"].rsplit("/", 1)[0]
     lines = catalogue_intro(**kwargs)
+    mounting.publish(**kwargs)
     guides = []
     for slug, title in (("all", "All boards"), ("adafruit", "Adafruit"), ("sparkfun", "SparkFun"),
                         ("assets", "Board asset coverage")):
@@ -142,7 +159,8 @@ def main(**kwargs):
         lines.append("")
     for part in parts:
         folder = project_root / "parts" / part["id"]
-        update_section(path=folder/"README.md", section="breakout-holder", body=holder_page(part=part, folder=folder))
+        body = holder_page(part=part, folder=folder, designer_url=kwargs.get("designer_url"))
+        update_section(path=folder/"README.md", section="breakout-holder", body=body)
         if kwargs.get("update_backlinks", True):
             label = "OOBB holder layouts and CAD" if part["styles"] else "OOBB holder status"
             backlink = f"## OOBB holder\n\n[{label}]({part['holder_url']}) · " + status_text(part=part)

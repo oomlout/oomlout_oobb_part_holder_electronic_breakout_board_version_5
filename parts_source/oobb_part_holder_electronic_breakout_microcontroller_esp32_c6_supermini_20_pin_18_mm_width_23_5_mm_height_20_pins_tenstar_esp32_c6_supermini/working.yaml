@@ -10,4 +10,5 @@ mounting_geometry_ready: null
 board_preview:
   file: parts/electronic_breakout_microcontroller_esp32_c6_supermini_20_pin_18_mm_width_23_5_mm_height_20_pins_tenstar_esp32_c6_supermini/working_svg.svg
   caption: Catalogue top view · board envelope and available pin-position evidence.
+mounting_evidence: {}
 styles: []

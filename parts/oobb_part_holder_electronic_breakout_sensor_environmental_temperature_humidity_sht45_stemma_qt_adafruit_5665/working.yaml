@@ -11,6 +11,22 @@ board_preview:
   file: parts/electronic_breakout_sensor_environmental_temperature_humidity_sht45_stemma_qt_adafruit_5665/board/board.webp
   caption: Bare PCB · Blender render of the archived board outline, drills, front copper and silkscreen. Colours
     are illustrative.
+mounting_evidence:
+  source: source/mounting.yaml
+  sha256: bfc5ac7d29a1dbb27fa502c423ed87160cd0a6767d5aa3319629799c6e299b0e
+  drills:
+  - x_mm: -10.16
+    y_mm: 6.35
+    diameter_mm: 2.5
+  - x_mm: 10.16
+    y_mm: 6.35
+    diameter_mm: 2.5
+  - x_mm: -10.16
+    y_mm: -6.35
+    diameter_mm: 2.5
+  - x_mm: 10.16
+    y_mm: -6.35
+    diameter_mm: 2.5
 styles:
 - family: mounting_plate_default
   layout: full_wrap

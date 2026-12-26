@@ -11,6 +11,22 @@ board_preview:
   file: parts/electronic_breakout_sensor_motion_accelerometer_adxl343_stemma_qt_adafruit_4097/board/board.webp
   caption: Bare PCB · Blender render of the archived board outline, drills, front copper and silkscreen. Colours
     are illustrative.
+mounting_evidence:
+  source: source/mounting.yaml
+  sha256: fcb1df9c9165971f67cef4edcd5fb6de4b8b7715e756aa516563d037ad7fe8fa
+  drills:
+  - x_mm: -10.16
+    y_mm: 6.35
+    diameter_mm: 2.5
+  - x_mm: 10.16
+    y_mm: 6.35
+    diameter_mm: 2.5
+  - x_mm: -10.16
+    y_mm: -6.35
+    diameter_mm: 2.5
+  - x_mm: 10.16
+    y_mm: -6.35
+    diameter_mm: 2.5
 styles:
 - family: mounting_plate_default
   layout: full_wrap

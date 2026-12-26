@@ -11,6 +11,22 @@ board_preview:
   file: parts/electronic_breakout_output_display_oled_ssd1306_128x64_1_3_inch_stemma_qt_35_6_mm_width_33_mm_height_adafruit_938/board/board.webp
   caption: Bare PCB · Blender render of the archived board outline, drills, front copper and silkscreen. Colours
     are illustrative.
+mounting_evidence:
+  source: source/mounting.yaml
+  sha256: 42d0e0f1259c683d07eeb90121fbfd42e0a0d4701c8133ae6234695efcaa70af
+  drills:
+  - x_mm: -15.24
+    y_mm: 13.97
+    diameter_mm: 2.5
+  - x_mm: 15.24
+    y_mm: 13.97
+    diameter_mm: 2.5
+  - x_mm: -15.24
+    y_mm: -13.97
+    diameter_mm: 2.5
+  - x_mm: 15.24
+    y_mm: -13.97
+    diameter_mm: 2.5
 styles:
 - family: mounting_plate_default
   layout: full_wrap

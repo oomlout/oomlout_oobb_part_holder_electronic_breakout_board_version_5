@@ -1,0 +1,8 @@
+id: oobb_part_holder_electronic_breakout_interface_adc_load_cell_nau7802_qwiic_sparkfun_sen_15242
+board_id: electronic_breakout_interface_adc_load_cell_nau7802_qwiic_sparkfun_sen_15242
+layouts:
+- full_wrap
+- short_sides
+- long_side
+include_declared_wire_adapter: true
+parameters: {}

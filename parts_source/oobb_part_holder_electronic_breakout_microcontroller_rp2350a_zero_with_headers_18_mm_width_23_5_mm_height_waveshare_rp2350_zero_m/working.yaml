@@ -11,4 +11,7 @@ board_preview:
   file: parts/electronic_breakout_microcontroller_rp2350a_zero_without_headers_18_mm_width_23_5_mm_height_waveshare_rp2350_zero/board/assembly_rp2350_zero.webp
   caption: Waveshare RP2350-Zero · Blender view of the manufacturer's STEP model, with the header population supplied
     in that model.
+mounting_evidence:
+  source: source/mounting.yaml
+  sha256: 75bb9d98c83a8cf4a54fd02fd4632aabc6c6a6e08353e6a1bc8d37432bd714df
 styles: []

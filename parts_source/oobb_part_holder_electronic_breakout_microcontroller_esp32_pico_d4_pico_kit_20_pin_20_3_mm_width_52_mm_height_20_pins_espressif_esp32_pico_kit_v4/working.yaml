@@ -10,4 +10,5 @@ mounting_geometry_ready: null
 board_preview:
   file: parts/electronic_breakout_microcontroller_esp32_pico_d4_pico_kit_20_pin_20_3_mm_width_52_mm_height_20_pins_espressif_esp32_pico_kit_v4/working_svg.svg
   caption: Catalogue top view · board envelope and available pin-position evidence.
+mounting_evidence: {}
 styles: []

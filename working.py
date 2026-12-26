@@ -4,7 +4,7 @@ def main(**kwargs):
     resolution = kwargs.get("resolution", 50)
 
     from working_breakout import prune_outputs, settings
-    import working_oomp_populate
+    import working_populate
     import working_oomp
     import working_scad
     import working_holder_preview
@@ -13,7 +13,7 @@ def main(**kwargs):
     from standalone import working_standalone
 
     config = settings(**kwargs)
-    holder_ids = working_oomp_populate.populate_breakouts(**config)
+    holder_ids = working_populate.populate_breakouts(**config)
     parts = working_oomp.materialize_breakouts(holder_ids=holder_ids, **config)
     working_standalone.main(parts=parts, **config)
     working_scad.build_breakouts(parts=parts, resolution=resolution, **config)

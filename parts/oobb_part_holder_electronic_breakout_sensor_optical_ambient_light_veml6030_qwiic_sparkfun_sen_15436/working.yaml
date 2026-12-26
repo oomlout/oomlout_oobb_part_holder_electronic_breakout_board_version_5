@@ -11,6 +11,22 @@ board_preview:
   file: parts/electronic_breakout_sensor_optical_ambient_light_veml6030_qwiic_sparkfun_sen_15436/board/board.webp
   caption: Bare PCB · Blender render of the archived board outline, drills, front copper and silkscreen. Colours
     are illustrative.
+mounting_evidence:
+  source: source/mounting.yaml
+  sha256: 76266b6b4ce6da8572d8fef78a9118d2abbe1b2cbd865d32b1917ab2cc158652
+  drills:
+  - x_mm: 10.16
+    y_mm: 10.16
+    diameter_mm: 3.048
+  - x_mm: -10.16
+    y_mm: 10.16
+    diameter_mm: 3.048
+  - x_mm: 10.16
+    y_mm: -10.16
+    diameter_mm: 3.048
+  - x_mm: -10.16
+    y_mm: -10.16
+    diameter_mm: 3.048
 styles:
 - family: mounting_plate_default
   layout: full_wrap

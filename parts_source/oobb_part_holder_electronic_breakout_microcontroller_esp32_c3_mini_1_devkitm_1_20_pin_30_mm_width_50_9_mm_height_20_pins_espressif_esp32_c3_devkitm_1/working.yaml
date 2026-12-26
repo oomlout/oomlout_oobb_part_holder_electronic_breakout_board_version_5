@@ -10,4 +10,7 @@ mounting_geometry_ready: false
 board_preview:
   file: parts/electronic_breakout_microcontroller_esp32_c3_mini_1_devkitm_1_20_pin_30_mm_width_50_9_mm_height_20_pins_espressif_esp32_c3_devkitm_1/working_svg.svg
   caption: Catalogue top view · board envelope and available pin-position evidence.
+mounting_evidence:
+  source: source/mounting.yaml
+  sha256: 523d2ce4f233648901666ebf87324766e13aa01e4cc6360ed4d6e7c9ec857a2c
 styles: []

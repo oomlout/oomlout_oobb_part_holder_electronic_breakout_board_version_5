@@ -11,6 +11,16 @@ board_preview:
   file: parts/electronic_breakout_interface_i2c_multiplexer_tca9548a_header_breakout_adafruit_2717/board/board.webp
   caption: Bare PCB · Blender render of the archived board outline, drills, front copper and silkscreen. Colours
     are illustrative.
+mounting_evidence:
+  source: source/mounting.yaml
+  sha256: 006508cbda33d27006211b713108192e3f2c89de5e94e4a96a325ee59ddaac56
+  drills:
+  - x_mm: 0.0
+    y_mm: -12.7
+    diameter_mm: 2.5
+  - x_mm: 0.0
+    y_mm: 12.7
+    diameter_mm: 2.5
 styles:
 - family: mounting_plate_default
   layout: full_wrap

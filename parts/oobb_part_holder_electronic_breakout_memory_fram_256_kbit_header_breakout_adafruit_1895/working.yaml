@@ -11,6 +11,16 @@ board_preview:
   file: parts/electronic_breakout_memory_fram_256_kbit_header_breakout_adafruit_1895/board/board.webp
   caption: Bare PCB · Blender render of the archived board outline, drills, front copper and silkscreen. Colours
     are illustrative.
+mounting_evidence:
+  source: source/mounting.yaml
+  sha256: d41c228a5e1cee31ad40e40b3b25615960b13793e564a117dcb083119c2bb00d
+  drills:
+  - x_mm: -7.62
+    y_mm: 5.08
+    diameter_mm: 2.5
+  - x_mm: 7.62
+    y_mm: 5.08
+    diameter_mm: 2.5
 styles:
 - family: mounting_plate_default
   layout: full_wrap

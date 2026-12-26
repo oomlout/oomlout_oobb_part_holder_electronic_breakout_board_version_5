@@ -140,7 +140,15 @@ function loadBoard(board) {
   if (source==="catalogue") {
     $("selectedBoard").textContent=board.name;
     $("selectedBoard").title=board.id;
-    $("boardInfo").textContent=holes.length?"":board.status==="no_holes"?
+    for (const [id,url] of [["evidence",board.evidence],["holderRecord",board.holder]]) {
+      const link=$(id);
+      link.hidden=!/^https?:\/\//i.test(url||"");
+      if (link.hidden) link.removeAttribute("href");
+      else link.href=url;
+    }
+    const status=board.status==="not_recorded"?"verification status not recorded":board.status.replaceAll("_"," ");
+    $("boardInfo").textContent=holes.length?
+      holes.length+" mounting points · "+status+". Check your board revision.":board.status==="no_holes"?
       "No mounting holes recorded on this board. Only enter holes if your revision has them.":
       "Mounting pattern unavailable. Enter your measured hole locations or spacing.";
   }
@@ -302,8 +310,22 @@ $("stl").onclick=()=>{
   try {download("stl",binarySTL(activeMesh));}
   catch {message("Could not write this STL. Check the dimensions or download SCAD.","SCAD only");}
 };
-press("layout",layout);
-switchSource(source);
+function openCatalogueLink() {
+  const params=new URLSearchParams(location.hash.slice(1));
+  const board=boards.find(item=>item.id===params.get("board"));
+  if (board) {
+    selected=board;
+    resetFilter();
+    const variant=board.styles.find(s=>s.stem===params.get("style"));
+    layout=variant?.layout||"full_wrap";
+    $("wire").checked=!!variant?.wire;
+    source="catalogue";
+  }
+  press("layout",layout);
+  switchSource(source);
+}
+window.addEventListener("hashchange",openCatalogueLink);
+openCatalogueLink();
 try {
   const engine=await Module({wasmBinary:Uint8Array.from(atob("{{wasm}}"),c=>c.charCodeAt(0)),locateFile:path=>path});
   engine.setup();

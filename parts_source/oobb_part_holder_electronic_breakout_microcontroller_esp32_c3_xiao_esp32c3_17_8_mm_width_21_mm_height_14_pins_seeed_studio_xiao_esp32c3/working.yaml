@@ -11,4 +11,7 @@ board_preview:
   file: parts/electronic_breakout_microcontroller_esp32_c3_xiao_esp32c3_17_8_mm_width_21_mm_height_14_pins_seeed_studio_xiao_esp32c3/board/board.webp
   caption: Bare PCB · Blender render of the archived board outline, drills, front copper and silkscreen. Colours
     are illustrative.
+mounting_evidence:
+  source: source/mounting.yaml
+  sha256: 60c0651c623c107866bd44e8d9d0cddc8386cd0891d050a1857028c6694b3655
 styles: []

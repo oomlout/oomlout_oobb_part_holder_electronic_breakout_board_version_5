@@ -1,0 +1,8 @@
+id: oobb_part_holder_electronic_breakout_sensor_electrical_current_voltage_ina219_stemma_qt_adafruit_904
+board_id: electronic_breakout_sensor_electrical_current_voltage_ina219_stemma_qt_adafruit_904
+layouts:
+- full_wrap
+- short_sides
+- long_side
+include_declared_wire_adapter: true
+parameters: {}

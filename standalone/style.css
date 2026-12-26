@@ -125,3 +125,5 @@ aside{overflow:visible;border:none}
 footer{justify-content:space-between;padding:10px 15px;font-size:13px;gap:5px}
 section{padding:16px}
 }
+#recordLinks{display:flex;gap:5px 16px;flex-wrap:wrap}
+#recordLinks a{color:var(--teal);font-weight:600;text-underline-offset:2px}

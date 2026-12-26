@@ -5,7 +5,8 @@ from unittest.mock import patch
 from xml.etree import ElementTree
 
 import action_make_all
-from working_breakout import HOLDER_PREFIX, settings, write_yaml
+from working_breakout import HOLDER_PREFIX, read_yaml, settings, write_yaml
+import action_generate_readmes
 
 
 class BreakoutCatalogueTests(unittest.TestCase):
@@ -75,6 +76,24 @@ class BreakoutCatalogueTests(unittest.TestCase):
             action_make_all.main(**options)
             self.assertEqual(first, {f: f.read_bytes() for f in base.rglob("*") if f.is_file()})
 
+            definition = project / "config/part_details" / folder.name / "working.yaml"
+            choices = read_yaml(path=definition)
+            choices.update(layouts=["full_wrap"], include_declared_wire_adapter=False,
+                           parameters={"mounting_lift": 4})
+            write_yaml(path=definition, record=choices)
+            with self.assertRaisesRegex(ValueError, "Inputs changed"):
+                action_generate_readmes.main(**options)
+            self.assertEqual(action_make_all.main(**options)["styles"], 1)
+            action_generate_readmes.main(**options)
+            notes = page.read_text(encoding="utf-8")
+            self.assertIn("lift the PCB 4 mm", notes)
+            self.assertIn("#board=mixed&style=3dpr", notes)
+            self.assertIn("M2", notes)
+            self.assertIn("M3", notes)
+            self.assertNotIn("style=working_oobb", notes)
+            self.assertIn("mixed", (project / "mounting.csv").read_text())
+            definition.write_bytes(first[definition])
+
             mounted["oobb_details"] = []
             write_yaml(path=source, record=mounted)
             model = folder / "local_model.scad"
@@ -96,6 +115,8 @@ class BreakoutCatalogueTests(unittest.TestCase):
             action_make_all.main(**options)
             self.assertNotIn('"name":"Mixed screws"', designer.read_text(encoding="utf-8"))
             self.assertEqual(page.read_text().strip(), "Holder bench notes.")
+            self.assertFalse((folder / "README_AI.md").exists())
+            self.assertTrue(definition.is_file())
             self.assertEqual(board_page.read_text().strip(), "# Bench notes\n\nMeasured on Friday.")
             self.assertTrue(model.exists())
             self.assertFalse((folder / "working.yaml").exists())

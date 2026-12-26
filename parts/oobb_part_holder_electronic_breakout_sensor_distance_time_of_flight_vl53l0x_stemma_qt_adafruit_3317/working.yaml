@@ -11,6 +11,22 @@ board_preview:
   file: parts/electronic_breakout_sensor_distance_time_of_flight_vl53l0x_stemma_qt_adafruit_3317/board/board.webp
   caption: Bare PCB · Blender render of the archived board outline, drills, front copper and silkscreen. Colours
     are illustrative.
+mounting_evidence:
+  source: source/mounting.yaml
+  sha256: 78f5bf6dd9a62b125dd99b01dab5127cb5a7b31a84adcf330ce570c23b8cdf26
+  drills:
+  - x_mm: -10.16
+    y_mm: 6.35
+    diameter_mm: 2.5
+  - x_mm: 10.16
+    y_mm: 6.35
+    diameter_mm: 2.5
+  - x_mm: -10.16
+    y_mm: -6.35
+    diameter_mm: 2.5
+  - x_mm: 10.16
+    y_mm: -6.35
+    diameter_mm: 2.5
 styles:
 - family: mounting_plate_default
   layout: full_wrap

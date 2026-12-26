@@ -11,6 +11,22 @@ board_preview:
   file: parts/electronic_breakout_output_pwm_16_channel_pca9685_16_channel_servo_driver_adafruit_815/board/board.webp
   caption: Bare PCB · Blender render of the archived board outline, drills, front copper and silkscreen. Colours
     are illustrative.
+mounting_evidence:
+  source: source/mounting.yaml
+  sha256: b43df1afc883fc42facef5c375afc98869916c30b3a865824e9945075cd998c6
+  drills:
+  - x_mm: -27.94
+    y_mm: 9.525
+    diameter_mm: 2.5
+  - x_mm: -27.94
+    y_mm: -9.525
+    diameter_mm: 2.5
+  - x_mm: 27.94
+    y_mm: 9.525
+    diameter_mm: 2.5
+  - x_mm: 27.94
+    y_mm: -9.525
+    diameter_mm: 2.5
 styles:
 - family: mounting_plate_default
   layout: full_wrap

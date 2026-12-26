@@ -11,6 +11,16 @@ board_preview:
   file: parts/electronic_breakout_sensor_motion_accelerometer_adxl345_header_breakout_sparkfun_sen_09836/board/board.webp
   caption: Bare PCB · Blender render of the archived board outline, drills, front copper and silkscreen. Colours
     are illustrative.
+mounting_evidence:
+  source: source/mounting.yaml
+  sha256: 299ebba2e6dc5cce29256f391933395db3a85a4eaf5efdfcb4f1260ba0368981
+  drills:
+  - x_mm: -7.62
+    y_mm: 5.08
+    diameter_mm: 3.302
+  - x_mm: 7.62
+    y_mm: 5.08
+    diameter_mm: 3.302
 styles:
 - family: mounting_plate_default
   layout: full_wrap

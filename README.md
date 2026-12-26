@@ -3,7 +3,7 @@
 
 Mount a breakout board on the 15 mm OOBB grid with a single 3D print. The raised posts match the screw holes on your PCB. The holes around the edge attach the holder to your build.
 
-**[Open the holder designer](https://oomlout.github.io/oomlout_oobb_part_holder_electronic_breakout_board_version_5/)** · **[Find your board](#boards-with-holders)** · **[Browse print projects](output/main/README.md)**
+**[Open the holder designer](https://oomlout.github.io/oomlout_oobb_part_holder_electronic_breakout_board_version_5/)** · **[Find your board](#boards-with-holders)** · **[Browse print projects](output/main/README.md)** · **[Mounting data (CSV)](mounting.csv)**
 
 [![Feather RP2040 on a teal plate beside an exploded view of an ADXL345, four screws and an orange holder](presentation/holders.png)](presentation/holders.png)
 
