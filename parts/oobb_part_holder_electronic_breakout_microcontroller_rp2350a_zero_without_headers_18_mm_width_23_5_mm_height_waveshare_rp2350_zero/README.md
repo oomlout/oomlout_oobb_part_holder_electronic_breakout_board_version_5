@@ -1,6 +1,10 @@
 <!-- breakout-holder:start -->
 # Waveshare RP2350-ZERO holder
 
+<!-- workshop:start -->
+[Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
+<!-- workshop:end -->
+
 [OOMP board page](https://github.com/oomlout/oomp_electronic_breakout_version_5/tree/main/parts/electronic_breakout_microcontroller_rp2350a_zero_without_headers_18_mm_width_23_5_mm_height_waveshare_rp2350_zero) · [Holder catalogue](../../README.md) · [Holder dimensions and parameters](working.yaml)
 
 Mounting evidence · [no holes](https://github.com/oomlout/oomp_electronic_breakout_version_5/blob/main/parts/electronic_breakout_microcontroller_rp2350a_zero_without_headers_18_mm_width_23_5_mm_height_waveshare_rp2350_zero/source/mounting.yaml)

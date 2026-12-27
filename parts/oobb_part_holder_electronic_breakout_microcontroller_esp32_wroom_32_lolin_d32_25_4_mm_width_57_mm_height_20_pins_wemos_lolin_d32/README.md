@@ -1,6 +1,10 @@
 <!-- breakout-holder:start -->
 # LOLIN D32 v1.0 holder
 
+<!-- workshop:start -->
+[Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
+<!-- workshop:end -->
+
 [OOMP board page](https://github.com/oomlout/oomp_electronic_breakout_version_5/tree/main/parts/electronic_breakout_microcontroller_esp32_wroom_32_lolin_d32_25_4_mm_width_57_mm_height_20_pins_wemos_lolin_d32) · [Holder catalogue](../../README.md) · [Holder dimensions and parameters](working.yaml)
 
 Mounting evidence · [partially dimensioned in manufacturer drawing](https://github.com/oomlout/oomp_electronic_breakout_version_5/tree/main/parts/electronic_breakout_microcontroller_esp32_wroom_32_lolin_d32_25_4_mm_width_57_mm_height_20_pins_wemos_lolin_d32)

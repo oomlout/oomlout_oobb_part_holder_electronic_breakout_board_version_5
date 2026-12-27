@@ -1,6 +1,10 @@
 <!-- breakout-holder:start -->
 # Adafruit HUZZAH32 ESP32 Feather (3405) holder
 
+<!-- workshop:start -->
+[Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
+<!-- workshop:end -->
+
 [OOMP board page](https://github.com/oomlout/oomp_electronic_breakout_version_5/tree/main/parts/electronic_breakout_microcontroller_esp32_wroom_32_huzzah32_feather_22_7_mm_width_51_mm_height_28_pins_adafruit_3405) · [Holder catalogue](../../README.md) · [Holder dimensions and parameters](working.yaml)
 
 Mounting evidence · [manufacturer cad](https://github.com/oomlout/oomp_electronic_breakout_version_5/tree/main/parts/electronic_breakout_microcontroller_esp32_wroom_32_huzzah32_feather_22_7_mm_width_51_mm_height_28_pins_adafruit_3405)

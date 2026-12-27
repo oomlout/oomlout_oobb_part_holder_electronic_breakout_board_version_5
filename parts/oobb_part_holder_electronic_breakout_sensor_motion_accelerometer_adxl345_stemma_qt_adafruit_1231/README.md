@@ -1,6 +1,10 @@
 <!-- breakout-holder:start -->
 # Adafruit ADXL345, STEMMA QT holder
 
+<!-- workshop:start -->
+[Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
+<!-- workshop:end -->
+
 [OOMP board page](https://github.com/oomlout/oomp_electronic_breakout_version_5/tree/main/parts/electronic_breakout_sensor_motion_accelerometer_adxl345_stemma_qt_adafruit_1231) · [Holder catalogue](../../README.md) · [Holder dimensions and parameters](working.yaml)
 
 Mounting evidence · [verified](https://github.com/oomlout/oomp_electronic_breakout_version_5/blob/main/parts/electronic_breakout_sensor_motion_accelerometer_adxl345_stemma_qt_adafruit_1231/source/mounting.yaml)

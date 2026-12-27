@@ -1,6 +1,10 @@
 <!-- breakout-holder:start -->
 # Electronic Breakout Microcontroller Rp2040 Zero 18 Mm Width 23 5 Mm Height 20 Pin Waveshare Rp2040 Zero holder
 
+<!-- workshop:start -->
+[Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
+<!-- workshop:end -->
+
 [OOMP board page](https://github.com/oomlout/oomp_electronic_breakout_version_5/tree/main/parts/electronic_breakout_microcontroller_rp2040_zero_18_mm_width_23_5_mm_height_20_pin_waveshare_rp2040_zero) · [Holder catalogue](../../README.md) · [Holder dimensions and parameters](working.yaml)
 
 Mounting evidence · [not recorded](https://github.com/oomlout/oomp_electronic_breakout_version_5/tree/main/parts/electronic_breakout_microcontroller_rp2040_zero_18_mm_width_23_5_mm_height_20_pin_waveshare_rp2040_zero)

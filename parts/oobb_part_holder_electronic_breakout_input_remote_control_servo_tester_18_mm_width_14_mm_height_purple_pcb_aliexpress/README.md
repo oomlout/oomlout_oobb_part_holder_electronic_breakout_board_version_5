@@ -1,6 +1,10 @@
 <!-- breakout-holder:start -->
 # Electronic Breakout Input Remote Control Servo Tester 18 Mm Width 14 Mm Height Purple Pcb Aliexpress holder
 
+<!-- workshop:start -->
+[Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
+<!-- workshop:end -->
+
 [OOMP board page](https://github.com/oomlout/oomp_electronic_breakout_version_5/tree/main/parts/electronic_breakout_input_remote_control_servo_tester_18_mm_width_14_mm_height_purple_pcb_aliexpress) · [Holder catalogue](../../README.md) · [Holder dimensions and parameters](working.yaml)
 
 Mounting evidence · [not recorded](https://github.com/oomlout/oomp_electronic_breakout_version_5/tree/main/parts/electronic_breakout_input_remote_control_servo_tester_18_mm_width_14_mm_height_purple_pcb_aliexpress)

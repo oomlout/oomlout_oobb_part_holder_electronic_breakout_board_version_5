@@ -1,6 +1,10 @@
 <!-- breakout-holder:start -->
 # Adafruit 1.3-inch 128x64 SSD1306 OLED, STEMMA QT holder
 
+<!-- workshop:start -->
+[Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
+<!-- workshop:end -->
+
 [OOMP board page](https://github.com/oomlout/oomp_electronic_breakout_version_5/tree/main/parts/electronic_breakout_output_display_oled_ssd1306_128x64_1_3_inch_stemma_qt_35_6_mm_width_33_mm_height_adafruit_938) · [Holder catalogue](../../README.md) · [Holder dimensions and parameters](working.yaml)
 
 Mounting evidence · [verified](https://github.com/oomlout/oomp_electronic_breakout_version_5/blob/main/parts/electronic_breakout_output_display_oled_ssd1306_128x64_1_3_inch_stemma_qt_35_6_mm_width_33_mm_height_adafruit_938/source/mounting.yaml)

@@ -1,6 +1,10 @@
 <!-- breakout-holder:start -->
 # Adafruit DS3231 RTC, STEMMA QT holder
 
+<!-- workshop:start -->
+[Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
+<!-- workshop:end -->
+
 [OOMP board page](https://github.com/oomlout/oomp_electronic_breakout_version_5/tree/main/parts/electronic_breakout_timing_rtc_temperature_compensated_ds3231_stemma_qt_adafruit_5188) · [Holder catalogue](../../README.md) · [Holder dimensions and parameters](working.yaml)
 
 Mounting evidence · [verified](https://github.com/oomlout/oomp_electronic_breakout_version_5/blob/main/parts/electronic_breakout_timing_rtc_temperature_compensated_ds3231_stemma_qt_adafruit_5188/source/mounting.yaml)

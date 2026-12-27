@@ -1,6 +1,10 @@
 <!-- breakout-holder:start -->
 # Adafruit VL53L1X, STEMMA QT holder
 
+<!-- workshop:start -->
+[Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
+<!-- workshop:end -->
+
 [OOMP board page](https://github.com/oomlout/oomp_electronic_breakout_version_5/tree/main/parts/electronic_breakout_sensor_distance_time_of_flight_vl53l1x_stemma_qt_adafruit_3967) · [Holder catalogue](../../README.md) · [Holder dimensions and parameters](working.yaml)
 
 Mounting evidence · [verified](https://github.com/oomlout/oomp_electronic_breakout_version_5/blob/main/parts/electronic_breakout_sensor_distance_time_of_flight_vl53l1x_stemma_qt_adafruit_3967/source/mounting.yaml)

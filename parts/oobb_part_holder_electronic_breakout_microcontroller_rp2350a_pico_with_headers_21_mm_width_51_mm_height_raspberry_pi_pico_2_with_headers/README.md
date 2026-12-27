@@ -1,6 +1,10 @@
 <!-- breakout-holder:start -->
 # Raspberry Pi Pico 2 With Headers holder
 
+<!-- workshop:start -->
+[Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
+<!-- workshop:end -->
+
 [OOMP board page](https://github.com/oomlout/oomp_electronic_breakout_version_5/tree/main/parts/electronic_breakout_microcontroller_rp2350a_pico_with_headers_21_mm_width_51_mm_height_raspberry_pi_pico_2_with_headers) · [Holder catalogue](../../README.md) · [Holder dimensions and parameters](working.yaml)
 
 Mounting evidence · [documented](https://github.com/oomlout/oomp_electronic_breakout_version_5/tree/main/parts/electronic_breakout_microcontroller_rp2350a_pico_with_headers_21_mm_width_51_mm_height_raspberry_pi_pico_2_with_headers)

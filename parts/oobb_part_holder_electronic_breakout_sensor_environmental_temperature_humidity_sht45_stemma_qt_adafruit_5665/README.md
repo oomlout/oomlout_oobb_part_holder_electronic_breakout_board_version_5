@@ -1,6 +1,10 @@
 <!-- breakout-holder:start -->
 # Adafruit SHT45, STEMMA QT holder
 
+<!-- workshop:start -->
+[Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
+<!-- workshop:end -->
+
 [OOMP board page](https://github.com/oomlout/oomp_electronic_breakout_version_5/tree/main/parts/electronic_breakout_sensor_environmental_temperature_humidity_sht45_stemma_qt_adafruit_5665) · [Holder catalogue](../../README.md) · [Holder dimensions and parameters](working.yaml)
 
 Mounting evidence · [verified](https://github.com/oomlout/oomp_electronic_breakout_version_5/blob/main/parts/electronic_breakout_sensor_environmental_temperature_humidity_sht45_stemma_qt_adafruit_5665/source/mounting.yaml)

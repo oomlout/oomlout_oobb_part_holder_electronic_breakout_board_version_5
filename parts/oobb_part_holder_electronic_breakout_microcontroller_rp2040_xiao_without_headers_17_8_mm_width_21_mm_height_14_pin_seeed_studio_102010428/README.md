@@ -1,6 +1,10 @@
 <!-- breakout-holder:start -->
 # Electronic Breakout Microcontroller Rp2040 Xiao Without Headers 17 8 Mm Width 21 Mm Height 14 Pin Seeed Studio 102010428 holder
 
+<!-- workshop:start -->
+[Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
+<!-- workshop:end -->
+
 [OOMP board page](https://github.com/oomlout/oomp_electronic_breakout_version_5/tree/main/parts/electronic_breakout_microcontroller_rp2040_xiao_without_headers_17_8_mm_width_21_mm_height_14_pin_seeed_studio_102010428) · [Holder catalogue](../../README.md) · [Holder dimensions and parameters](working.yaml)
 
 Mounting evidence · [not recorded](https://github.com/oomlout/oomp_electronic_breakout_version_5/tree/main/parts/electronic_breakout_microcontroller_rp2040_xiao_without_headers_17_8_mm_width_21_mm_height_14_pin_seeed_studio_102010428)

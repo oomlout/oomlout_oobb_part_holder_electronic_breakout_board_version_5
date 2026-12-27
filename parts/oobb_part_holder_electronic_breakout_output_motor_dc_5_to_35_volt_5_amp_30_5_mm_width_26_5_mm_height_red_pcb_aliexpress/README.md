@@ -1,6 +1,10 @@
 <!-- breakout-holder:start -->
 # Electronic Breakout Output Motor Dc 5 To 35 Volt 5 Amp 30 5 Mm Width 26 5 Mm Height Red Pcb Aliexpress holder
 
+<!-- workshop:start -->
+[Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
+<!-- workshop:end -->
+
 [OOMP board page](https://github.com/oomlout/oomp_electronic_breakout_version_5/tree/main/parts/electronic_breakout_output_motor_dc_5_to_35_volt_5_amp_30_5_mm_width_26_5_mm_height_red_pcb_aliexpress) · [Holder catalogue](../../README.md) · [Holder dimensions and parameters](working.yaml)
 
 Mounting evidence · [not recorded](https://github.com/oomlout/oomp_electronic_breakout_version_5/tree/main/parts/electronic_breakout_output_motor_dc_5_to_35_volt_5_amp_30_5_mm_width_26_5_mm_height_red_pcb_aliexpress)

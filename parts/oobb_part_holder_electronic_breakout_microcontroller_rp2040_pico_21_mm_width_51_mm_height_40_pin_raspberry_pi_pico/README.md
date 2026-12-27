@@ -1,6 +1,10 @@
 <!-- breakout-holder:start -->
 # Electronic Breakout Microcontroller Rp2040 Pico 21 Mm Width 51 Mm Height 40 Pin Raspberry Pi Pico holder
 
+<!-- workshop:start -->
+[Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
+<!-- workshop:end -->
+
 [OOMP board page](https://github.com/oomlout/oomp_electronic_breakout_version_5/tree/main/parts/electronic_breakout_microcontroller_rp2040_pico_21_mm_width_51_mm_height_40_pin_raspberry_pi_pico) · [Holder catalogue](../../README.md) · [Holder dimensions and parameters](working.yaml)
 
 Mounting evidence · [not recorded](https://github.com/oomlout/oomp_electronic_breakout_version_5/tree/main/parts/electronic_breakout_microcontroller_rp2040_pico_21_mm_width_51_mm_height_40_pin_raspberry_pi_pico)

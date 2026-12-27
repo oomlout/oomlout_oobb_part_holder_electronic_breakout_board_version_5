@@ -1,6 +1,10 @@
 <!-- breakout-holder:start -->
 # Espressif ESP32-S3 DevKitC-1 N8R8 v1.1 holder
 
+<!-- workshop:start -->
+[Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
+<!-- workshop:end -->
+
 [OOMP board page](https://github.com/oomlout/oomp_electronic_breakout_version_5/tree/main/parts/electronic_breakout_microcontroller_esp32_s3_wroom_1_n8r8_devkitc_1_44_pin_25_4_mm_width_62_74_mm_height_44_pins_espressif_esp32_s3_devkitc_1_n8r8) · [Holder catalogue](../../README.md) · [Holder dimensions and parameters](working.yaml)
 
 Mounting evidence · [no holes](https://github.com/oomlout/oomp_electronic_breakout_version_5/blob/main/parts/electronic_breakout_microcontroller_esp32_s3_wroom_1_n8r8_devkitc_1_44_pin_25_4_mm_width_62_74_mm_height_44_pins_espressif_esp32_s3_devkitc_1_n8r8/source/mounting.yaml)

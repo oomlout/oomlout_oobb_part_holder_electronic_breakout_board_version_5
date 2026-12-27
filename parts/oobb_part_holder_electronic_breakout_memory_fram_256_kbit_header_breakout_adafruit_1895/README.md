@@ -1,6 +1,10 @@
 <!-- breakout-holder:start -->
 # Adafruit I2C FRAM, 256 Kbit / 32 KByte holder
 
+<!-- workshop:start -->
+[Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
+<!-- workshop:end -->
+
 [OOMP board page](https://github.com/oomlout/oomp_electronic_breakout_version_5/tree/main/parts/electronic_breakout_memory_fram_256_kbit_header_breakout_adafruit_1895) · [Holder catalogue](../../README.md) · [Holder dimensions and parameters](working.yaml)
 
 Mounting evidence · [verified](https://github.com/oomlout/oomp_electronic_breakout_version_5/blob/main/parts/electronic_breakout_memory_fram_256_kbit_header_breakout_adafruit_1895/source/mounting.yaml)

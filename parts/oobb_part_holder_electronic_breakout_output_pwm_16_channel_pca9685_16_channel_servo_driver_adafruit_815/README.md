@@ -1,6 +1,10 @@
 <!-- breakout-holder:start -->
 # Adafruit PCA9685 PWM/Servo Driver holder
 
+<!-- workshop:start -->
+[Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
+<!-- workshop:end -->
+
 [OOMP board page](https://github.com/oomlout/oomp_electronic_breakout_version_5/tree/main/parts/electronic_breakout_output_pwm_16_channel_pca9685_16_channel_servo_driver_adafruit_815) · [Holder catalogue](../../README.md) · [Holder dimensions and parameters](working.yaml)
 
 Mounting evidence · [verified](https://github.com/oomlout/oomp_electronic_breakout_version_5/blob/main/parts/electronic_breakout_output_pwm_16_channel_pca9685_16_channel_servo_driver_adafruit_815/source/mounting.yaml)

@@ -1,6 +1,20 @@
 <!-- breakout-catalogue:start -->
 # OOBB breakout-board holders
 
+<!-- workshop:start -->
+Choose a breakout by its exact board number and check the mounting evidence. A record with no verified holes can still provide a useful board drawing.
+
+[Example design](parts/oobb_part_holder_electronic_breakout_input_encoder_rotary_qwiic_twist_qwiic_25_4_mm_width_30_5_mm_height_sparkfun_dev_15083/) · [Print project](parts/oobb_part_holder_electronic_breakout_input_encoder_rotary_qwiic_twist_qwiic_25_4_mm_width_30_5_mm_height_sparkfun_dev_15083/working.3mf) · [Print layout](parts/oobb_part_holder_electronic_breakout_input_encoder_rotary_qwiic_twist_qwiic_25_4_mm_width_30_5_mm_height_sparkfun_dev_15083/3dpr.stl) · [Browse sizes](navigation_oobb/)
+
+[![a rotary encoder on its holder](showcase/in-use.jpg)](showcase/workshop.blend)
+
+*The Qwiic Twist example shows the 25.4 × 30.48 mm board outline, encoder knob and cable exit. The board and knob are illustrative. Four M3 countersunk screws enter from below.* [Open the Blender scene](showcase/workshop.blend) · [Rebuild this example](README_AI.md)
+
+**Before you print** — Match the revision and drill coordinates before printing. This board uses four holes at X ±10.16 mm and Y ±12.7 mm.
+
+[OOBB system](https://github.com/oomlout/oomlout_oobb_version_5) · [OOMP hardware sources](showcase/SOURCES.md) · AI-generated CAD illustration. Check physical fit before use.
+<!-- workshop:end -->
+
 Mount a breakout board on the 15 mm OOBB grid with a single 3D print. The raised posts match the screw holes on your PCB. The holes around the edge attach the holder to your build.
 
 **[Open the holder designer](https://oomlout.github.io/oomlout_oobb_part_holder_electronic_breakout_board_version_5/)** · **[Find your board](#boards-with-holders)** · **[Browse print projects](output/main/README.md)** · **[Mounting data (CSV)](mounting.csv)**

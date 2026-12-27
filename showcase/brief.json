@@ -1,0 +1,49 @@
+{
+  "home": "README.md",
+  "id": "oobb_part_holder_electronic_breakout_input_encoder_rotary_qwiic_twist_qwiic_25_4_mm_width_30_5_mm_height_sparkfun_dev_15083",
+  "example": "a rotary encoder on its holder",
+  "purpose": "Choose a breakout by its exact board number and check the mounting evidence. A record with no verified holes can still provide a useful board drawing.",
+  "caption": "The Qwiic Twist example shows the 25.4 × 30.48 mm board outline, encoder knob and cable exit. The board and knob are illustrative. Four M3 countersunk screws enter from below.",
+  "check": "Match the revision and drill coordinates before printing. This board uses four holes at X ±10.16 mm and Y ±12.7 mm.",
+  "verify": "Read mounting_geometry_ready before making a holder. Compare the board envelope, drill centres and connector clearance with the original board source.",
+  "edit": "Edit layout choices under `config/part_details/` and measured board data in the OOMP breakout catalogue.",
+  "source": "Edit layout choices under `config/part_details/` and measured board data in the OOMP breakout catalogue. See [the build entry point]({root}action_make_all.py) for downstream stages. The project publisher also updates related records.",
+  "photo": "",
+  "photo_path": null,
+  "links": [
+    [
+      "parts/oobb_part_holder_electronic_breakout_input_encoder_rotary_qwiic_twist_qwiic_25_4_mm_width_30_5_mm_height_sparkfun_dev_15083/",
+      "Example design"
+    ],
+    [
+      "parts/oobb_part_holder_electronic_breakout_input_encoder_rotary_qwiic_twist_qwiic_25_4_mm_width_30_5_mm_height_sparkfun_dev_15083/working.3mf",
+      "Print project"
+    ],
+    [
+      "parts/oobb_part_holder_electronic_breakout_input_encoder_rotary_qwiic_twist_qwiic_25_4_mm_width_30_5_mm_height_sparkfun_dev_15083/3dpr.stl",
+      "Print layout"
+    ],
+    [
+      "navigation_oobb/",
+      "Browse sizes"
+    ]
+  ],
+  "mode": "boards",
+  "image": "showcase/in-use.jpg",
+  "scene": "showcase/workshop.blend",
+  "render": [
+    "blender",
+    "-b",
+    "--factory-startup",
+    "--disable-autoexec",
+    "--python-exit-code",
+    "1",
+    "-t",
+    "8",
+    "-P",
+    "showcase/studio.py"
+  ],
+  "credit": "[OOBB system](https://github.com/oomlout/oomlout_oobb_version_5) · [OOMP hardware sources](showcase/SOURCES.md) · AI-generated CAD illustration. Check physical fit before use.",
+  "extra": [],
+  "exclude": []
+}
