@@ -40,7 +40,7 @@ for name in files:
 
 Edit layout choices under `config/part_details/` and measured board data in the OOMP breakout catalogue. See [the build entry point](../../action_make_all.py) for downstream stages. The project publisher also updates related records.
 
-**Check the result** — Read mounting_geometry_ready before making a holder. Compare the board envelope, drill centres and connector clearance with the original board source.
+**Check the result** — Read mounting_geometry_ready before making a holder. Compare the board envelope, drill centres and connector clearance with the original board source. Match the revision and drill coordinates before printing. This board uses four holes at X ±10.16 mm and Y ±12.7 mm.
 
 [Layout SCAD](3dpr.scad) · [Layout STL](3dpr.stl) · [Printer project](working.3mf) · [Plate assignments](plates.yaml)
 <!-- workshop:end -->

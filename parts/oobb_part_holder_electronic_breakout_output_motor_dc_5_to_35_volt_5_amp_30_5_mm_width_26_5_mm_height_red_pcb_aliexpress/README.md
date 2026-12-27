@@ -2,6 +2,8 @@
 # Electronic Breakout Output Motor Dc 5 To 35 Volt 5 Amp 30 5 Mm Width 26 5 Mm Height Red Pcb Aliexpress holder
 
 <!-- workshop:start -->
+[Print project](working.3mf) · [Print layout](3dpr.stl)
+
 [Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
 <!-- workshop:end -->
 

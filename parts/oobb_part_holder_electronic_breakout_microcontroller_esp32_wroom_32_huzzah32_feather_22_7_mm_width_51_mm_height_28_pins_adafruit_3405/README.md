@@ -2,6 +2,8 @@
 # Adafruit HUZZAH32 ESP32 Feather (3405) holder
 
 <!-- workshop:start -->
+[Print project](working.3mf) · [Print layout](3dpr.stl)
+
 [Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
 <!-- workshop:end -->
 

@@ -2,6 +2,10 @@
 # SparkFun Qwiic Twist RGB Rotary Encoder holder
 
 <!-- workshop:start -->
+[Print project](working.3mf) · [Print layout](3dpr.stl)
+
+**Before you print** — Match the revision and drill coordinates before printing. This board uses four holes at X ±10.16 mm and Y ±12.7 mm.
+
 [Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
 <!-- workshop:end -->
 

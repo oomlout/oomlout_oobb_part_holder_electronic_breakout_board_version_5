@@ -2,6 +2,8 @@
 # Electronic Breakout Power Dc To Dc Step Down Lm2596 48 Mm Width 25 Mm Height Blue Pcb Aliexpress holder
 
 <!-- workshop:start -->
+[Print project](working.3mf) · [Print layout](3dpr.stl)
+
 [Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
 <!-- workshop:end -->
 

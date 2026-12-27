@@ -1,0 +1,106 @@
+# Edit descriptions and links here. Dimensions belong in the design records.
+# Project paths start at the root. Part and AI links start at parts/<full-id>/.
+project:
+  title: OOBB breakout-board holders
+  featured: oobb_part_holder_electronic_breakout_input_encoder_rotary_qwiic_twist_qwiic_25_4_mm_width_30_5_mm_height_sparkfun_dev_15083
+  purpose: Choose a breakout by its exact board number and check the mounting evidence. A record with no verified
+    holes can still provide a useful board drawing.
+  photo: null
+  scene:
+    alt: a rotary encoder on its holder
+    image: showcase/in-use.jpg
+    file: showcase/workshop.blend
+    caption: The Qwiic Twist example shows the 25.4 × 30.48 mm board outline, encoder knob and cable exit. The board
+      and knob are illustrative. Four M3 countersunk screws enter from below.
+  check: Match the revision and drill coordinates before printing. This board uses four holes at X ±10.16 mm and
+    Y ±12.7 mm.
+  links:
+    - label: Example design
+      path: parts/{id}/
+    - label: Print project
+      path: parts/{id}/working.3mf
+    - label: Print layout
+      path: parts/{id}/3dpr.stl
+    - label: Browse sizes
+      path: navigation_oobb/
+  credits:
+    - label: OOBB system
+      url: https://github.com/oomlout/oomlout_oobb_version_5
+    - label: OOMP hardware sources
+      path: showcase/SOURCES.md
+  notice: AI-generated CAD illustration. Check physical fit before use.
+
+part:
+  links:
+    - label: Offline assembly guide (HTML)
+      path: assembly_instructions.html
+      optional: true
+    - label: Full assembly guide (PDF)
+      path: assembly_instructions.pdf
+      optional: true
+    - label: Offline assembly guide (HTML)
+      path: assembly/assembly_instructions.html
+      optional: true
+    - label: Full assembly guide (PDF)
+      path: assembly/assembly_instructions.pdf
+      optional: true
+    - label: Cut sheet (PDF)
+      path: cutting.pdf
+      optional: true
+    - label: Cut list (CSV)
+      path: cut_list.csv
+      optional: true
+    - label: Print project
+      path: working.3mf
+      optional: true
+    - label: Native STL
+      path: 3dpr_solidcraft.stl
+      optional: true
+    - label: Print layout
+      path: 3dpr.stl
+      optional: true
+
+ai:
+  edit: Edit layout choices under `config/part_details/` and measured board data in the OOMP breakout catalogue.
+  verify: Read mounting_geometry_ready before making a holder. Compare the board envelope, drill centres and connector
+    clearance with the original board source.
+  source: Edit layout choices under `config/part_details/` and measured board data in the OOMP breakout catalogue.
+    See [the build entry point]({root}action_make_all.py) for downstream stages. The project publisher also updates
+    related records.
+  instructions:
+    scad: Run from the repository root with Python 3.12 and OpenSCAD on PATH. The output goes to `build/recreate/`
+      under this ID. This exports the committed geometry. Use the source workflow below after changing parameters.
+    assembly: This is an assembled view. Use the separate cutting and bracket files for fabrication.
+    evidence: This record has no verified printable layout. Inspect the board evidence before creating geometry.
+      Run this from the root with Python and PyYAML.
+  links:
+    - label: Layout SCAD
+      path: 3dpr.scad
+      optional: true
+    - label: Layout STL
+      path: 3dpr.stl
+      optional: true
+    - label: Native print mesh
+      path: 3dpr_solidcraft.stl
+      optional: true
+    - label: Printer project
+      path: working.3mf
+      optional: true
+    - label: Plate assignments
+      path: plates.yaml
+      optional: true
+    - label: Fit checks
+      path: checks.json
+      optional: true
+    - label: Cut sheet
+      path: cutting.pdf
+      optional: true
+    - label: Assembly PDF
+      path: assembly/assembly_instructions.pdf
+      optional: true
+
+# Optional full-ID fields include use, check, verify, source, links and ai_links.
+overrides:
+  ? oobb_part_holder_electronic_breakout_input_encoder_rotary_qwiic_twist_qwiic_25_4_mm_width_30_5_mm_height_sparkfun_dev_15083
+  : check: Match the revision and drill coordinates before printing. This board uses four holes at X ±10.16 mm and
+      Y ±12.7 mm.

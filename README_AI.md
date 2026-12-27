@@ -40,13 +40,17 @@ for name in files:
 
 Edit layout choices under `config/part_details/` and measured board data in the OOMP breakout catalogue. See [the build entry point](action_make_all.py) for downstream stages. The project publisher also updates related records.
 
-**Check the result** — Read mounting_geometry_ready before making a holder. Compare the board envelope, drill centres and connector clearance with the original board source.
+**Check the result** — Read mounting_geometry_ready before making a holder. Compare the board envelope, drill centres and connector clearance with the original board source. Match the revision and drill coordinates before printing. This board uses four holes at X ±10.16 mm and Y ±12.7 mm.
 
 [Layout SCAD](parts/oobb_part_holder_electronic_breakout_input_encoder_rotary_qwiic_twist_qwiic_25_4_mm_width_30_5_mm_height_sparkfun_dev_15083/3dpr.scad) · [Layout STL](parts/oobb_part_holder_electronic_breakout_input_encoder_rotary_qwiic_twist_qwiic_25_4_mm_width_30_5_mm_height_sparkfun_dev_15083/3dpr.stl) · [Printer project](parts/oobb_part_holder_electronic_breakout_input_encoder_rotary_qwiic_twist_qwiic_25_4_mm_width_30_5_mm_height_sparkfun_dev_15083/working.3mf) · [Plate assignments](parts/oobb_part_holder_electronic_breakout_input_encoder_rotary_qwiic_twist_qwiic_25_4_mm_width_30_5_mm_height_sparkfun_dev_15083/plates.yaml)
 
 ## Rebuild the documentation
 
-Edit layout choices under `config/part_details/` and measured board data in the OOMP breakout catalogue. Each design has its own `parts/<full-id>/README_AI.md`. Run `python working_showcase.py` to refresh the workshop sections and `python working_showcase.py --check` to detect drift. Run `python working_showcase.py --render` to rebuild the [Blender scene](showcase/workshop.blend).
+Edit layout choices under `config/part_details/` and measured board data in the OOMP breakout catalogue.
+
+Edit [working_ai.yaml](working_ai.yaml) for descriptions, links and individual design notes. The [templates](showcase/templates/) control the layout. Install the documentation dependencies with `python -m pip install -r showcase/requirements.txt`.
+
+Each design has its own `parts/<full-id>/README_AI.md`. Run `python working_showcase.py` to refresh the workshop sections and `python working_showcase.py --check` to detect drift. Run `python working_showcase.py --render` to rebuild the [Blender scene](showcase/workshop.blend).
 <!-- workshop:end -->
 
 Each [layout definition](config/part_details/) identifies its upstream board. Edit board dimensions and hole evidence in the OOMP catalogue. Edit layout choices here. Keep the full wrap as the first style. The browser and the CAD use the same measured points. Run `python action_make_all.py --slice` for the complete build. See [build instructions](BUILD_HOLDERS.md) and the [mounting index](mounting.csv).

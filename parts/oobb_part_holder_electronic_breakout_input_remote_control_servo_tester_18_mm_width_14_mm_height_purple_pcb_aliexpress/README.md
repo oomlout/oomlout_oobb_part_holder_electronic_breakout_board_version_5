@@ -2,6 +2,8 @@
 # Electronic Breakout Input Remote Control Servo Tester 18 Mm Width 14 Mm Height Purple Pcb Aliexpress holder
 
 <!-- workshop:start -->
+[Print project](working.3mf) · [Print layout](3dpr.stl)
+
 [Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
 <!-- workshop:end -->
 

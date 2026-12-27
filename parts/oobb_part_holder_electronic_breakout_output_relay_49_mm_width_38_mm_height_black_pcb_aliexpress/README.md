@@ -2,6 +2,8 @@
 # Electronic Breakout Output Relay 49 Mm Width 38 Mm Height Black Pcb Aliexpress holder
 
 <!-- workshop:start -->
+[Print project](working.3mf) · [Print layout](3dpr.stl)
+
 [Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
 <!-- workshop:end -->
 
